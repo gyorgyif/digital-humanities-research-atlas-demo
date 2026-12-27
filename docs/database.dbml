@@ -1,0 +1,355 @@
+// DH Research Database - schema v0.1
+// Digital Humanities research atlas, with a focus on Digital Musicology.
+// Revised after the independent quality review, 2026-12-27.
+// PostgreSQL-specific checks and null-safe evidence uniqueness are
+// intentionally added and tested in the SQL implementation.
+
+Enum lifecycle_status {
+  planned
+  ongoing
+  ended
+  unknown
+}
+
+Enum method_assessment {
+  documented_use
+  planned_use
+  not_documented
+  documented_non_use
+  not_applicable
+  unassessed
+}
+
+Enum technology_type {
+  software
+  data_format
+  data_standard
+  protocol
+  programming_language
+  framework
+  database_system
+  search_engine
+  platform
+  other
+}
+
+Enum technology_relationship {
+  uses
+  develops
+  extends
+  evaluates
+  unspecified
+}
+
+Enum technology_assessment {
+  documented
+  planned
+  not_documented
+  documented_absent
+  unassessed
+}
+
+Enum source_type {
+  project_website
+  institution_website
+  journal_article
+  book
+  book_chapter
+  conference_paper
+  report
+  repository
+  dataset
+  other
+}
+
+Enum evidence_role {
+  supports
+  contradicts
+  contextual
+}
+
+Enum affiliation_type {
+  employment
+  education
+  visiting_position
+  membership
+  other
+  unspecified
+}
+
+Enum research_activity_type {
+  image_digitization
+  digital_scholarly_processing
+  research_software_development
+  computational_methods_research
+}
+
+Enum activity_assessment {
+  documented
+  planned
+  not_documented
+  documented_absent
+  unassessed
+}
+
+// Core entities
+
+Table institutions {
+  id bigint [pk, increment]
+  name varchar(255) [not null]
+  short_name varchar(100)
+  institution_type varchar(100)
+  city varchar(150)
+  country_code varchar(2)
+  website text
+  description text
+}
+
+Table projects {
+  id bigint [pk, increment]
+  title varchar(255) [not null]
+  short_name varchar(100)
+  start_year integer
+  end_year integer
+  status lifecycle_status [not null, default: 'unknown']
+  website text
+  description text
+  research_focus text
+}
+
+Table researchers {
+  id bigint [pk, increment]
+  full_name varchar(255) [not null]
+  orcid varchar(19) [unique]
+  website text
+  specialization text
+}
+
+Table project_institutions {
+  id bigint [pk, increment]
+  project_id bigint [not null]
+  institution_id bigint [not null]
+  role varchar(100) [not null, default: 'unspecified']
+
+  indexes {
+    (project_id, institution_id, role) [unique]
+  }
+}
+
+Table project_researchers {
+  id bigint [pk, increment]
+  project_id bigint [not null]
+  researcher_id bigint [not null]
+  role varchar(100) [not null, default: 'unspecified']
+
+  indexes {
+    (project_id, researcher_id, role) [unique]
+  }
+}
+
+// Research disciplines
+
+Table disciplines {
+  id bigint [pk, increment]
+  name varchar(255) [not null, unique]
+  description text
+}
+
+Table project_disciplines {
+  project_id bigint [not null]
+  discipline_id bigint [not null]
+
+  indexes {
+    (project_id, discipline_id) [pk]
+  }
+}
+
+// Research methods and technologies
+
+Table methods {
+  id bigint [pk, increment]
+  code varchar(50) [not null, unique]
+  name varchar(255) [not null]
+  description text
+}
+
+Table project_methods {
+  id bigint [pk, increment]
+  project_id bigint [not null]
+  method_id bigint [not null]
+  assessment method_assessment [not null, default: 'unassessed']
+  assessed_on date
+  is_research_focus boolean
+  notes text
+
+  indexes {
+    (project_id, method_id) [unique]
+  }
+}
+
+Table technologies {
+  id bigint [pk, increment]
+  name varchar(255) [not null]
+  type technology_type [not null]
+  website text
+  license varchar(150)
+  description text
+
+  indexes {
+    (name, type) [unique]
+  }
+}
+
+Table project_technologies {
+  id bigint [pk, increment]
+  project_id bigint [not null]
+  technology_id bigint [not null]
+  relationship technology_relationship [not null]
+  assessment technology_assessment [not null, default: 'unassessed']
+  assessed_on date
+  notes text
+
+  indexes {
+    (project_id, technology_id, relationship) [unique]
+  }
+}
+
+// Sources and evidence about research projects
+
+Table sources {
+  id bigint [pk, increment]
+  title text [not null]
+  type source_type [not null]
+  authors text
+  publication_year integer
+  citation text
+  url text
+  doi varchar(255) [unique]
+  accessed_on date
+}
+
+Table project_sources {
+  id bigint [pk, increment]
+  project_id bigint [not null]
+  source_id bigint [not null]
+  locator text
+  notes text
+}
+
+Table project_institution_evidence {
+  id bigint [pk, increment]
+  project_institution_id bigint [not null]
+  source_id bigint [not null]
+  role evidence_role [not null]
+  locator text
+  notes text
+}
+
+Table project_researcher_evidence {
+  id bigint [pk, increment]
+  project_researcher_id bigint [not null]
+  source_id bigint [not null]
+  role evidence_role [not null]
+  locator text
+  notes text
+}
+
+Table method_evidence {
+  id bigint [pk, increment]
+  project_method_id bigint [not null]
+  source_id bigint [not null]
+  role evidence_role [not null]
+  locator text
+  notes text
+}
+
+Table technology_evidence {
+  id bigint [pk, increment]
+  project_technology_id bigint [not null]
+  source_id bigint [not null]
+  role evidence_role [not null]
+  locator text
+  notes text
+}
+
+// Academic affiliations and their evidence
+
+Table researcher_affiliations {
+  id bigint [pk, increment]
+  researcher_id bigint [not null]
+  institution_id bigint [not null]
+  type affiliation_type [not null]
+  position_title varchar(255)
+  start_year integer
+  end_year integer
+  status lifecycle_status [not null, default: 'unknown']
+  notes text
+}
+
+Table affiliation_evidence {
+  id bigint [pk, increment]
+  affiliation_id bigint [not null]
+  source_id bigint [not null]
+  role evidence_role [not null]
+  locator text
+  notes text
+}
+
+// Research activities and their evidence
+
+Table project_activity_assessments {
+  id bigint [pk, increment]
+  project_id bigint [not null]
+  activity research_activity_type [not null]
+  assessment activity_assessment [not null, default: 'unassessed']
+  assessed_on date
+  notes text
+
+  indexes {
+    (project_id, activity) [unique]
+  }
+}
+
+Table activity_evidence {
+  id bigint [pk, increment]
+  activity_assessment_id bigint [not null]
+  source_id bigint [not null]
+  role evidence_role [not null]
+  locator text
+  notes text
+}
+
+// Foreign key relationships
+
+Ref: project_institutions.project_id > projects.id
+Ref: project_institutions.institution_id > institutions.id
+Ref: project_researchers.project_id > projects.id
+Ref: project_researchers.researcher_id > researchers.id
+
+Ref: project_disciplines.project_id > projects.id
+Ref: project_disciplines.discipline_id > disciplines.id
+
+Ref: project_methods.project_id > projects.id
+Ref: project_methods.method_id > methods.id
+Ref: project_technologies.project_id > projects.id
+Ref: project_technologies.technology_id > technologies.id
+
+Ref: project_sources.project_id > projects.id
+Ref: project_sources.source_id > sources.id
+Ref: project_institution_evidence.project_institution_id > project_institutions.id
+Ref: project_institution_evidence.source_id > sources.id
+Ref: project_researcher_evidence.project_researcher_id > project_researchers.id
+Ref: project_researcher_evidence.source_id > sources.id
+Ref: method_evidence.project_method_id > project_methods.id
+Ref: method_evidence.source_id > sources.id
+Ref: technology_evidence.project_technology_id > project_technologies.id
+Ref: technology_evidence.source_id > sources.id
+
+Ref: researcher_affiliations.researcher_id > researchers.id
+Ref: researcher_affiliations.institution_id > institutions.id
+Ref: affiliation_evidence.affiliation_id > researcher_affiliations.id
+Ref: affiliation_evidence.source_id > sources.id
+
+Ref: project_activity_assessments.project_id > projects.id
+Ref: activity_evidence.activity_assessment_id > project_activity_assessments.id
+Ref: activity_evidence.source_id > sources.id
