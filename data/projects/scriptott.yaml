@@ -1,0 +1,126 @@
+# Draft research record; not yet imported automatically.
+schema_version: '0.2'
+id: scriptott
+
+project:
+  title: 'scriptott — Ottoman Handwritten Text Recognition'
+  short_name: scriptott
+  start_year: 2026
+  end_year: null
+  status: ongoing
+  website: https://dbb.iyte.edu.tr/scriptott/
+  description: >-
+    Collaborative transcription of Ottoman manuscripts and preparation of
+    training data for open HTR models.
+  research_focus: Handwritten text recognition across eight Ottoman writing styles.
+  evidence:
+    - {source: IZTECH, passage: scriptott_entry}
+    - {source: SCRIPTOTT, passage: workflow}
+
+institutions:
+  - id: iztech-dh-ai-lab
+    name: 'Izmir Institute of Technology — Digital Humanities and AI Laboratory'
+    short_name: 'IZTECH DH & AI Lab'
+    institution_type: research laboratory
+    city: İzmir
+    country_code: TR
+    website: https://dbb.iyte.edu.tr/en/
+    description: Digital research and software for Turkish and Ottoman studies.
+    role: host institution
+    evidence:
+      - {source: IZTECH, passage: scriptott_entry}
+      - {source: IZTECH, passage: contact}
+
+disciplines:
+  - name: Digital Humanities
+    classification: atlas_classification
+    evidence:
+      - {source: IZTECH, passage: scriptott_entry}
+
+material_types:
+  - code: HISTORICAL_TEXT_MANUSCRIPT
+    evidence:
+      - {source: IZTECH, passage: scriptott_entry}
+
+methods:
+  - code: HTR
+    assessment: documented_use
+    assessed_on: '2026-12-27'
+    is_research_focus: true
+    notes: >-
+      The project combines line segmentation and community transcription
+      to build HTR training data.
+    evidence:
+      - {source: IZTECH, passage: scriptott_entry, role: supports}
+
+technologies:
+  - name: Kraken
+    type: software
+    description: Text recognition and layout analysis software.
+    relationship: uses
+    assessment: documented
+    assessed_on: '2026-12-27'
+    notes: Automatic line segmentation.
+    evidence:
+      - {source: IZTECH, passage: scriptott_entry, role: supports}
+
+activities:
+  - activity: research_software_development
+    assessment: documented
+    assessed_on: '2026-12-27'
+    notes: >-
+      Online platform supports collaborative transcription
+      and creation of HTR training data.
+    evidence:
+      - {source: SCRIPTOTT, passage: workflow, role: supports}
+
+# No individual project roles have been verified for this initial record.
+researchers: []
+
+# These are research limitations, not negative assessments.
+scope_limits:
+  - statement: >-
+      HTR-oriented work is documented; completion of a trained model for
+      every writing style is not established by this record.
+    evidence:
+      - {source: SCRIPTOTT, passage: mission}
+  - statement: No further methods or material types have yet been assessed.
+
+sources:
+  IZTECH:
+    title: 'IZTECH Digital Humanities and AI Laboratory — project overview'
+    type: institution_website
+    url: https://dbb.iyte.edu.tr/en/
+    accessed_on: '2026-12-27'
+    passages:
+      scriptott_entry:
+        locator: 'Project overview, scriptott entry, dated 2026–'
+        summary: >-
+          The lab identifies scriptott as active and describes community
+          transcription, eight writing styles, Kraken segmentation and
+          preparation of HTR training datasets.
+      contact:
+        locator: 'Contact > Address'
+        summary: The university lists its campus in Urla/Izmir, Türkiye.
+  SCRIPTOTT:
+    title: 'scriptott — official project platform'
+    type: project_website
+    url: https://dbb.iyte.edu.tr/scriptott/
+    accessed_on: '2026-12-27'
+    passages:
+      workflow:
+        locator: 'Canlı Demo and Platform sections'
+        summary: >-
+          A web editor enables contributors to transcribe manuscript lines
+          and prepare annotated data for model training.
+      mission:
+        locator: '01 · Misyon'
+        summary: The platform describes collecting data before training and releasing models.
+
+project_sources:
+  - source: IZTECH
+    locator: scriptott project entry
+    notes: Project start year, scope and active status.
+  - source: SCRIPTOTT
+    locator: null
+    notes: Project platform and workflow.

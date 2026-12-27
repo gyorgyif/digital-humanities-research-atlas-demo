@@ -1,4 +1,4 @@
-// DH Research Database - schema v0.1
+// DH Research Database - schema v0.2
 // Digital Humanities research atlas, with a focus on Digital Musicology.
 // Revised after the independent quality review, 2026-12-27.
 // PostgreSQL-specific checks and null-safe evidence uniqueness are
@@ -353,3 +353,24 @@ Ref: affiliation_evidence.source_id > sources.id
 Ref: project_activity_assessments.project_id > projects.id
 Ref: activity_evidence.activity_assessment_id > project_activity_assessments.id
 Ref: activity_evidence.source_id > sources.id
+
+// Material categories: what the project works on, not how it processes it.
+Table material_types {
+  id bigint [pk, increment]
+  code varchar(50) [not null, unique]
+  name varchar(255) [not null, unique]
+  description text
+}
+
+Table project_material_types {
+  project_id bigint [not null]
+  material_type_id bigint [not null]
+
+  indexes {
+    (project_id, material_type_id) [pk]
+    material_type_id
+  }
+}
+
+Ref: project_material_types.project_id > projects.id
+Ref: project_material_types.material_type_id > material_types.id

@@ -1,0 +1,125 @@
+# Draft research record; not yet imported automatically.
+schema_version: '0.2'
+id: schrank-ii
+
+project:
+  title: 'Dresdner Hofkapelle — Schrank II'
+  short_name: Schrank II
+  start_year: 2008
+  end_year: 2011
+  status: ended
+  website: https://blog.slub-dresden.de/beitrag/2011/06/14/digitalisate-aus-der-slub-zu-gehoer-gebracht-neues-zum-projekt-dresdner-hofkapelle
+  description: >-
+    DFG-funded cataloguing and digitization of historical instrumental
+    music manuscripts at SLUB Dresden.
+  research_focus: Eighteenth-century sources from the repertoire of the Dresden court orchestra.
+  evidence:
+    - {source: SLUB, passage: schrank_ii}
+    - {source: SLUB_BLOG, passage: opening}
+
+institutions:
+  - id: slub-dresden
+    name: 'Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden'
+    short_name: SLUB Dresden
+    institution_type: research library
+    city: Dresden
+    country_code: DE
+    website: https://www.slub-dresden.de/
+    role: host institution
+    evidence:
+      - {source: SLUB_BLOG, passage: opening}
+
+disciplines:
+  - name: Digital Humanities
+    classification: atlas_classification
+    evidence:
+      - {source: SLUB, passage: schrank_ii}
+  - name: Digital Musicology
+    classification: atlas_classification
+    evidence:
+      - {source: SLUB_BLOG, passage: opening}
+
+material_types:
+  - code: HISTORICAL_MUSIC_NOTATION
+    evidence:
+      - {source: SLUB_BLOG, passage: opening}
+
+methods:
+  - code: DIG
+    assessment: documented_use
+    assessed_on: '2026-12-27'
+    is_research_focus: null
+    notes: Digital images of manuscript sources.
+    evidence:
+      - {source: SLUB, passage: schrank_ii, role: supports}
+  - code: CAT
+    assessment: documented_use
+    assessed_on: '2026-12-27'
+    is_research_focus: null
+    notes: The source manuscripts were catalogued.
+    evidence:
+      - {source: SLUB, passage: schrank_ii, role: supports}
+
+# No project-specific technologies have yet been entered.
+technologies: []
+
+activities:
+  - activity: image_digitization
+    assessment: documented
+    assessed_on: '2026-12-27'
+    notes: Manuscript digitization is documented by the institution.
+    evidence:
+      - {source: SLUB, passage: schrank_ii, role: supports}
+  - activity: digital_scholarly_processing
+    assessment: documented
+    assessed_on: '2026-12-27'
+    notes: Scholarly source cataloguing accompanies the digitization.
+    evidence:
+      - {source: SLUB, passage: schrank_ii, role: supports}
+
+# The author of a blog article is not automatically a project participant.
+researchers: []
+
+scope_limits:
+  - statement: >-
+      The reviewed sources document digitization and cataloguing.
+      They do not establish that the music notation itself is machine-readable.
+      No assessment of OMR, MEI or RDF use has yet been entered.
+    evidence:
+      - {source: SLUB, passage: schrank_ii}
+      - {source: SLUB_BLOG, passage: opening}
+
+sources:
+  SLUB:
+    title: 'SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection'
+    type: institution_website
+    url: https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche
+    accessed_on: '2026-12-27'
+    citation: Project description also documents the preceding Schrank II project (2008–2011).
+    passages:
+      schrank_ii:
+        locator: 'Beschreibung, opening paragraph about Schrank II (2008–2011)'
+        summary: >-
+          The library reports that the instrumental sources were catalogued
+          and digitized with DFG funding during that period.
+  SLUB_BLOG:
+    title: 'Digitalisate aus der SLUB - zu Gehör gebracht. Neues zum Projekt "Dresdner Hofkapelle"'
+    type: institution_website
+    authors: Katrin Bemmann
+    publication_year: 2011
+    url: https://blog.slub-dresden.de/beitrag/2011/06/14/digitalisate-aus-der-slub-zu-gehoer-gebracht-neues-zum-projekt-dresdner-hofkapelle
+    accessed_on: '2026-12-27'
+    passages:
+      opening:
+        locator: 'Opening paragraphs, blog entry dated 14 June 2011'
+        summary: >-
+          The author describes scholarly processing and digitization of
+          eighteenth-century musical sources at SLUB and their online access.
+
+project_sources:
+  - source: SLUB
+    locator: Beschreibung
+    notes: Project dates and cataloguing/digitization.
+  - source: SLUB_BLOG
+    locator: Article text
+    notes: Contemporary account of the project.

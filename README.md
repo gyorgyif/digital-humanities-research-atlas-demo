@@ -1,0 +1,204 @@
+# DH Research Database
+
+**Ein Forschungsatlas für Digital Humanities und Digital Musicology.**
+
+Wie werden historische Texte, Musikquellen und Archivbestände digital erschlossen?
+Welche Projekte machen Quelleninhalte maschinenlesbar, welche entwickeln
+Forschungssoftware und welche untersuchen neue computergestützte Methoden?
+Welche Institutionen, Personen, Technologien und wissenschaftlichen Quellen
+verbinden diese Projekte?
+
+Ich entwickle dafür eine relationale Forschungsdatenbank und eine Java-Anwendung.
+Ausgangspunkt ist meine Arbeit als Musikerin in der historischen Aufführungspraxis
+und Hochschullehre. Die Software soll eine wachsende, quellenkritische
+Bestandsaufnahme systematisch durchsuchbar machen.
+
+**Status:** lauffähiger, lesender Java/PostgreSQL-Prototyp (27. Dezember 2026).
+Die Rechercheinventare führen 116 Recherchekandidaten (Einträge inklusive möglicher Überschneidungen). Die Recherche ist damit umfangreicher als der implementierte Datenbestand: Zwei
+quellenbelegte Pilotdatensätze sind derzeit relational erfasst. Weitere
+Forschungskandidaten werden erst nach Prüfung schrittweise importiert.
+
+## Forschungsdokumentation
+
+Die folgenden Dokumente gehören zum Kern des Projekts, nicht nur zum technischen Anhang:
+
+| Dokument | Inhalt |
+|---|---|
+| [Forschungsatlas Digital Musicology](research/01-forschungsatlas.md) | Internationale Rechercheübersicht: Nordamerika, Europa, Schweiz; historische Musiktraktate, Notation, Editionen und Forschungsinfrastrukturen |
+| [Globale DH-Perspektiven](research/02-globale-perspektiven.md) | Türkei, Japan, China, Taiwan, Indien, Singapur und Südkorea; historische Text- und Musikdaten, KI, Datenmodelle |
+| [Forschungsdesign und Datenmodell](research/03-forschungsdesign.md) | Methodische Unterscheidungen, Quellenprovenienz, Themen und technische Weiterentwicklung |
+| [Strukturierte Forschungsdaten (YAML)](data/README.md) | Zwei erste überprüfbare Datensätze mit Quellenkürzeln und Fundstellen |
+
+**Wichtig:** Die Rechercheinventare kennzeichnen offene Prüfaufträge als solche.
+Sie sind keine abschließend verifizierte Bibliografie und keine Bewertung ganzer
+Institutionen. Die Aussagen in der SQL-Demo beziehen sich ausschließlich auf
+die jeweiligen Projektbelege.
+
+## Was bereits funktioniert
+
+- 23 relationale Tabellen in PostgreSQL, mit Fremdschlüsseln, Eindeutigkeitsregeln,
+  Prüfbedingungen und Indizes.
+- Quellenbezogene Belege für einzelne Methoden, Technologien, Aktivitäten und
+  institutionelle/personelle Beteiligungen.
+- Java 21, Spring Boot und Spring JDBC; parametrisierte SQL-Suche nach Land,
+  dokumentierter Methode und Startjahr eines Forschungsprojekts.
+- Lesende Datenbankrolle; Passwort ausschließlich über eine Umgebungsvariable.
+- DBML-Datenmodell, SQL-Schema, ergänzende Constraints und eine Migration zur
+  Erweiterung des bereits bestehenden Modells.
+- Zwei YAML-Entwürfe mit nachvollziehbaren Quellenverweisen; momentan wird die
+  relationale Demo durch SQL und noch nicht durch einen YAML-Importer befüllt.
+
+## Datenmodell
+
+![Relationales Datenmodell – Entity Relationship Diagram](docs/database-schema.svg)
+
+[DBML-Quelldatei](docs/database.dbml) · [PostgreSQL-Schema](database/schema.sql) ·
+[Zusätzliche Constraints](database/constraints.sql)
+
+Projekte stehen im Zentrum. Mehrfachzuordnungen zu Institutionen, Personen,
+Fachgebieten, Materialarten, Methoden und Technologien werden über
+Relationstabellen abgebildet. Quellen und Evidenz werden getrennt von den
+inhaltlichen Zuordnungen gespeichert, damit Belege und Forschungsstand
+nachvollziehbar bleiben.
+
+Ein fehlender Eintrag ist kein Nachweis der Nichtnutzung einer Methode.
+Ein dokumentierter Ansatz zur Handschriftenerkennung ist außerdem kein
+Nachweis, dass bereits alle untersuchten Dokumente vollständig maschinenlesbar sind.
+
+## Lokal ausprobieren
+
+Voraussetzungen: Java 21, Maven, PostgreSQL 17 (Schema verlangt mindestens
+PostgreSQL 15 für null-sichere Eindeutigkeitsregeln), ein laufender
+PostgreSQL-Server und ein lokaler Datenbankbenutzer mit Berechtigung zur Erstellung
+einer Datenbank. Die folgenden Schritte sind für eine **neue, leere Datenbank**.
+Eine existierende Installation nicht erneut initialisieren.
+
+Nach dem Klonen des Repositorys im Projektordner:
+
+```bash
+createdb dh_research
+psql -d dh_research -X -v ON_ERROR_STOP=1 --single-transaction \
+  -f database/schema.sql \
+  -f database/constraints.sql \
+  -f database/seed.sql
+```
+
+Datenbankrolle einrichten (bei einer bereits existierenden Rolle die Erstellung
+überspringen). In `psql -d dh_research` ausführen:
+
+```sql
+CREATE ROLE dh_atlas_app LOGIN;
+GRANT CONNECT ON DATABASE dh_research TO dh_atlas_app;
+GRANT USAGE ON SCHEMA public TO dh_atlas_app;
+GRANT SELECT ON ALL TABLES IN SCHEMA public TO dh_atlas_app;
+```
+
+Innerhalb von psql anschließend mit `\password dh_atlas_app` ein Passwort
+setzen und mit `\q` beenden. Das Passwort nicht in eine Datei, einen Commit oder
+einen Terminalbefehl als Klartext schreiben. In zsh (macOS-Standardterminal):
+
+```zsh
+read -rs 'DH_DB_PASSWORD?PostgreSQL password: ' && export DH_DB_PASSWORD
+echo
+```
+
+In Bash:
+
+```bash
+read -r -s -p 'PostgreSQL password: ' DH_DB_PASSWORD && export DH_DB_PASSWORD
+echo
+```
+
+Optional lassen sich Datenbank-URL und Benutzername über `DH_DB_URL` und
+`DH_DB_USER` ändern. Standard: `jdbc:postgresql://127.0.0.1:5432/dh_research`
+und `dh_atlas_app`. PostgreSQL muss lokal TCP-Verbindungen und die gewählte
+Passwortauthentifizierung für diese Rolle zulassen.
+
+```bash
+mvn -B test
+mvn -B spring-boot:run
+```
+
+Die Java-Anwendung ist ein Kommandozeilenprogramm, kein dauerhaft laufender
+Webserver. Sie liest Daten aus PostgreSQL, gibt Ergebnisse und Quellen aus und
+beendet sich. PostgreSQL läuft separat.
+
+## Beispielabfragen und tatsächliche Ergebnisse
+
+Beide folgenden Läufe wurden am 27. Dezember 2026 auf macOS/ARM64 mit Java 21
+und PostgreSQL 17 erfolgreich ausgeführt (`BUILD SUCCESS`).
+
+### Deutschland, Startjahre 2000–2019
+
+```bash
+mvn -B spring-boot:run -Dspring-boot.run.arguments="--country=DE --from=2000 --to=2019"
+```
+
+| Ergebnis | Material | Dokumentierte Methoden | Maschinenlesbare Ansätze im Datensatz |
+|---|---|---|---|
+| Dresdner Hofkapelle — Schrank II (2008–2011) | Historische Notation | CAT, DIG | none recorded |
+
+Quelle: [SLUB-Projektbeschreibung, Abschnitt Beschreibung](https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche).
+Dieser einzelne Eintrag erfasst dokumentierte Katalogisierung und Digitalisierung.
+Er enthält keine Aussage gegen die Nutzung von OMR oder anderen Verfahren
+und keine Gesamtbewertung der SLUB.
+
+### Dokumentierte Handschriftenerkennung (HTR)
+
+```bash
+mvn -B spring-boot:run -Dspring-boot.run.arguments="--method=HTR"
+```
+
+| Ergebnis | Material | Dokumentierte Methode | Technologie |
+|---|---|---|---|
+| scriptott (seit 2026, ongoing) | Historische Textmanuskripte | HTR | Kraken |
+
+Quellen: [IZTECH-Projektübersicht](https://dbb.iyte.edu.tr/en/),
+[scriptott-Projektplattform](https://dbb.iyte.edu.tr/scriptott/). Belegt sind
+insbesondere Zeilensegmentierung, gemeinschaftliche Transkription und die
+Erstellung von Trainingsdaten; die Vollständigkeit fertig trainierter Modelle
+wurde nicht bewertet.
+
+Weitere Filter lassen sich miteinander kombinieren. Die Jahresfilter beziehen
+sich auf den **Beginn des Forschungsprojekts**, nicht auf das Alter seiner Quellen;
+fehlende Startjahre werden bei Jahresfiltern nicht als Treffer behandelt.
+
+Die beiden SQL-Abfragen stehen auch ohne Java zur Verfügung:
+
+```bash
+psql -d dh_research -X -P pager=off -f src/main/resources/queries/project-overview.sql
+psql -d dh_research -X -P pager=off -f src/main/resources/queries/project-evidence.sql
+```
+
+Die erste Abfrage vergleicht Projekte, die zweite gibt einzelne
+Methoden-, Technologie- und Aktivitätsbewertungen samt Belegen aus. Die
+Java-Anwendung nutzt genau diese beiden Abfragen und ergänzt parametrisierte Filter.
+
+## Nächste Schritte
+
+- Forschungsinventare systematisch anhand öffentlich zugänglicher Originalquellen
+  prüfen und in weitere YAML-Datensätze überführen, insbesondere eine differenzierte
+  Recherche zum Dresdner Bibliotheks- und Forschungsumfeld.
+- Persistente eindeutige Slugs für Projekte und Institutionen ergänzen.
+- Java-Importer für YAML mit Validierung, stabiler Zuordnung, Transaktionen
+  und Dublettenkontrolle entwickeln.
+- Materialbezogene Datierung, Zeiträume von Beteiligungen, detailliertere
+  Belege zu Materialarten und Dokumentation der erzeugten Forschungsdaten ergänzen.
+- Integrationstests mit PostgreSQL, weitere Suchfunktionen und später eine
+  gegebenenfalls benötigte REST-Schnittstelle entwickeln.
+- Forschungsstand, wissenschaftliche Primärquellen, Datenlizenzen und
+  Nachnutzbarkeit weiter dokumentieren.
+
+## Entstehung
+
+Konzept, Forschungsfragen und fachliche Entscheidungen: Györgyi Farkas.
+Die technische Umsetzung entsteht kollaborativ und schrittweise mit
+KI-Unterstützung (ChatGPT); ausgewählte Entwurfsentscheidungen wurden
+zusätzlich mithilfe von Claude überprüft. Installation, Migrationen, lokale
+Ausführung und Git-Commits werden von mir auf meinem Rechner durchgeführt.
+Der aktuelle Stand ist ausdrücklich ein Work in Progress.
+
+*English summary: A source-aware research atlas for digital humanities and digital
+musicology, using Java 21, Spring JDBC and PostgreSQL. The working CLI searches
+individual projects and their documented methods, materials and evidence;
+the accompanying research inventories describe the broader research agenda.*
