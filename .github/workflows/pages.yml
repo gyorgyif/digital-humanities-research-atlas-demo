@@ -59,11 +59,15 @@ jobs:
           site="$RUNNER_TEMP/atlas-site"
           test -f frontend/dist/index.html
           test -d frontend/dist/assets
+          test -f frontend/dist/recherche.html
           test -f frontend/dist/data/atlas-data.json
+          test -f frontend/dist/data/research-inventory.json
           mkdir -p "$site/data"
           cp frontend/dist/index.html "$site/index.html"
+          cp frontend/dist/recherche.html "$site/recherche.html"
           cp -R frontend/dist/assets "$site/assets"
           cp frontend/dist/data/atlas-data.json "$site/data/atlas-data.json"
+          cp frontend/dist/data/research-inventory.json "$site/data/research-inventory.json"
           # Fail closed: no symlinks or extra top-level files in the payload.
           if find "$site" -type l -print -quit | grep -q .; then
             echo "Unexpected symlink in Pages artifact"

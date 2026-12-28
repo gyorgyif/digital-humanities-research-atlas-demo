@@ -1,0 +1,1419 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-27",
+  "groups": [
+    {
+      "id": "us-ca",
+      "name": "USA und Kanada"
+    },
+    {
+      "id": "nl",
+      "name": "Niederlande"
+    },
+    {
+      "id": "gb",
+      "name": "Großbritannien"
+    },
+    {
+      "id": "be",
+      "name": "Belgien"
+    },
+    {
+      "id": "fr",
+      "name": "Frankreich"
+    },
+    {
+      "id": "de",
+      "name": "Deutschland"
+    },
+    {
+      "id": "at",
+      "name": "Österreich"
+    },
+    {
+      "id": "se",
+      "name": "Schweden"
+    },
+    {
+      "id": "it",
+      "name": "Italien"
+    },
+    {
+      "id": "pt",
+      "name": "Portugal"
+    },
+    {
+      "id": "hu",
+      "name": "Ungarn"
+    },
+    {
+      "id": "cz",
+      "name": "Tschechien"
+    },
+    {
+      "id": "ch",
+      "name": "Schweiz und internationale Kooperationen"
+    },
+    {
+      "id": "tr",
+      "name": "Türkei"
+    },
+    {
+      "id": "jp",
+      "name": "Japan"
+    },
+    {
+      "id": "cn",
+      "name": "China und internationale Kooperation"
+    },
+    {
+      "id": "tw",
+      "name": "Taiwan"
+    },
+    {
+      "id": "in",
+      "name": "Indien"
+    },
+    {
+      "id": "sg",
+      "name": "Singapur"
+    },
+    {
+      "id": "kr",
+      "name": "Südkorea"
+    }
+  ],
+  "entries": [
+    {
+      "id": "us-ca-princeton-university-fruehe-computational-musicology-ab-1963",
+      "group": "us-ca",
+      "title": "Princeton University, frühe Computational Musicology, ab 1963",
+      "topic": "Renaissance, Josquin, Polyphonie",
+      "methods": [
+        "catalog",
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Notenkodierung, Datenbank, computergestützte Analyse"
+    },
+    {
+      "id": "us-ca-stanford-ccarh-seit-1984",
+      "group": "us-ca",
+      "title": "Stanford, CCARH, seit 1984",
+      "topic": "Europäische Musik, besonders 1700–1825",
+      "methods": [
+        "catalog",
+        "notation",
+        "edition",
+        "analysis"
+      ],
+      "keywords": "Notenkodierung, Datenbank, computergestützte Analyse, digitale Edition",
+      "url": "https://www.ccarh.org/"
+    },
+    {
+      "id": "us-ca-stanford-musedata",
+      "group": "us-ca",
+      "title": "Stanford, MuseData",
+      "topic": "Bach, Händel, Corelli, Vivaldi, Telemann, Mozart, Haydn u.a.",
+      "methods": [
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Symbolische Notenkodierung, Datenexport, Analyse",
+      "url": "https://wiki.ccarh.org/wiki/MuseData"
+    },
+    {
+      "id": "us-ca-stanford-josquin-research-project",
+      "group": "us-ca",
+      "title": "Stanford, Josquin Research Project",
+      "topic": "Renaissancepolyphonie",
+      "methods": [
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Notenkodierung, MusicXML, Humdrum, computergestützte Analyse",
+      "url": "https://josquin.stanford.edu/"
+    },
+    {
+      "id": "us-ca-tasso-music-project",
+      "group": "us-ca",
+      "title": "Tasso Music Project",
+      "topic": "Italienische Vokalmusik des späten 16. und frühen 17. Jh.",
+      "methods": [
+        "catalog",
+        "text",
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Notenkodierung, Texte, Metadaten, computergestützte Analyse"
+    },
+    {
+      "id": "us-ca-indiana-university-thesaurus-musicarum-latinarum",
+      "group": "us-ca",
+      "title": "Indiana University, Thesaurus Musicarum Latinarum",
+      "topic": "Lateinische Musiktraktate, Spätantike bis frühe Neuzeit",
+      "methods": [
+        "catalog",
+        "text"
+      ],
+      "keywords": "Texttranskription, Volltextsuche, Datenbank"
+    },
+    {
+      "id": "us-ca-indiana-louisiana-state-university-saggi-musicali-italiani",
+      "group": "us-ca",
+      "title": "Indiana / Louisiana State University, Saggi musicali italiani",
+      "topic": "Italienische Musiktraktate ab der Renaissance",
+      "methods": [
+        "catalog",
+        "text"
+      ],
+      "keywords": "Texttranskription, Volltext, Datenbank"
+    },
+    {
+      "id": "us-ca-indiana-texts-on-music-in-english",
+      "group": "us-ca",
+      "title": "Indiana, Texts on Music in English",
+      "topic": "Englischsprachige Musiktheorie",
+      "methods": [
+        "catalog",
+        "text"
+      ],
+      "keywords": "Maschinenlesbare Texte, Datenbank"
+    },
+    {
+      "id": "us-ca-indiana-traites-francais-sur-la-musique",
+      "group": "us-ca",
+      "title": "Indiana, Traités français sur la musique",
+      "topic": "Französische historische Musiktraktate",
+      "methods": [
+        "catalog",
+        "text"
+      ],
+      "keywords": "Maschinenlesbare Texte, Datenbank"
+    },
+    {
+      "id": "us-ca-university-of-virginia-mei",
+      "group": "us-ca",
+      "title": "University of Virginia, MEI",
+      "topic": "Historische und moderne Musiknotation",
+      "methods": [
+        "notation",
+        "edition",
+        "software"
+      ],
+      "keywords": "MEI, digitale Edition, Entwicklung eines Datenstandards",
+      "url": "https://music-encoding.org/"
+    },
+    {
+      "id": "us-ca-ohio-state-university-waterloo-humdrum",
+      "group": "us-ca",
+      "title": "Ohio State University / Waterloo, Humdrum",
+      "topic": "Musik unterschiedlicher Epochen",
+      "methods": [
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Symbolische Notendaten, computergestützte Analyse"
+    },
+    {
+      "id": "us-ca-catholic-university-of-america-waterloo-cantus",
+      "group": "us-ca",
+      "title": "Catholic University of America / Waterloo, CANTUS",
+      "topic": "Mittelalterlicher liturgischer Gesang",
+      "methods": [
+        "catalog"
+      ],
+      "keywords": "Datenbank, musikalische Incipits"
+    },
+    {
+      "id": "us-ca-harvard-loeb-music-library",
+      "group": "us-ca",
+      "title": "Harvard, Loeb Music Library",
+      "topic": "Historische Noten, Libretti, Musikdrucke",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, bibliografische Erschließung, strukturierte Metadaten"
+    },
+    {
+      "id": "us-ca-library-of-congress",
+      "group": "us-ca",
+      "title": "Library of Congress",
+      "topic": "Historische Noten, Bücher, Traktate, Handschriften",
+      "methods": [
+        "scan",
+        "catalog",
+        "text"
+      ],
+      "keywords": "Digitalisierung, bibliografische Erschließung, teilweise digitale Volltexte"
+    },
+    {
+      "id": "us-ca-society-for-seventeenth-century-music",
+      "group": "us-ca",
+      "title": "Society for Seventeenth-Century Music",
+      "topic": "Explizit Musik des 17. Jh.",
+      "methods": [
+        "edition"
+      ],
+      "keywords": "Wissenschaftliche Editionen, vorwiegend PDF"
+    },
+    {
+      "id": "us-ca-mcgill-university-ddmal",
+      "group": "us-ca",
+      "title": "McGill University, DDMAL",
+      "topic": "Besonders historische Notationsformen",
+      "methods": [
+        "notation",
+        "recognition",
+        "analysis"
+      ],
+      "keywords": "OMR, MEI, Machine Learning, computergestützte Analyse",
+      "url": "https://ddmal.ca/"
+    },
+    {
+      "id": "us-ca-mcgill-simssa",
+      "group": "us-ca",
+      "title": "McGill, SIMSSA",
+      "topic": "Erschließung digitalisierter Notensammlungen",
+      "methods": [
+        "recognition",
+        "analysis"
+      ],
+      "keywords": "OMR, musikalische Suche, computergestützte Analyse",
+      "url": "https://simssa.ca/"
+    },
+    {
+      "id": "us-ca-mcgill-cantus-ultimus",
+      "group": "us-ca",
+      "title": "McGill, Cantus Ultimus",
+      "topic": "Mittelalterliche Gesangshandschriften",
+      "methods": [
+        "scan",
+        "notation",
+        "recognition"
+      ],
+      "keywords": "Digitalisierung, OMR, strukturierte musikalische Daten"
+    },
+    {
+      "id": "nl-utrecht-thesaurus-musicarum-italicarum-ab-1995",
+      "group": "nl",
+      "title": "Utrecht, Thesaurus Musicarum Italicarum, ab 1995",
+      "topic": "Italienische Traktate der Renaissance und des Frühbarocks",
+      "methods": [
+        "scan",
+        "text",
+        "edition"
+      ],
+      "keywords": "Digitalisierung teilweise, Texttranskription, TEI, Textkritik, multimediale Edition",
+      "url": "https://tmiweb.science.uu.nl/"
+    },
+    {
+      "id": "nl-utrecht-polymode",
+      "group": "nl",
+      "title": "Utrecht, Polymode",
+      "topic": "Historische Modalität, Kompositionszyklen",
+      "methods": [
+        "catalog",
+        "analysis"
+      ],
+      "keywords": "Datenbank, computergestützte Analyse"
+    },
+    {
+      "id": "nl-amsterdam-nederlandse-liederenbank",
+      "group": "nl",
+      "title": "Amsterdam, Nederlandse Liederenbank",
+      "topic": "Historische Lieder vom Mittelalter bis zur Neuzeit",
+      "methods": [
+        "catalog",
+        "text"
+      ],
+      "keywords": "Texte, Melodien, Aufnahmen, Datenbank"
+    },
+    {
+      "id": "nl-meertens-instituut-tune-collections",
+      "group": "nl",
+      "title": "Meertens Instituut, Tune Collections",
+      "topic": "Historische Lieder und Instrumentalmelodien",
+      "methods": [
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Symbolische Melodiedaten, computergestützte Analyse"
+    },
+    {
+      "id": "nl-polifonia",
+      "group": "nl",
+      "title": "Polifonia",
+      "topic": "Europäisches musikalisches Kulturerbe",
+      "methods": [
+        "catalog",
+        "network"
+      ],
+      "keywords": "Datenbank, LOD, semantische Vernetzung"
+    },
+    {
+      "id": "gb-oxford-diamm-ab-1998",
+      "group": "gb",
+      "title": "Oxford, DIAMM, ab 1998",
+      "topic": "Mittelalterliche und Renaissance-Handschriften",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, Datenbank, digitale Bildbearbeitung",
+      "url": "https://www.diamm.ac.uk/"
+    },
+    {
+      "id": "gb-london-ecolm-ab-1999",
+      "group": "gb",
+      "title": "London, ECOLM, ab 1999",
+      "topic": "Historische Lautentabulaturen",
+      "methods": [
+        "catalog",
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Notenkodierung, TabCode, Datenbank, computergestützte Analyse",
+      "url": "https://igor.gold.ac.uk/isms/ecolm/"
+    },
+    {
+      "id": "gb-royal-holloway-early-music-online",
+      "group": "gb",
+      "title": "Royal Holloway, Early Music Online",
+      "topic": "Stimmbücher des 16. Jh.",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, bibliografische Erschließung, strukturierte Werkdaten"
+    },
+    {
+      "id": "gb-oxford-tudor-partbooks",
+      "group": "gb",
+      "title": "Oxford, Tudor Partbooks",
+      "topic": "Englische Musik ca. 1510–1580",
+      "methods": [
+        "scan"
+      ],
+      "keywords": "Digitalisierung, digitale Restaurierung, Rekonstruktion"
+    },
+    {
+      "id": "gb-goldsmiths-oxford-transforming-musicology",
+      "group": "gb",
+      "title": "Goldsmiths / Oxford, Transforming Musicology",
+      "topic": "Renaissancepolyphonie, Lautenmusik, weitere Repertoires",
+      "methods": [
+        "analysis",
+        "network"
+      ],
+      "keywords": "Computergestützte Analyse, LOD, musikalische Suche"
+    },
+    {
+      "id": "gb-oxford-digital-libraries-for-musicology",
+      "group": "gb",
+      "title": "Oxford, Digital Libraries for Musicology",
+      "topic": "Digitale musikwissenschaftliche Infrastruktur",
+      "methods": [
+        "catalog",
+        "network"
+      ],
+      "keywords": "Datenbank, LOD, Suchtechnologien"
+    },
+    {
+      "id": "be-ku-leuven-alamire-foundation",
+      "group": "be",
+      "title": "KU Leuven, Alamire Foundation",
+      "topic": "Frankoflämische Polyphonie, Mittelalter und Renaissance",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Quellenforschung, Datenbank, Digitalisierung"
+    },
+    {
+      "id": "be-alamire-digital-lab",
+      "group": "be",
+      "title": "Alamire Digital Lab",
+      "topic": "Historische Handschriften und Drucke",
+      "methods": [
+        "scan"
+      ],
+      "keywords": "Hochauflösende Digitalisierung, Bildverarbeitung"
+    },
+    {
+      "id": "be-idem",
+      "group": "be",
+      "title": "IDEM",
+      "topic": "Historische Musikquellen mit Kontextmaterial",
+      "methods": [
+        "scan",
+        "catalog",
+        "text",
+        "edition"
+      ],
+      "keywords": "Digitalisierung, Datenbank, Texte, Editionen, Aufnahmen",
+      "url": "https://www.alamirefoundation.org/en/output/EN-integrated-database-for-early-music/"
+    },
+    {
+      "id": "be-the-sound-of-music",
+      "group": "be",
+      "title": "The Sound of Music",
+      "topic": "Liturgische Musik des 15. und 16. Jh.",
+      "methods": [
+        "recognition",
+        "analysis"
+      ],
+      "keywords": "OCR, OMR, Machine Learning, Akustik"
+    },
+    {
+      "id": "be-orpheus-instituut-gent",
+      "group": "be",
+      "title": "Orpheus Instituut, Gent",
+      "topic": "Historische Aufführungspraxis und künstlerische Forschung",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, Katalogisierung, künstlerische Forschung"
+    },
+    {
+      "id": "be-ton-koopman-collection",
+      "group": "be",
+      "title": "Ton Koopman Collection",
+      "topic": "Historische Bücher, Noten und Handschriften des 17./18. Jh.",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, bibliografische Erschließung"
+    },
+    {
+      "id": "be-koenigliches-konservatorium-bruessel",
+      "group": "be",
+      "title": "Königliches Konservatorium Brüssel",
+      "topic": "Historische Musikbestände",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, bibliografische Erschließung"
+    },
+    {
+      "id": "fr-centre-de-musique-baroque-de-versailles-philidor",
+      "group": "fr",
+      "title": "Centre de musique baroque de Versailles, PHILIDOR",
+      "topic": "Französische Musik und Theater des 17./18. Jh.",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Datenbank, bibliografische Erschließung, teilweise digitale Quellen",
+      "url": "https://philidor.cmbv.fr/"
+    },
+    {
+      "id": "fr-versailles-musiciens-a-rome-1570-1750",
+      "group": "fr",
+      "title": "Versailles, Musiciens à Rome 1570–1750",
+      "topic": "Historische Musikerbiografien",
+      "methods": [
+        "catalog",
+        "network"
+      ],
+      "keywords": "Prosopografie, Datenbank"
+    },
+    {
+      "id": "fr-musefrem",
+      "group": "fr",
+      "title": "Muséfrem",
+      "topic": "Französische Kirchenmusiker um 1790",
+      "methods": [
+        "catalog",
+        "network"
+      ],
+      "keywords": "Datenbank, Prosopografie, archivalische Quellen"
+    },
+    {
+      "id": "fr-versailles-bibliografische-datenbank",
+      "group": "fr",
+      "title": "Versailles, Bibliografische Datenbank",
+      "topic": "Neuere Forschung zur französischen Barockmusik",
+      "methods": [
+        "catalog"
+      ],
+      "keywords": "Bibliografische Erschließung, strukturierte Literaturdaten"
+    },
+    {
+      "id": "fr-tours-ricercardatalab",
+      "group": "fr",
+      "title": "Tours, RicercarDataLab",
+      "topic": "Renaissance, historische Musikquellen und Personen",
+      "methods": [
+        "catalog",
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Datenbank, teilweise Notenkodierung, computergestützte Analyse",
+      "url": "https://ricercardatalab.cesr.univ-tours.fr/en/"
+    },
+    {
+      "id": "fr-tours-prosopografie-der-renaissancemusiker",
+      "group": "fr",
+      "title": "Tours, Prosopografie der Renaissancemusiker",
+      "topic": "Musikerbiografien, Institutionen, Karrieren",
+      "methods": [
+        "catalog",
+        "network"
+      ],
+      "keywords": "Datenbank, historische Beziehungen"
+    },
+    {
+      "id": "fr-performart",
+      "group": "fr",
+      "title": "PerformArt",
+      "topic": "Aufführungskultur in Rom 1644–1740",
+      "methods": [
+        "catalog",
+        "network"
+      ],
+      "keywords": "Archivalische Quellen, Datenbank, historische Netzwerke"
+    },
+    {
+      "id": "fr-crim-citations-the-renaissance-imitation-mass",
+      "group": "fr",
+      "title": "CRIM – Citations: The Renaissance Imitation Mass",
+      "topic": "Renaissancepolyphonie",
+      "methods": [
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Symbolische Musikdaten, Annotation, computergestützte Analyse"
+    },
+    {
+      "id": "fr-earlymuse",
+      "group": "fr",
+      "title": "EarlyMuse",
+      "topic": "Alte Musik, Forschung, Vermittlung und Digitalisierung",
+      "methods": [
+        "network"
+      ],
+      "keywords": "Wissenschaftliche Vernetzung"
+    },
+    {
+      "id": "de-detmold-paderborn-edirom",
+      "group": "de",
+      "title": "Detmold/Paderborn, Edirom",
+      "topic": "Historisch-kritische Musikeditionen",
+      "methods": [
+        "edition",
+        "notation"
+      ],
+      "keywords": "MEI, digitale Edition, digitale Quellenvergleiche"
+    },
+    {
+      "id": "de-paderborn-beethovens-werkstatt",
+      "group": "de",
+      "title": "Paderborn, Beethovens Werkstatt",
+      "topic": "Kompositorische Entstehungsprozesse",
+      "methods": [
+        "notation",
+        "edition"
+      ],
+      "keywords": "MEI, genetische Musikedition"
+    },
+    {
+      "id": "de-akademie-der-wissenschaften-mainz",
+      "group": "de",
+      "title": "Akademie der Wissenschaften Mainz",
+      "topic": "Musikwissenschaftliche Gesamtausgaben",
+      "methods": [
+        "text",
+        "notation",
+        "edition"
+      ],
+      "keywords": "Digitale Edition, TEI, MEI"
+    },
+    {
+      "id": "de-leipzig-bach-digital",
+      "group": "de",
+      "title": "Leipzig, Bach digital",
+      "topic": "Bach-Familie, historische Noten und Dokumente",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, Datenbank, Kopisten, Wasserzeichen",
+      "url": "https://www.bach-digital.de/"
+    },
+    {
+      "id": "de-leipzig-forschungsportal-bach",
+      "group": "de",
+      "title": "Leipzig, Forschungsportal BACH",
+      "topic": "Archivalische Quellen zur Bach-Familie",
+      "methods": [
+        "catalog",
+        "text",
+        "recognition"
+      ],
+      "keywords": "HTR, strukturierte Transkription, Datenbank",
+      "url": "https://www.saw-leipzig.de/de/forschung/projekte/forschungsportal-bach"
+    },
+    {
+      "id": "de-slub-dresden-schrank-ii",
+      "group": "de",
+      "title": "SLUB Dresden, Schrank II",
+      "topic": "Dresdner Hofmusik des 18. Jh.",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Dokumentiert: Digitalisierung, Katalogisierung; weitere Verfahren prüfen",
+      "atlasId": "schrank-ii"
+    },
+    {
+      "id": "de-slub-dresden-hofkirchenbestaende",
+      "group": "de",
+      "title": "SLUB Dresden, Hofkirchenbestände",
+      "topic": "Kirchenmusik des 18. Jh.",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, Schreiberidentifikation, Wasserzeichen, bibliografische Erschließung",
+      "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+      "atlasId": "hofkirche-kpms"
+    },
+    {
+      "id": "de-musikhochschule-dresden-kapellklang",
+      "group": "de",
+      "title": "Musikhochschule Dresden, Kapellklang",
+      "topic": "Geschichte der Staatskapelle ab 1816",
+      "methods": [
+        "catalog"
+      ],
+      "keywords": "Datenbank, historische Musiker, Instrumente, Aufführungen"
+    },
+    {
+      "id": "de-hu-berlin-hamburg-paderborn-musikedition17",
+      "group": "de",
+      "title": "HU Berlin / Hamburg / Paderborn, Musikedition17",
+      "topic": "Generalbassmusik des 17. Jh.",
+      "methods": [
+        "edition",
+        "software"
+      ],
+      "keywords": "Digitale Edition, flexible Werkgestalten, Editionswerkzeuge",
+      "url": "https://www.musikedition17.uni-hamburg.de/"
+    },
+    {
+      "id": "de-wuerzburg-zentrum-fuer-philologie-und-digitalitaet",
+      "group": "de",
+      "title": "Würzburg, Zentrum für Philologie und Digitalität",
+      "topic": "Historische Texte und Musiktraktate",
+      "methods": [
+        "edition"
+      ],
+      "keywords": "Digitale Philologie, strukturierte Editionen"
+    },
+    {
+      "id": "de-wuerzburg-corpus-monodicum",
+      "group": "de",
+      "title": "Würzburg, Corpus Monodicum",
+      "topic": "Mittelalterliche einstimmige Musik",
+      "methods": [
+        "notation",
+        "edition"
+      ],
+      "keywords": "Musikalische Transkription, digitale Edition"
+    },
+    {
+      "id": "de-hochschule-niederrhein-ipattern",
+      "group": "de",
+      "title": "Hochschule Niederrhein, iPattern",
+      "topic": "Automatische Erkennung historischer Lautentabulaturen",
+      "methods": [
+        "recognition"
+      ],
+      "keywords": "Mustererkennung"
+    },
+    {
+      "id": "de-gesellschaft-fuer-musikforschung",
+      "group": "de",
+      "title": "Gesellschaft für Musikforschung",
+      "topic": "Digitale Musikwissenschaft",
+      "methods": [],
+      "keywords": "Wissenschaftlicher Austausch"
+    },
+    {
+      "id": "at-mozarteum-salzburg-digitale-mozart-edition",
+      "group": "at",
+      "title": "Mozarteum Salzburg, Digitale Mozart-Edition",
+      "topic": "Noten, Briefe, Libretti, wissenschaftliche Editionen",
+      "methods": [
+        "text",
+        "edition"
+      ],
+      "keywords": "Digitale Edition, Volltexte, strukturierte Daten"
+    },
+    {
+      "id": "at-salzburg-dime",
+      "group": "at",
+      "title": "Salzburg, DIME",
+      "topic": "Mozarts musikalische Werke",
+      "methods": [
+        "notation",
+        "edition"
+      ],
+      "keywords": "MEI, Verovio, Editionsvarianten"
+    },
+    {
+      "id": "at-wien-e-laute",
+      "group": "at",
+      "title": "Wien, E-LAUTE",
+      "topic": "Deutsche Lautentabulaturen 1450–1550",
+      "methods": [
+        "text",
+        "notation",
+        "recognition",
+        "network"
+      ],
+      "keywords": "TEI, MEI, LOD, Notenkodierung, OMR"
+    },
+    {
+      "id": "at-graz-tartinians-in-europe",
+      "group": "at",
+      "title": "Graz, Tartinians in Europe",
+      "topic": "Schüler Tartinis und europäische Musikernetzwerke",
+      "methods": [
+        "catalog",
+        "edition",
+        "network"
+      ],
+      "keywords": "Datenbank, digitale Edition, Prosopografie"
+    },
+    {
+      "id": "at-oesterreichische-akademie-der-wissenschaften",
+      "group": "at",
+      "title": "Österreichische Akademie der Wissenschaften",
+      "topic": "Historische Musikeditionen",
+      "methods": [
+        "text",
+        "notation",
+        "edition"
+      ],
+      "keywords": "TEI, MEI, Edirom"
+    },
+    {
+      "id": "se-uppsala-eastman-school-of-music-dueben-collection-database",
+      "group": "se",
+      "title": "Uppsala / Eastman School of Music, Düben Collection Database",
+      "topic": "Musik des 17. und frühen 18. Jh.",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Seit 1987 relationale Datenbank, später Digitalisierung, strukturierte Quellenmetadaten",
+      "url": "https://catmus.musik.uu.se/en/dubendatabasen/about"
+    },
+    {
+      "id": "it-universitaet-bologna-corago",
+      "group": "it",
+      "title": "Universität Bologna, CORAGO",
+      "topic": "Historische italienische Oper ab 1600, Libretti, Aufführungen, Sänger",
+      "methods": [
+        "catalog",
+        "text"
+      ],
+      "keywords": "Datenbank, bibliografische Erschließung, teilweise digitale Libretti",
+      "url": "https://site.unibo.it/corago-dbc/en/project"
+    },
+    {
+      "id": "it-universitaet-padua-lessico-italiano-del-canto",
+      "group": "it",
+      "title": "Universität Padua, Lessico Italiano del Canto",
+      "topic": "Historische Gesangsterminologie vom 16. bis zum frühen 19. Jh.",
+      "methods": [
+        "catalog",
+        "network"
+      ],
+      "keywords": "Terminologische Datenbank, semantische Beziehungen"
+    },
+    {
+      "id": "it-museo-internazionale-e-biblioteca-della-musica-bologna",
+      "group": "it",
+      "title": "Museo internazionale e biblioteca della musica, Bologna",
+      "topic": "Historische Musiktraktate, Stimmbücher und Drucke",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, bibliografische Erschließung"
+    },
+    {
+      "id": "pt-nova-universitaet-lissabon-portuguese-early-music-database",
+      "group": "pt",
+      "title": "NOVA Universität Lissabon, Portuguese Early Music Database",
+      "topic": "Historische Musikquellen überwiegend vor 1650",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, Datenbank, musikalische Incipits",
+      "url": "https://www.pemdatabase.eu/"
+    },
+    {
+      "id": "pt-cesem-archive-of-iberian-polyphony",
+      "group": "pt",
+      "title": "CESEM, Archive of Iberian Polyphony",
+      "topic": "Iberische Polyphonie des 15./16. Jh.",
+      "methods": [
+        "catalog"
+      ],
+      "keywords": "Digitale Quellenerschließung, Datenbank"
+    },
+    {
+      "id": "hu-budapester-musikwissenschaftliches-institut",
+      "group": "hu",
+      "title": "Budapester Musikwissenschaftliches Institut",
+      "topic": "Mittelalterliche Musik, Liturgie, historische Notation",
+      "methods": [
+        "catalog"
+      ],
+      "keywords": "Systematische Quellenklassifikation als Grundlage digitaler Forschung"
+    },
+    {
+      "id": "hu-digital-music-fragmentology-seit-2019",
+      "group": "hu",
+      "title": "Digital Music Fragmentology, seit 2019",
+      "topic": "Historische musikalische Handschriftenfragmente",
+      "methods": [
+        "scan",
+        "catalog"
+      ],
+      "keywords": "Digitalisierung, Datenbank, digitale Rekonstruktion"
+    },
+    {
+      "id": "hu-melodiarium-hungariae-medii-aevi-digitale",
+      "group": "hu",
+      "title": "Melodiarium Hungariae Medii Aevi Digitale",
+      "topic": "Historische liturgische Melodien",
+      "methods": [
+        "catalog",
+        "notation"
+      ],
+      "keywords": "Musikalische Transkription, Klassifikation, Melodiedatenbank",
+      "url": "https://melodiarium.zti.hu/en/"
+    },
+    {
+      "id": "cz-karlsuniversitaet-prag-cantus-index",
+      "group": "cz",
+      "title": "Karlsuniversität Prag, Cantus Index",
+      "topic": "Historische liturgische Gesänge",
+      "methods": [
+        "catalog",
+        "network"
+      ],
+      "keywords": "Vernetzte Forschungsdatenbanken"
+    },
+    {
+      "id": "cz-kooperation-mit-der-schola-motet-cycles",
+      "group": "cz",
+      "title": "Kooperation mit der Schola, Motet Cycles",
+      "topic": "Renaissancepolyphonie",
+      "methods": [
+        "catalog",
+        "notation"
+      ],
+      "keywords": "Datenbank, musikalische Incipits, Verovio"
+    },
+    {
+      "id": "ch-basler-bibliographie-zur-historischen-musikpraxis",
+      "group": "ch",
+      "title": "Basler Bibliographie zur Historischen Musikpraxis",
+      "topic": "Literatur zur Historischen Musikpraxis; 1974, elektronische Fortführung ab 2007",
+      "methods": [
+        "catalog"
+      ],
+      "keywords": "Bibliografische Erschließung, Datenbank"
+    },
+    {
+      "id": "ch-early-music-sources",
+      "group": "ch",
+      "title": "Early Music Sources",
+      "topic": "Quellen zur Alten Musik; 2014",
+      "methods": [
+        "catalog"
+      ],
+      "keywords": "Strukturierte Quellennachweise, digitale Wissensvermittlung"
+    },
+    {
+      "id": "ch-motet-cycles-database",
+      "group": "ch",
+      "title": "Motet Cycles Database",
+      "topic": "2014; Musik ca. 1470–1510",
+      "methods": [
+        "catalog",
+        "notation"
+      ],
+      "keywords": "Datenbank, Verovio, musikalische Incipits",
+      "url": "https://www.fhnw.ch/plattformen/motetcycles/mc-database/"
+    },
+    {
+      "id": "ch-polifonia-sforzesca",
+      "group": "ch",
+      "title": "Polifonia Sforzesca",
+      "topic": "Ab 2018; Renaissance",
+      "methods": [],
+      "keywords": "Musikhistorische Forschungsdaten"
+    },
+    {
+      "id": "ch-vicentino21",
+      "group": "ch",
+      "title": "Vicentino21",
+      "topic": "2020–2024; Traktat von 1555",
+      "methods": [
+        "text",
+        "edition"
+      ],
+      "keywords": "Digitale Edition, historische Texte, Übersetzungen, Musik, Kommentare, Audio",
+      "url": "https://www.forschung.schola-cantorum-basiliensis.ch/de/forschung/vicentino21.html"
+    },
+    {
+      "id": "ch-e-laute",
+      "group": "ch",
+      "title": "E-LAUTE",
+      "topic": "Lautentabulaturen 1450–1550",
+      "methods": [
+        "text",
+        "notation",
+        "recognition",
+        "analysis",
+        "network"
+      ],
+      "keywords": "TEI, MEI, Notenkodierung, LOD, KI, automatische Transkription",
+      "url": "https://www.forschung.schola-cantorum-basiliensis.ch/de/forschung/e-laute.html"
+    },
+    {
+      "id": "ch-carmina-burana-online",
+      "group": "ch",
+      "title": "Carmina Burana Online",
+      "topic": "Mittelalterliche Texte und Melodien",
+      "methods": [
+        "catalog",
+        "text",
+        "edition"
+      ],
+      "keywords": "Digitale Edition, Datenbank, Transkription, Übersetzungen",
+      "url": "https://forschung.schola-cantorum-basiliensis.ch/de/forschung/carmina-burana-online/"
+    },
+    {
+      "id": "ch-musico-pratico",
+      "group": "ch",
+      "title": "Musico Pratico",
+      "topic": "Traktate Pietro Pontios von 1588 und 1595",
+      "methods": [
+        "notation",
+        "edition"
+      ],
+      "keywords": "Digitale Edition, Übersetzungen, musikalische Korpora",
+      "url": "https://www.forschung.schola-cantorum-basiliensis.ch/de/forschung/musico-pratico.html"
+    },
+    {
+      "id": "ch-tartinians-in-europe",
+      "group": "ch",
+      "title": "Tartinians in Europe",
+      "topic": "Ab 2025; historische Musiker des 18. Jh.",
+      "methods": [
+        "catalog",
+        "edition",
+        "network"
+      ],
+      "keywords": "Datenbank, digitale Edition, Prosopografie, historische Netzwerke",
+      "url": "https://tartinians.uni-graz.at/en/"
+    },
+    {
+      "id": "ch-schola-wissenschaftliche-publikationen",
+      "group": "ch",
+      "title": "Schola, wissenschaftliche Publikationen",
+      "topic": "Forschung seit 1933",
+      "methods": [],
+      "keywords": "Ausgewählte digitale Publikationen"
+    },
+    {
+      "id": "ch-schola-diplom-und-masterarbeiten",
+      "group": "ch",
+      "title": "Schola, Diplom- und Masterarbeiten",
+      "topic": "Neuere Forschung",
+      "methods": [],
+      "keywords": "Ausgewählte Arbeiten online"
+    },
+    {
+      "id": "ch-bern-rism-digital-center",
+      "group": "ch",
+      "title": "Bern, RISM Digital Center",
+      "topic": "Internationale historische Musikquellen",
+      "methods": [
+        "catalog",
+        "notation"
+      ],
+      "keywords": "Datenbank, MEI, MARCXML, JSON-LD, Verovio, Solr, musikalische Incipits"
+    },
+    {
+      "id": "tr-scriptott",
+      "group": "tr",
+      "title": "scriptott",
+      "topic": "Historische osmanische Schriftstile",
+      "methods": [
+        "recognition",
+        "software"
+      ],
+      "keywords": "HTR, Kraken, Trainingsdaten, Methodenentwicklung",
+      "url": "https://dbb.iyte.edu.tr/scriptott/",
+      "atlasId": "scriptott"
+    },
+    {
+      "id": "tr-ospa-suryaocr",
+      "group": "tr",
+      "title": "OSPA SuryaOCR",
+      "topic": "Gescannte historische Dokumente",
+      "methods": [
+        "recognition",
+        "software"
+      ],
+      "keywords": "OCR, Python, Docker, CUDA; Integration bestehender Modelle",
+      "url": "https://github.com/iytedbb/OSPA-SuryaOCR"
+    },
+    {
+      "id": "tr-etykette",
+      "group": "tr",
+      "title": "Etykette",
+      "topic": "Wissenschaftliche Transkription und Edition",
+      "methods": [
+        "text",
+        "network",
+        "software"
+      ],
+      "keywords": "TEI, IIIF, XML, Linked Data, Software",
+      "url": "https://dbb.iyte.edu.tr/etykette"
+    },
+    {
+      "id": "tr-tetebbu",
+      "group": "tr",
+      "title": "Tetebbu",
+      "topic": "Historische Textkorpora",
+      "methods": [
+        "analysis"
+      ],
+      "keywords": "NLP, Topic Modeling, RAG, NER",
+      "url": "https://dbb.iyte.edu.tr/tetebbu"
+    },
+    {
+      "id": "tr-ospa-prosopographical-network",
+      "group": "tr",
+      "title": "OSPA Prosopographical Network",
+      "topic": "Historische Personennetzwerke",
+      "methods": [
+        "analysis",
+        "network",
+        "software"
+      ],
+      "keywords": "Flask, React, Neo4j, R, Dublettenerkennung und Netzwerkanalyse",
+      "url": "https://ospa.iyte.edu.tr/"
+    },
+    {
+      "id": "tr-ospa-etymology",
+      "group": "tr",
+      "title": "OSPA Etymology",
+      "topic": "Sprachliche Herkunft von Wörtern",
+      "methods": [
+        "analysis",
+        "software"
+      ],
+      "keywords": "Neuronale Netze, REST API",
+      "url": "https://ospa.iyte.edu.tr/etimoloji"
+    },
+    {
+      "id": "tr-cisa",
+      "group": "tr",
+      "title": "CISA",
+      "topic": "Historische Beziehungen in Texten",
+      "methods": [
+        "analysis"
+      ],
+      "keywords": "NLP, Sentiment Analysis",
+      "url": "https://huggingface.co/dbbiyte/CISA-BERTurk-sentiment"
+    },
+    {
+      "id": "tr-digital-ottoman-corpora",
+      "group": "tr",
+      "title": "Digital Ottoman Corpora",
+      "topic": "Osmanische historische Texte",
+      "methods": [
+        "text",
+        "recognition",
+        "edition",
+        "analysis"
+      ],
+      "keywords": "HTR, Texttranskription, digitale Edition, Textanalyse; Eigenentwicklung im Detail prüfen",
+      "url": "https://www.digitalottomancorpora.org/"
+    },
+    {
+      "id": "tr-symbtr",
+      "group": "tr",
+      "title": "SymbTr",
+      "topic": "Türkische Makam-Musik",
+      "methods": [
+        "notation"
+      ],
+      "keywords": "Symbolische Notendaten, MusicXML, MIDI, Text; mikrotonale Repräsentation; OMR-Nutzung gesondert prüfen",
+      "url": "https://github.com/MTG/SymbTr"
+    },
+    {
+      "id": "tr-compmusic-ottoman-turkish-makam",
+      "group": "tr",
+      "title": "CompMusic – Ottoman-Turkish Makam",
+      "topic": "Traditionelle Musik, Tonaufnahmen und Noten",
+      "methods": [
+        "analysis",
+        "software"
+      ],
+      "keywords": "MIR, Audio-Noten-Synchronisierung, Algorithmen, Software; OMR-Nutzung gesondert prüfen",
+      "url": "https://compmusic.upf.edu/datasets"
+    },
+    {
+      "id": "tr-corpus-musicae-ottomanicae-cmo",
+      "group": "tr",
+      "title": "Corpus Musicae Ottomanicae (CMO)",
+      "topic": "Osmanische Kunstmusik des 19. Jh., Hampartsum und europäische Notation",
+      "methods": [
+        "catalog",
+        "notation",
+        "edition"
+      ],
+      "keywords": "MEI, digitale kritische Edition, Quellenkataloge; OMR-Nutzung gesondert prüfen",
+      "url": "https://www.uni-muenster.de/CMO-Edition/muenster/muenster.html"
+    },
+    {
+      "id": "jp-pre-modern-japanese-text-dataset",
+      "group": "jp",
+      "title": "Pre-Modern Japanese Text Dataset",
+      "topic": "Historische japanische Bücher",
+      "methods": [
+        "scan"
+      ],
+      "keywords": "Digitalisierung, offene Forschungsdaten",
+      "url": "https://codh.rois.ac.jp/pmjt/"
+    },
+    {
+      "id": "jp-kuzushiji-dataset",
+      "group": "jp",
+      "title": "Kuzushiji Dataset",
+      "topic": "Historische japanische Schriftzeichen",
+      "methods": [
+        "software"
+      ],
+      "keywords": "Annotierte Trainingsdaten",
+      "url": "https://codh.rois.ac.jp/char-shape/"
+    },
+    {
+      "id": "jp-kuronet-2019",
+      "group": "jp",
+      "title": "KuroNet (2019)",
+      "topic": "Historische Schriftzeichen",
+      "methods": [
+        "recognition",
+        "analysis"
+      ],
+      "keywords": "OCR/HTR, Deep Learning, Residual U-Net",
+      "url": "https://codh.rois.ac.jp/kuronet/"
+    },
+    {
+      "id": "jp-miwo-2021",
+      "group": "jp",
+      "title": "Miwo (2021)",
+      "topic": "Schrifterkennung per Smartphone",
+      "methods": [
+        "recognition",
+        "analysis",
+        "software"
+      ],
+      "keywords": "Eigene Anwendung, KI",
+      "url": "https://codh.rois.ac.jp/miwo/index.html.en"
+    },
+    {
+      "id": "jp-ruri-2022",
+      "group": "jp",
+      "title": "RURI (2022)",
+      "topic": "Weiterentwickeltes Erkennungsmodell",
+      "methods": [
+        "recognition",
+        "analysis"
+      ],
+      "keywords": "ML, Object Detection",
+      "url": "https://codh.rois.ac.jp/miwo/index.html.en"
+    },
+    {
+      "id": "cn-china-biographical-database-cbdb",
+      "group": "cn",
+      "title": "China Biographical Database (CBDB)",
+      "topic": "Biografische Datenbank zu China; Harvard, Peking University, Academia Sinica",
+      "methods": [
+        "catalog",
+        "analysis",
+        "network",
+        "software"
+      ],
+      "keywords": "Relationale Datenbank, Prosopografie, GIS, Netzwerkanalyse; NLP/NER und Suchsoftware im Projektumfeld",
+      "url": "https://cbdb.hsites.harvard.edu/"
+    },
+    {
+      "id": "cn-cbdb-suchsystem",
+      "group": "cn",
+      "title": "CBDB-Suchsystem",
+      "topic": "Suchsystem zur China Biographical Database; Peking University",
+      "methods": [
+        "software"
+      ],
+      "keywords": "Eigene Open-Source-Suchsoftware",
+      "url": "https://pkudh.org/en/project/cbdb/"
+    },
+    {
+      "id": "cn-china-historical-gis",
+      "group": "cn",
+      "title": "China Historical GIS",
+      "topic": "Historische Geografie Chinas; Harvard, Fudan University",
+      "methods": [
+        "network"
+      ],
+      "keywords": "GIS, Datenmodellierung"
+    },
+    {
+      "id": "cn-compmusic-jingju",
+      "group": "cn",
+      "title": "CompMusic – Jingju",
+      "topic": "Internationales Projekt zur Peking-Oper",
+      "methods": [
+        "notation",
+        "analysis"
+      ],
+      "keywords": "Notenkodierung, MusicXML, Web Scraping, NLP, MIR",
+      "url": "https://compmusic.upf.edu/datasets"
+    },
+    {
+      "id": "tw-academia-sinica-center-for-digital-cultures",
+      "group": "tw",
+      "title": "Academia Sinica – Center for Digital Cultures",
+      "topic": "Digitale Kultur- und Textressourcen",
+      "methods": [
+        "catalog",
+        "text",
+        "analysis",
+        "network"
+      ],
+      "keywords": "Textauszeichnung, Korpusvergleich, NLP, GIS, Forschungsdatenbanken",
+      "url": "https://www.ascdc.sinica.edu.tw/en/resources.jsp"
+    },
+    {
+      "id": "in-compmusic-carnatic",
+      "group": "in",
+      "title": "CompMusic – Carnatic",
+      "topic": "Traditionelle südindische Musik",
+      "methods": [
+        "analysis"
+      ],
+      "keywords": "Kulturspezifische MIR-Methoden, Raga, Rhythmus, Intonation, Annotierung",
+      "url": "https://compmusic.upf.edu/datasets"
+    },
+    {
+      "id": "in-compmusic-hindustani",
+      "group": "in",
+      "title": "CompMusic – Hindustani",
+      "topic": "Traditionelle nordindische Musik",
+      "methods": [
+        "catalog",
+        "analysis"
+      ],
+      "keywords": "Audio/Noten/Metadaten, ML, melodische Ähnlichkeit, manuelle Kodierung",
+      "url": "https://compmusic.upf.edu/datasets"
+    },
+    {
+      "id": "sg-national-university-of-singapore-chinese-southeast-asia-coll",
+      "group": "sg",
+      "title": "National University of Singapore – Chinese Southeast Asia Collection",
+      "topic": "Historische Text- und Sammlungsmaterialien",
+      "methods": [
+        "scan",
+        "text"
+      ],
+      "keywords": "Digitalisierung, Bereitstellung, Volltexterschließung"
+    },
+    {
+      "id": "sg-national-university-of-singapore-texts-heritage-and-culture",
+      "group": "sg",
+      "title": "National University of Singapore – Texts, Heritage and Culture",
+      "topic": "Mehrsprachige Kulturerbe- und Textkorpora",
+      "methods": [
+        "analysis",
+        "network"
+      ],
+      "keywords": "NLP, multimodale Analyse, historische Netzwerke",
+      "url": "https://cssh.nus.edu.sg/texts-heritage-and-culture/"
+    },
+    {
+      "id": "kr-munkwa-project-harvard",
+      "group": "kr",
+      "title": "Munkwa Project (Harvard)",
+      "topic": "Historische Beamtenbiografien; 1967–2001",
+      "methods": [
+        "catalog"
+      ],
+      "keywords": "Datenbank"
+    },
+    {
+      "id": "kr-annalen-der-joseon-dynastie-national-institute-of-korean-his",
+      "group": "kr",
+      "title": "Annalen der Joseon-Dynastie (National Institute of Korean History)",
+      "topic": "Koreanische Übersetzungen der Annalen; 1995/2005",
+      "methods": [
+        "scan"
+      ],
+      "keywords": "Digitalisierung, Online-Zugang",
+      "url": "https://sillok.history.go.kr/"
+    },
+    {
+      "id": "kr-institute-for-the-translation-of-korean-classics-systran",
+      "group": "kr",
+      "title": "Institute for the Translation of Korean Classics / Systran",
+      "topic": "Übersetzung historischer Texte; 2017–2018",
+      "methods": [
+        "analysis"
+      ],
+      "keywords": "Neuronale Übersetzung"
+    },
+    {
+      "id": "kr-korea-university-forschungsansaetze",
+      "group": "kr",
+      "title": "Korea University, Forschungsansätze",
+      "topic": "Rekonstruktion beschädigter Texte; 2026",
+      "methods": [
+        "analysis"
+      ],
+      "keywords": "Semantische Suche, NER; konkrete Projekte noch identifizieren"
+    },
+    {
+      "id": "kr-classical-chinese-text-interpreter-ccti",
+      "group": "kr",
+      "title": "Classical Chinese Text Interpreter (CCTI)",
+      "topic": "Interpretation klassischer chinesischer Texte, kollaborative Lehre; 2026",
+      "methods": [
+        "catalog",
+        "text",
+        "analysis",
+        "network",
+        "software"
+      ],
+      "keywords": "LLM-APIs, XML, Ontologien, Datenbank, Wiki, wissenschaftliche Validierung",
+      "url": "https://www.accesson.kr/kjdh/v.3/2/1/60435?view=pubreader"
+    }
+  ]
+}

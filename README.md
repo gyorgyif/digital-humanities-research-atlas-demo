@@ -3,6 +3,7 @@
 **Digital Musicology · Historical Sources · Research Software Engineering**
 
 **[Öffentliche, interaktive Demo öffnen](https://gyorgyif.github.io/digital-humanities-research-atlas-demo/)**
+· **[Internationale Recherche: 116 Einträge nach Ländern](https://gyorgyif.github.io/digital-humanities-research-atlas-demo/recherche.html)**
 
 Musik ist der fachliche Schwerpunkt; vergleichbare Methoden und Technologien aus anderen geisteswissenschaftlichen Disziplinen gehören ausdrücklich zum Atlas.
 
@@ -227,6 +228,20 @@ Angaben zu Formen, Methoden, Personen, Institutionen und Quellen. Die
 Suchbegriffe können kombiniert werden; bei gewähltem Status ohne Form
 genügt eine passende Erschließungsform pro Projekt. Die Originaltexte der
 Forschungsdaten bleiben unverändert.
+
+### Seite „Internationale Recherche“
+
+`recherche.html` zeigt die 116 Recherchekandidaten aus
+[Dokument 01](research/01-forschungsatlas.md) und
+[Dokument 02](research/02-globale-perspektiven.md) nach Ländern, mit Suche und
+Filter. Die Einträge sind **noch nicht einzeln geprüft** und bleiben deshalb
+getrennt von den belegten Projekten im Atlas. Namensstichworte aus den
+Dokumenten werden nicht angezeigt, weil sie ungeprüfte Suchhilfen sind.
+
+Die Daten stehen in `frontend/public/data/research-inventory.json` und werden
+von Hand gepflegt: Wer in den Markdown-Dokumenten einen Eintrag ergänzt, trägt
+ihn dort ebenfalls ein. Hat ein Eintrag ein geprüftes Dossier im Atlas,
+verweist `atlasId` darauf.
 
 ### Veröffentlichung über GitHub Pages
 
