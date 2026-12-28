@@ -179,3 +179,6 @@ $seed$;
 
 -- Load the controlled vocabularies and material assignments after the base seed.
 \ir seed-reference-data.sql
+
+-- Additional source-reviewed SLUB project records.
+\ir seed-slub.sql

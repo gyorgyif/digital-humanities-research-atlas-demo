@@ -29,7 +29,7 @@ SELECT p.id AS project_id, p.title, p.short_name, p.start_year, p.end_year,
            SELECT string_agg(m.code, ', ' ORDER BY m.code)
            FROM project_methods pm JOIN methods m ON m.id = pm.method_id
            WHERE pm.project_id = p.id AND pm.assessment = 'documented_use'
-             AND m.code IN ('OCR', 'HTR', 'OMR', 'TEI', 'MEI', 'RDF')
+             AND m.code IN ('OCR', 'HTR', 'OMR', 'TEI', 'MEI', 'RDF', 'STRUCT')
        ), 'none recorded') AS machine_readable_approaches,
        COALESCE((
            SELECT string_agg(DISTINCT t.name, ', ' ORDER BY t.name)

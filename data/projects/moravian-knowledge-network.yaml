@@ -1,0 +1,161 @@
+# Curated research record; SQL remains the executable seed.
+schema_version: '0.2'
+id: moravian-knowledge-network
+project:
+  title: Moravian Knowledge Network — Herrnhutische Wissensarchive
+  short_name: Moravian Knowledge Network
+  start_year: null
+  end_year: null
+  status: unknown
+  website: https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive
+  description: Collaborative transcription of historical Kurrent manuscripts and training for automatic
+    text recognition.
+  research_focus: Travel accounts and other manuscript texts in the Gemein-Nachrichten of the Moravian
+    Church.
+  evidence:
+  - source: MORAVIAN
+    passage: work
+    role: supports
+institutions:
+- id: slub-dresden
+  name: Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden
+  short_name: SLUB Dresden
+  institution_type: research library
+  city: Dresden
+  country_code: DE
+  website: https://www.slub-dresden.de/
+  role: research partner and TextLab
+  evidence:
+  - source: MORAVIAN
+    passage: work
+    role: supports
+  - source: MORAVIANBOOK
+    passage: work
+    role: supports
+- id: tu-dresden
+  name: Technische Universität Dresden
+  short_name: TU Dresden
+  institution_type: university
+  city: Dresden
+  country_code: DE
+  website: https://tu-dresden.de/
+  role: research partner
+  evidence:
+  - source: MORAVIAN
+    passage: work
+    role: supports
+  - source: MORAVIANBOOK
+    passage: work
+    role: supports
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - source: MORAVIAN
+    passage: work
+    role: supports
+material_types:
+- code: HISTORICAL_TEXT_MANUSCRIPT
+  evidence:
+  - source: MORAVIAN
+    passage: work
+    role: supports
+methods:
+- code: HTR
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Confirmed training of recognition software using checked transcriptions; complete automatic corpus
+    not verified.
+  evidence:
+  - source: MORAVIAN
+    passage: work
+    role: supports
+technologies:
+- name: XML
+  type: data_format
+  relationship: uses
+  assessment: planned
+  assessed_on: '2026-12-27'
+  notes: XML encoding is described as part of the workflow; particular schema not established.
+  evidence:
+  - source: MORAVIANBOOK
+    passage: work
+    role: supports
+activities:
+- activity: digital_scholarly_processing
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Collaborative checked transcriptions and training workflow.
+  evidence:
+  - source: MORAVIAN
+    passage: work
+    role: supports
+researchers:
+- full_name: Juan Garcés
+  role: XML workflow
+  evidence:
+  - source: MORAVIANBOOK
+    passage: work
+    role: supports
+- full_name: Alexander Lasch
+  role: TU Dresden cooperation
+  evidence:
+  - source: MORAVIANBOOK
+    passage: work
+    role: supports
+  - source: MORAVIANTU
+    passage: cooperation
+    role: supports
+scope_limits:
+- statement: Date boundaries, recognition engine, XML schema and completeness of the final dataset are
+    not established. Not a music-only project.
+  evidence:
+  - source: MORAVIAN
+    passage: work
+    role: supports
+sources:
+  MORAVIAN:
+    title: Erschließung der Herrnhutischen Wissensarchive
+    type: institution_website
+    url: https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive
+    accessed_on: '2026-12-27'
+    passages:
+      work:
+        locator: Narrative on Transkriptionen of Gemein-Nachrichten
+        summary: SLUB cooperates in Moravian Knowledge Network. Citizen transcriptions of Kurrent manuscripts,
+          supplemented by TU Dresden transcriptions, train automated recognition; text corpus is the goal.
+  MORAVIANBOOK:
+    title: Projektmanagement und Digital Humanities — Zur klugen Gestaltung der Zusammenarbeit
+    type: book_chapter
+    url: https://www.ssoar.info/ssoar/bitstream/handle/document/94812/ssoar-2024-cremer_et_al-Projektmanagement_und_Digital_Humanities_Zur.pdf#page=104
+    accessed_on: '2026-12-27'
+    publication_year: 2024
+    passages:
+      work:
+        locator: Moravian Knowledge Network, pp. 102–103
+        summary: Cooperation with TU Dresden (Prof. Lasch) and SLUB TextLab; training on checked transcriptions;
+          Juan Garcés responsible for XML creation, described as part of workflow.
+  MORAVIANTU:
+    title: Digital Herrnhut — virTUos, TU Dresden
+    type: institution_website
+    url: https://tu-dresden.de/bereichsuebergreifendes/virtuos/einzelvorhaben/digitalherrnhut
+    accessed_on: '2026-12-27'
+    passages:
+      cooperation:
+        locator: Moravian Knowledge Network and publications
+        summary: Names Alexander Lasch, Juan Garcés and Kay-Michael Würzner for connected collaborative
+          workshops; Lasch directs Digital Herrnhut, a related but distinct project.
+project_sources:
+- source: MORAVIAN
+  locator: Narrative on Transkriptionen of Gemein-Nachrichten
+  notes: SLUB cooperates in Moravian Knowledge Network. Citizen transcriptions of Kurrent manuscripts,
+    supplemented by TU Dresden transcriptions, train automated recognition; text corpus is the goal.
+- source: MORAVIANBOOK
+  locator: Moravian Knowledge Network, pp. 102–103
+  notes: Cooperation with TU Dresden (Prof. Lasch) and SLUB TextLab; training on checked transcriptions;
+    Juan Garcés responsible for XML creation, described as part of workflow.
+- source: MORAVIANTU
+  locator: Moravian Knowledge Network and publications
+  notes: Names Alexander Lasch, Juan Garcés and Kay-Michael Würzner for connected collaborative workshops;
+    Lasch directs Digital Herrnhut, a related but distinct project.

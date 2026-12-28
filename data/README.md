@@ -1,7 +1,6 @@
 # Research records (YAML draft format)
 
-One file per research project. These first two records mirror the relational
-demo data in `database/seed.sql` and `database/seed-reference-data.sql`.
+One file per research project. These eight pilot records mirror the relational demo data in `database/seed.sql`, `database/seed-reference-data.sql` and `database/seed-slub.sql`.
 The YAML files include additional source locators and scope notes for review.
 They are **not yet imported automatically**. SQL remains the executable seed
 for the current application.
@@ -12,7 +11,7 @@ for the current application.
   (the `id` strings). These are draft identifiers, not PostgreSQL primary keys.
 - Use the year of the research project, not the date of the historical source.
 - Store country codes on institutions, not on projects.
-- Use controlled codes for methods and material categories; see the SQL seed.
+- Use controlled codes for methods and material categories; see the SQL seed. `STRUCT` records structured extraction of historical source data; `INC` denotes incipit indexing, not full-score encoding.
 - Register sources once in the local `sources` map. Evidence points to a source
   key and a named passage, whose locator and paraphrase make review possible.
 - Record atlas classifications as classifications, not claims that a project

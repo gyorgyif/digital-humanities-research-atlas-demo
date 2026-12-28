@@ -1,0 +1,171 @@
+# Curated research record; SQL remains the executable seed.
+schema_version: '0.2'
+id: dresdner-opernarchiv-digital
+project:
+  title: Dresdner Opernarchiv digital
+  short_name: Opernarchiv digital
+  start_year: 2012
+  end_year: 2015
+  status: ended
+  website: https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital
+  description: Digitization and structured online access to manuscripts of c. 650 operas; 834,117 scans
+    reported.
+  research_focus: Opera performance sources from 1765–1900.
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+  - source: EICHHOLZ
+    passage: opera
+    role: supports
+institutions:
+- id: slub-dresden
+  name: Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden
+  short_name: SLUB Dresden
+  institution_type: research library
+  city: Dresden
+  country_code: DE
+  website: https://www.slub-dresden.de/
+  role: host institution
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+- name: Digital Musicology
+  classification: atlas_classification
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+material_types:
+- code: HISTORICAL_MUSIC_NOTATION
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+methods:
+- code: DIG
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Full digitization reported for the project collection.
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+- code: CAT
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Existing RISM records refined.
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+- code: INC
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Notated and text incipits added in the 2012–2015 project.
+  evidence:
+  - source: EICHHOLZ
+    passage: opera
+    role: supports
+technologies:
+- name: RISM
+  type: platform
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Public catalogue records.
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+activities:
+- activity: image_digitization
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: 834,117 scans reported by the library.
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+- activity: digital_scholarly_processing
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Catalogue and structural navigation support access.
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+  - source: EICHHOLZ
+    passage: opera
+    role: supports
+researchers: []
+scope_limits:
+- statement: The earlier RISM cataloguing project (1993–1997) was separate; Ortrun Landmann is documented
+    for that earlier project, not assigned to the later digitization team.
+  evidence:
+  - source: OPERA
+    passage: project
+    role: supports
+sources:
+  OPERA:
+    title: Dresdner Opernarchiv digital
+    type: institution_website
+    url: https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital
+    accessed_on: '2026-12-27'
+    passages:
+      project:
+        locator: Beschreibung
+        summary: About 1,200 manuscripts for about 650 operas, sources dating 1765–1900; 834,117 scans
+          reported. The digitized collection is structured and accessible with RISM catalogue links.
+  EICHHOLZ:
+    title: Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner
+      Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“
+      der SLUB Dresden
+    type: journal_article
+    url: https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf
+    accessed_on: '2026-12-27'
+    authors: Nina Eichholz
+    publication_year: 2016
+    doi: 10.1515/bd-2016-0023
+    citation: Bibliotheksdienst 50(2), 210–225.
+    passages:
+      team:
+        locator: p. 212, section 1
+        summary: 'Nina Eichholz and Roberto Scoccimarro: scholarly cataloguing; Claudia Lubkoll: watermark
+          identification; Sylvie Reinelt: digitization preparation and follow-up.'
+      workflow:
+        locator: pp. 219–220, section 4.1
+        summary: Goobi manages digitization; SWB identifiers connect records. The project automatically
+          maps Kallisto MARC fields to PICA, unlike the earlier manual WinIBW process.
+      schrank:
+        locator: p. 219, section 4.1; p. 223, section 4.2
+        summary: For Schrank II, Kallisto records provided metadata manually transferred in WinIBW. Earlier
+          project established specialized copyist and watermark catalogues.
+      structure:
+        locator: pp. 221–223, sections 4.1–4.2
+        summary: Digital facsimiles are structured using text and notation incipits, individual parts
+          and constituent works; images and metadata enter preservation.
+      opera:
+        locator: p. 211, footnote 1
+        summary: Ortrun Landmann catalogued the opera archive in RISM in 1993–1997; the 2012–2015 follow-up
+          added incipits and digitized the sources.
+project_sources:
+- source: OPERA
+  locator: Beschreibung
+  notes: About 1,200 manuscripts for about 650 operas, sources dating 1765–1900; 834,117 scans reported.
+    The digitized collection is structured and accessible with RISM catalogue links.
+- source: EICHHOLZ
+  locator: p. 211, footnote 1
+  notes: Ortrun Landmann catalogued the opera archive in RISM in 1993–1997; the 2012–2015 follow-up added
+    incipits and digitized the sources.

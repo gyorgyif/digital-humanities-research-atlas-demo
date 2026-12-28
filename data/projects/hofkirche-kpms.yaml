@@ -1,0 +1,248 @@
+# Curated research record; SQL remains the executable seed.
+schema_version: '0.2'
+id: hofkirche-kpms
+project:
+  title: Dresdner Hofkirche und Königliche Privat-Musikaliensammlung
+  short_name: Hofkirche / KPMS
+  start_year: 2013
+  end_year: 2016
+  status: ended
+  website: https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche
+  description: Digitized 2,300 musical sources and documented more than 1,700 in RISM; virtual reunion
+    of 65 manuscripts held elsewhere.
+  research_focus: Court church music and the Royal Private Music Collection of the Saxon-Polish union.
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+institutions:
+- id: slub-dresden
+  name: Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden
+  short_name: SLUB Dresden
+  institution_type: research library
+  city: Dresden
+  country_code: DE
+  website: https://www.slub-dresden.de/
+  role: host institution
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+- name: Digital Musicology
+  classification: atlas_classification
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+material_types:
+- code: HISTORICAL_MUSIC_NOTATION
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+methods:
+- code: DIG
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Digital facsimiles of musical sources.
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+- code: CAT
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Detailed catalogue records, copyists, watermarks and provenance.
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+- code: INC
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Text and music incipits anchor individual sections and catalogue entries.
+  evidence:
+  - source: EICHHOLZ
+    passage: structure
+    role: supports
+technologies:
+- name: RISM
+  type: platform
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Music source database and catalogue.
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+- name: Kallisto
+  type: software
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Historical cataloguing client creating RISM records.
+  evidence:
+  - source: EICHHOLZ
+    passage: workflow
+    role: supports
+- name: Goobi
+  type: software
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Historical digitization workflow software.
+  evidence:
+  - source: EICHHOLZ
+    passage: workflow
+    role: supports
+- name: MARC
+  type: data_standard
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Catalogue information mapped to PICA fields.
+  evidence:
+  - source: EICHHOLZ
+    passage: workflow
+    role: supports
+- name: PICA
+  type: data_standard
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Union catalogue field mapping.
+  evidence:
+  - source: EICHHOLZ
+    passage: workflow
+    role: supports
+activities:
+- activity: image_digitization
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: 2,300 digitized musical sources across the participating holdings.
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+- activity: digital_scholarly_processing
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Source metadata, copyists, watermarks, incipits and structured image navigation.
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+  - source: EICHHOLZ
+    passage: structure
+    role: supports
+researchers:
+- full_name: Nina Eichholz
+  role: scholarly cataloguing
+  evidence:
+  - source: EICHHOLZ
+    passage: team
+    role: supports
+- full_name: Roberto Scoccimarro
+  role: scholarly cataloguing
+  evidence:
+  - source: EICHHOLZ
+    passage: team
+    role: supports
+- full_name: Claudia Lubkoll
+  role: watermark identification
+  evidence:
+  - source: EICHHOLZ
+    passage: team
+    role: supports
+- full_name: Sylvie Reinelt
+  role: digitization preparation and follow-up
+  evidence:
+  - source: EICHHOLZ
+    passage: team
+    role: supports
+scope_limits:
+- statement: Incipits and structured descriptions are not a full machine-readable score. Software names
+    describe the historical project workflow, not necessarily the current stack.
+  evidence:
+  - source: SLUB
+    passage: hofkirche
+    role: supports
+sources:
+  SLUB:
+    title: SLUB Dresden — project on the music collections of the Court Church and Royal Private Music
+      Collection
+    type: institution_website
+    url: https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche
+    accessed_on: '2026-12-27'
+    passages:
+      schrank_ii:
+        locator: Beschreibung, opening paragraph about Schrank II (2008–2011)
+        summary: More than 1,750 instrumental sources, including 19 Vivaldi autographs, were catalogued
+          and digitized in 2008–2011.
+      hofkirche:
+        locator: Beschreibung; Laufzeit
+        summary: '2013–2016 project: more than 1,700 sources described in RISM; 2,300 digitized items,
+          including 65 items held elsewhere; 600 scribal hands and 1,200 watermarks documented.'
+      contact:
+        locator: Ansprechpartner
+        summary: Barbara Wiermann is listed as head of music and project contact.
+  EICHHOLZ:
+    title: Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner
+      Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“
+      der SLUB Dresden
+    type: journal_article
+    url: https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf
+    accessed_on: '2026-12-27'
+    authors: Nina Eichholz
+    publication_year: 2016
+    doi: 10.1515/bd-2016-0023
+    citation: Bibliotheksdienst 50(2), 210–225.
+    passages:
+      team:
+        locator: p. 212, section 1
+        summary: 'Nina Eichholz and Roberto Scoccimarro: scholarly cataloguing; Claudia Lubkoll: watermark
+          identification; Sylvie Reinelt: digitization preparation and follow-up.'
+      workflow:
+        locator: pp. 219–220, section 4.1
+        summary: Goobi manages digitization; SWB identifiers connect records. The project automatically
+          maps Kallisto MARC fields to PICA, unlike the earlier manual WinIBW process.
+      schrank:
+        locator: p. 219, section 4.1; p. 223, section 4.2
+        summary: For Schrank II, Kallisto records provided metadata manually transferred in WinIBW. Earlier
+          project established specialized copyist and watermark catalogues.
+      structure:
+        locator: pp. 221–223, sections 4.1–4.2
+        summary: Digital facsimiles are structured using text and notation incipits, individual parts
+          and constituent works; images and metadata enter preservation.
+      opera:
+        locator: p. 211, footnote 1
+        summary: Ortrun Landmann catalogued the opera archive in RISM in 1993–1997; the 2012–2015 follow-up
+          added incipits and digitized the sources.
+project_sources:
+- source: SLUB
+  locator: Beschreibung; Laufzeit
+  notes: '2013–2016 project: more than 1,700 sources described in RISM; 2,300 digitized items, including
+    65 items held elsewhere; 600 scribal hands and 1,200 watermarks documented.'
+- source: EICHHOLZ
+  locator: pp. 221–223, sections 4.1–4.2
+  notes: Digital facsimiles are structured using text and notation incipits, individual parts and constituent
+    works; images and metadata enter preservation.
+- source: EICHHOLZ
+  locator: pp. 219–220, section 4.1
+  notes: Goobi manages digitization; SWB identifiers connect records. The project automatically maps Kallisto
+    MARC fields to PICA, unlike the earlier manual WinIBW process.
+- source: EICHHOLZ
+  locator: p. 212, section 1
+  notes: 'Nina Eichholz and Roberto Scoccimarro: scholarly cataloguing; Claudia Lubkoll: watermark identification;
+    Sylvie Reinelt: digitization preparation and follow-up.'

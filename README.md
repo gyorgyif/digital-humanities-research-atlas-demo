@@ -1,6 +1,8 @@
-# DH Research Database
+# Digital Humanities Research Atlas
 
-**Ein Forschungsatlas für Digital Humanities und Digital Musicology.**
+**Digital Musicology · Historical Sources · Research Software Engineering**
+
+Musik ist der fachliche Schwerpunkt; vergleichbare Methoden und Technologien aus anderen geisteswissenschaftlichen Disziplinen gehören ausdrücklich zum Atlas.
 
 Wie werden historische Texte, Musikquellen und Archivbestände digital erschlossen?
 Welche Projekte machen Quelleninhalte maschinenlesbar, welche entwickeln
@@ -14,9 +16,7 @@ und Hochschullehre. Die Software soll eine wachsende, quellenkritische
 Bestandsaufnahme systematisch durchsuchbar machen.
 
 **Status:** lauffähiger, lesender Java/PostgreSQL-Prototyp (27. Dezember 2026).
-Die Rechercheinventare führen 116 Recherchekandidaten (Einträge inklusive möglicher Überschneidungen). Die Recherche ist damit umfangreicher als der implementierte Datenbestand: Zwei
-quellenbelegte Pilotdatensätze sind derzeit relational erfasst. Weitere
-Forschungskandidaten werden erst nach Prüfung schrittweise importiert.
+Die Rechercheinventare führen 116 Recherchekandidaten (Einträge inklusive möglicher Überschneidungen). Die Recherche ist damit umfangreicher als der implementierte Datenbestand: Der SQL-Seed enthält acht quellenbezogene Pilotdatensätze, davon sieben im Dresdner SLUB-Forschungsumfeld. Weitere Forschungskandidaten werden erst nach Prüfung schrittweise importiert. Die Dresdner Fallstudie ergänzt das ursprüngliche Inventar; die Zahlen sind keine Gesamtzählung eindeutiger Projekte.
 
 ## Forschungsdokumentation
 
@@ -27,7 +27,8 @@ Die folgenden Dokumente gehören zum Kern des Projekts, nicht nur zum technische
 | [Forschungsatlas Digital Musicology](research/01-forschungsatlas.md) | Internationale Rechercheübersicht: Nordamerika, Europa, Schweiz; historische Musiktraktate, Notation, Editionen und Forschungsinfrastrukturen |
 | [Globale DH-Perspektiven](research/02-globale-perspektiven.md) | Türkei, Japan, China, Taiwan, Indien, Singapur und Südkorea; historische Text- und Musikdaten, KI, Datenmodelle |
 | [Forschungsdesign und Datenmodell](research/03-forschungsdesign.md) | Methodische Unterscheidungen, Quellenprovenienz, Themen und technische Weiterentwicklung |
-| [Strukturierte Forschungsdaten (YAML)](data/README.md) | Zwei erste überprüfbare Datensätze mit Quellenkürzeln und Fundstellen |
+| [SLUB Dresden: vertiefte Fallstudie](research/04-slub-dresden.md) | Musikbestände, Handschriften, Briefe, Wirtschaftsquellen, Infrastruktur und belegte Beteiligungen |
+| [Strukturierte Forschungsdaten (YAML)](data/README.md) | Acht Pilotdatensätze mit Quellenkürzeln und Fundstellen |
 
 **Wichtig:** Die Rechercheinventare kennzeichnen offene Prüfaufträge als solche.
 Sie sind keine abschließend verifizierte Bibliografie und keine Bewertung ganzer
@@ -45,7 +46,7 @@ die jeweiligen Projektbelege.
 - Lesende Datenbankrolle; Passwort ausschließlich über eine Umgebungsvariable.
 - DBML-Datenmodell, SQL-Schema, ergänzende Constraints und eine Migration zur
   Erweiterung des bereits bestehenden Modells.
-- Zwei YAML-Entwürfe mit nachvollziehbaren Quellenverweisen; momentan wird die
+- Acht YAML-Entwürfe mit nachvollziehbaren Quellenverweisen; momentan wird die
   relationale Demo durch SQL und noch nicht durch einen YAML-Importer befüllt.
 
 ## Datenmodell
@@ -71,7 +72,7 @@ Voraussetzungen: Java 21, Maven, PostgreSQL 17 (Schema verlangt mindestens
 PostgreSQL 15 für null-sichere Eindeutigkeitsregeln), ein laufender
 PostgreSQL-Server und ein lokaler Datenbankbenutzer mit Berechtigung zur Erstellung
 einer Datenbank. Die folgenden Schritte sind für eine **neue, leere Datenbank**.
-Eine existierende Installation nicht erneut initialisieren.
+Eine existierende Installation nicht erneut initialisieren. Wer bereits die erste Demonstrationsdatenbank mit zwei Projekten und der Materialtypen-Migration eingerichtet hat, führt einmalig nur `database/seed-slub.sql` als Datenbankeigentümer aus.
 
 Nach dem Klonen des Repositorys im Projektordner:
 
@@ -82,6 +83,8 @@ psql -d dh_research -X -v ON_ERROR_STOP=1 --single-transaction \
   -f database/constraints.sql \
   -f database/seed.sql
 ```
+
+`seed.sql` lädt automatisch auch `seed-reference-data.sql` und `seed-slub.sql`. Bei einer Neuinstallation müssen diese Dateien nicht separat ausgeführt werden.
 
 Datenbankrolle einrichten (bei einer bereits existierenden Rolle die Erstellung
 überspringen). In `psql -d dh_research` ausführen:
@@ -125,8 +128,7 @@ beendet sich. PostgreSQL läuft separat.
 
 ## Beispielabfragen und tatsächliche Ergebnisse
 
-Beide folgenden Läufe wurden am 27. Dezember 2026 auf macOS/ARM64 mit Java 21
-und PostgreSQL 17 erfolgreich ausgeführt (`BUILD SUCCESS`).
+Die folgenden Ergebnisse dokumentieren die ursprünglichen zwei Pilotdatensätze vor der Dresdner Erweiterung am 27. Dezember 2026 (macOS/ARM64, Java 21, PostgreSQL 17, `BUILD SUCCESS`). Nach dem neuen Seed liefern dieselben Filter zusätzliche Treffer.
 
 ### Deutschland, Startjahre 2000–2019
 
@@ -177,8 +179,7 @@ Java-Anwendung nutzt genau diese beiden Abfragen und ergänzt parametrisierte Fi
 ## Nächste Schritte
 
 - Forschungsinventare systematisch anhand öffentlich zugänglicher Originalquellen
-  prüfen und in weitere YAML-Datensätze überführen, insbesondere eine differenzierte
-  Recherche zum Dresdner Bibliotheks- und Forschungsumfeld.
+  prüfen und in weitere YAML-Datensätze überführen; die Dresdner Fallstudie insbesondere hinsichtlich Hofrechnungen, OMR/MEI und konkreter Forschungsdatensätze vertiefen.
 - Persistente eindeutige Slugs für Projekte und Institutionen ergänzen.
 - Java-Importer für YAML mit Validierung, stabiler Zuordnung, Transaktionen
   und Dublettenkontrolle entwickeln.

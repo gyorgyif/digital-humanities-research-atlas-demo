@@ -1,0 +1,265 @@
+# Curated research record; SQL remains the executable seed.
+schema_version: '0.2'
+id: herrschaft-vermessen
+project:
+  title: Herrschaft Vermessen — Dresdner Hofdiarien
+  short_name: Hofdiarien
+  start_year: 2024
+  end_year: null
+  status: unknown
+  website: https://tu-dresden.de/gsw/phil/ige/fnz/die-professur/beschaeftigte/stefan-beckert?set_language=de
+  description: Early modern court diaries digitized and transcribed; public HTR ground truth and author-described
+    TEI editions.
+  research_focus: Court life, festivities and historical music; HTR and digital history.
+  evidence:
+  - source: BECKERT
+    passage: project
+    role: supports
+institutions:
+- id: slub-dresden
+  name: Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden
+  short_name: SLUB Dresden
+  institution_type: research library
+  city: Dresden
+  country_code: DE
+  website: https://www.slub-dresden.de/
+  role: fellowship host and source holding institution
+  evidence:
+  - source: FELLOW
+    passage: project
+    role: supports
+  - source: GT1673
+    passage: data
+    role: supports
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - source: BECKERT
+    passage: project
+    role: supports
+material_types:
+- code: HISTORICAL_TEXT_MANUSCRIPT
+  evidence:
+  - source: BECKERT
+    passage: project
+    role: supports
+methods:
+- code: HTR
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Ground truth and author-described fine-tuned handwritten text recognition.
+  evidence:
+  - source: GT1673
+    passage: data
+    role: supports
+  - source: GT1665
+    passage: data
+    role: supports
+  - source: BECKDATA
+    passage: tei1673
+    role: supports
+- code: TEI
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Author reports TEI XML editions of the 1665 and 1673 diaries.
+  evidence:
+  - source: BECKDATA
+    passage: tei1673
+    role: supports
+  - source: BECKDATA
+    passage: tei1665
+    role: supports
+technologies:
+- name: Transkribus
+  type: software
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Line segmentation and alignment.
+  evidence:
+  - source: GT1673
+    passage: data
+    role: supports
+  - source: BECKDATA
+    passage: tei1673
+    role: supports
+- name: eScriptorium
+  type: software
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Alignment and manual correction of ground truth.
+  evidence:
+  - source: GT1673
+    passage: data
+    role: supports
+  - source: GT1665
+    passage: data
+    role: supports
+- name: ALTO XML
+  type: data_standard
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Aligned text and layout data with scanned images.
+  evidence:
+  - source: GT1673
+    passage: data
+    role: supports
+- name: TEI XML
+  type: data_standard
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Text encoding reported by the dataset author.
+  evidence:
+  - source: BECKDATA
+    passage: tei1673
+    role: supports
+  - source: BECKDATA
+    passage: tei1665
+    role: supports
+- name: Claude 3.7 Sonnet
+  type: software
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Author reports using the LLM to correct HTR and encode TEI, followed by human checks.
+  evidence:
+  - source: BECKDATA
+    passage: tei1673
+    role: supports
+activities:
+- activity: digital_scholarly_processing
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Training data and TEI full texts reported; not necessarily diplomatic transcription.
+  evidence:
+  - source: GT1673
+    passage: data
+    role: supports
+  - source: BECKDATA
+    passage: tei1673
+    role: supports
+researchers:
+- full_name: Stefan Beckert
+  role: research fellow and data creator
+  website: https://tu-dresden.de/gsw/phil/ige/fnz/die-professur/beschaeftigte/stefan-beckert?set_language=de
+  evidence:
+  - source: BECKERT
+    passage: project
+    role: supports
+  - source: GT1673
+    passage: data
+    role: supports
+  - source: BECKDATA
+    passage: fellow
+    role: supports
+scope_limits:
+- statement: Fellowship dates are March 2024–April 2025 according to the author; overall project end unknown.
+    TEI claims rely on author publication descriptions (direct TEI dataset DOI not yet verified), not
+    independent validation of files. No claim about every diary, court account book, or notation recognition.
+  evidence:
+  - source: BECKERT
+    passage: project
+    role: supports
+sources:
+  BECKERT:
+    title: Dr. Stefan Beckert — Professur für Geschichte der Frühen Neuzeit
+    type: institution_website
+    url: https://tu-dresden.de/gsw/phil/ige/fnz/die-professur/beschaeftigte/stefan-beckert?set_language=de
+    accessed_on: '2026-12-27'
+    passages:
+      project:
+        locator: Profile and curriculum vitae
+        summary: SLUB research fellow since 2024 working on Hofdiarien in Herrschaft Vermessen; Digital
+          History teaching at TU Dresden includes TEI XML and XQuery.
+  FELLOW:
+    title: 'SLUB erforscht: Stipendienprogramm ermöglicht Forschungen in den wissenschaftlichen Sammlungen
+      der Bibliothek'
+    type: institution_website
+    url: https://blog.slub-dresden.de/en/slublog/2024/04/02/stipendien-2023
+    accessed_on: '2026-12-27'
+    publication_year: 2024
+    passages:
+      project:
+        locator: Stefan Beckert, 2024 fellowship
+        summary: Fellowship began March 2024 in the manuscript collection; plans include online edition
+          and authority data enrichment of court diaries.
+  GT1673:
+    title: 'Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117)
+      - 17th century Kurrent manuscript'
+    type: dataset
+    url: https://zenodo.org/records/15303243
+    accessed_on: '2026-12-27'
+    authors: Stefan Beckert
+    publication_year: 2025
+    passages:
+      data:
+        locator: Description
+        summary: 20 pages of aligned image/transcription ground truth; Transkribus segmentation, manual
+          correction in eScriptorium, ALTO XML and JPG images from the SLUB.
+  GT1665:
+    title: 'Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1665 (Mscr.Dresd.K.80)'
+    type: dataset
+    url: https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.14356190
+    accessed_on: '2026-12-27'
+    authors: Stefan Beckert
+    publication_year: 2024
+    doi: 10.5281/zenodo.14356190
+    passages:
+      data:
+        locator: Abstract; DOI 10.5281/zenodo.14356190
+        summary: Ten pages of aligned ground truth from the 1665 diary, with eScriptorium segmentation
+          and manual correction.
+  BECKDATA:
+    title: Stefan Beckert — Data Publications
+    type: other
+    url: https://iapp.academia.edu/StefanBeckert/Data%20Publications
+    accessed_on: '2026-12-27'
+    authors: Stefan Beckert
+    passages:
+      tei1673:
+        locator: TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025
+        summary: Author describes semi-automated transcription of court festivities and music using Transkribus,
+          fine-tuned HTR, Claude 3.7 Sonnet for correction and TEI tagging, and human checking; not consistently
+          diplomatic transcription.
+      tei1665:
+        locator: TEI:XML des Hofdiariums ... von 1665 (SLUB Mscr.Dresd.K.80), Zenodo 2025
+        summary: Author describes full manual transcription in TEI XML with PDF reading version; direct
+          TEI dataset DOI still to be verified.
+      fellow:
+        locator: Profile, fellowship entry
+        summary: Author dates SLUB fellowship March 2024–April 2025; overall project end not established.
+project_sources:
+- source: BECKERT
+  locator: Profile and curriculum vitae
+  notes: SLUB research fellow since 2024 working on Hofdiarien in Herrschaft Vermessen; Digital History
+    teaching at TU Dresden includes TEI XML and XQuery.
+- source: FELLOW
+  locator: Stefan Beckert, 2024 fellowship
+  notes: Fellowship began March 2024 in the manuscript collection; plans include online edition and authority
+    data enrichment of court diaries.
+- source: GT1673
+  locator: Description
+  notes: 20 pages of aligned image/transcription ground truth; Transkribus segmentation, manual correction
+    in eScriptorium, ALTO XML and JPG images from the SLUB.
+- source: GT1665
+  locator: Abstract; DOI 10.5281/zenodo.14356190
+  notes: Ten pages of aligned ground truth from the 1665 diary, with eScriptorium segmentation and manual
+    correction.
+- source: BECKDATA
+  locator: TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025
+  notes: Author describes semi-automated transcription of court festivities and music using Transkribus,
+    fine-tuned HTR, Claude 3.7 Sonnet for correction and TEI tagging, and human checking; not consistently
+    diplomatic transcription.
+- source: BECKDATA
+  locator: TEI:XML des Hofdiariums ... von 1665 (SLUB Mscr.Dresd.K.80), Zenodo 2025
+  notes: Author describes full manual transcription in TEI XML with PDF reading version; direct TEI dataset
+    DOI still to be verified.
+- source: BECKDATA
+  locator: Profile, fellowship entry
+  notes: Author dates SLUB fellowship March 2024–April 2025; overall project end not established.

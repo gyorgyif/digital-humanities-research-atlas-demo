@@ -1,0 +1,335 @@
+# Curated research record; SQL remains the executable seed.
+schema_version: '0.2'
+id: musikverlagsdatenbank
+project:
+  title: Geschmacksbildung und Verlagspolitik — Musikverlagsdatenbank
+  short_name: MVDB
+  start_year: 2020
+  end_year: null
+  status: unknown
+  website: https://musikverlage.slub-dresden.de/
+  description: Structured historical business data of three Leipzig music publishers, with authority linking
+    and a public search API.
+  research_focus: Music publishing, economic history, repertoire and reception (c. 1830–1930).
+  evidence:
+  - source: HMT
+    passage: project
+    role: supports
+institutions:
+- id: slub-dresden
+  name: Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden
+  short_name: SLUB Dresden
+  institution_type: research library
+  city: Dresden
+  country_code: DE
+  website: https://www.slub-dresden.de/
+  role: research and technical partner
+  evidence:
+  - source: HMT
+    passage: project
+    role: supports
+  - source: MVTEAM
+    passage: slub
+    role: supports
+- id: hmt-leipzig
+  name: Hochschule für Musik und Theater „Felix Mendelssohn Bartholdy“ Leipzig
+  short_name: HMT Leipzig
+  institution_type: university
+  city: Leipzig
+  country_code: DE
+  website: https://www.hmt-leipzig.de/
+  role: research partner
+  evidence:
+  - source: HMT
+    passage: project
+    role: supports
+  - source: MVTEAM
+    passage: hmt
+    role: supports
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - source: HMT
+    passage: project
+    role: supports
+- name: Digital Musicology
+  classification: atlas_classification
+  evidence:
+  - source: HMT
+    passage: project
+    role: supports
+material_types:
+- code: HISTORICAL_BUSINESS_RECORD
+  evidence:
+  - source: HMT
+    passage: project
+    role: supports
+methods:
+- code: STRUCT
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Historical source values transferred into queryable structured records; not automatic handwriting
+    recognition.
+  evidence:
+  - source: MVDB
+    passage: start
+    role: supports
+  - source: MVAPI
+    passage: api
+    role: supports
+- code: CAT
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Works and persons linked with authority data.
+  evidence:
+  - source: MVDB
+    passage: start
+    role: supports
+technologies:
+- name: GND
+  type: data_standard
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Authority identifiers for musical works and persons.
+  evidence:
+  - source: MVDB
+    passage: start
+    role: supports
+- name: Microsoft Excel
+  type: software
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Intermediate working table for the initial authority data capture.
+  evidence:
+  - source: MVDB
+    passage: start
+    role: supports
+- name: Elasticsearch
+  type: search_engine
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Search API documents Elasticsearch Query DSL.
+  evidence:
+  - source: MVAPI
+    passage: api
+    role: supports
+- name: JSON
+  type: data_format
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: API response format.
+  evidence:
+  - source: MVAPI
+    passage: api
+    role: supports
+activities:
+- activity: digital_scholarly_processing
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Structured business data linked to authority records and searchable via API.
+  evidence:
+  - source: MVDB
+    passage: start
+    role: supports
+  - source: MVAPI
+    passage: api
+    role: supports
+- activity: research_software_development
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Database and website programming and visualization documented.
+  evidence:
+  - source: MVTEAM
+    passage: slub
+    role: supports
+  - source: MVDB
+    passage: design
+    role: supports
+researchers:
+- full_name: Barbara Wiermann
+  role: project lead (SLUB)
+  evidence:
+  - source: MVTEAM
+    passage: slub
+    role: supports
+- full_name: Katrin Bicher
+  role: SLUB project coordination
+  evidence:
+  - source: MVTEAM
+    passage: slub
+    role: supports
+- full_name: Matthias Schrinner
+  role: database and website programming; visualization
+  evidence:
+  - source: MVTEAM
+    passage: slub
+    role: supports
+- full_name: Christoph Hust
+  role: project lead (HMT)
+  evidence:
+  - source: MVTEAM
+    passage: hmt
+    role: supports
+- full_name: Maximilian Rosenthal
+  role: overall project coordination
+  evidence:
+  - source: MVTEAM
+    passage: hmt
+    role: supports
+- full_name: Marie von Lehsten
+  role: authority data recording
+  evidence:
+  - source: MVTEAM
+    passage: slub
+    role: supports
+- full_name: Claudia Lubkoll
+  role: authority data recording
+  evidence:
+  - source: MVTEAM
+    passage: slub
+    role: supports
+- full_name: Ines Pampel
+  role: authority data recording
+  evidence:
+  - source: MVTEAM
+    passage: slub
+    role: supports
+- full_name: Sylvie Reinelt
+  role: authority data recording
+  evidence:
+  - source: MVTEAM
+    passage: slub
+    role: supports
+- full_name: Nicole Waitz
+  role: authority data recording
+  evidence:
+  - source: MVTEAM
+    passage: slub
+    role: supports
+- full_name: Christopher Klatt
+  role: business data recording
+  evidence:
+  - source: MVTEAM
+    passage: hmt
+    role: supports
+- full_name: Linda Deckbar
+  role: business data recording
+  evidence:
+  - source: MVTEAM
+    passage: hmt
+    role: supports
+- full_name: Svenja Rademacher
+  role: business data recording
+  evidence:
+  - source: MVTEAM
+    passage: hmt
+    role: supports
+- full_name: Josias Schill
+  role: business data recording
+  evidence:
+  - source: MVTEAM
+    passage: hmt
+    role: supports
+- full_name: Elisabeth Posnjakow
+  role: business data recording
+  evidence:
+  - source: MVTEAM
+    passage: hmt
+    role: supports
+scope_limits:
+- statement: Business books are from historical music publishers, not the Dresden court treasury. The
+    funding end date and current project lifecycle are not verified; the public portal exists. Database
+    engine and programming language behind the API not established.
+  evidence:
+  - source: HMT
+    passage: project
+    role: supports
+sources:
+  HMT:
+    title: 'HMT Leipzig — Forschung: Geschmacksbildung und Verlagspolitik'
+    type: institution_website
+    url: https://www.hmt-leipzig.de/hochschule/wissenschaft/forschung
+    accessed_on: '2026-12-27'
+    passages:
+      project:
+        locator: Geschmacksbildung und Verlagspolitik (seit 2020)
+        summary: DFG-funded HMT Leipzig and SLUB cooperation led by Christoph Hust and Barbara Wiermann;
+          business and calculation books support study of music publishing, repertoire and reception.
+  MVTEAM:
+    title: Musikverlagsdatenbank — Team
+    type: project_website
+    url: https://musikverlage.slub-dresden.de/team
+    accessed_on: '2026-12-27'
+    passages:
+      slub:
+        locator: SLUB Dresden
+        summary: Barbara Wiermann leads SLUB work; Katrin Bicher coordinates it; Matthias Schrinner programs
+          database and website and works on visualization; Marie von Lehsten, Claudia Lubkoll, Ines Pampel,
+          Sylvie Reinelt and Nicole Waitz record authority data.
+      hmt:
+        locator: HMT Leipzig
+        summary: Christoph Hust leads HMT work, Maximilian Rosenthal coordinates the overall project;
+          Christopher Klatt, Linda Deckbar, Svenja Rademacher, Josias Schill and Elisabeth Posnjakow record
+          business data.
+  MVDB:
+    title: Musikverlagsdatenbank — Projektchronik
+    type: project_website
+    url: https://musikverlage.slub-dresden.de/
+    accessed_on: '2026-12-27'
+    passages:
+      start:
+        locator: 01.03.2020; 28.04.2020; 12.10.2020
+        summary: Project began in 2020. Source work and plate identifiers from publishers’ calculation
+          books were linked to GND records, initially using Excel as intermediate storage. Structured
+          economic data were entered into the database.
+      design:
+        locator: 02.09.2020; 12.10.2020
+        summary: Data model and online database implemented for flexible queries and reuse of raw source
+          data.
+      holdings:
+        locator: 28.04.2020 and 01.10.2020
+        summary: Includes records of Rieter-Biedermann, Friedrich Hofmeister and C. F. Peters; some originals
+          are held in the Saxon State Archives.
+  MVAPI:
+    title: Musikverlagsdatenbank — API
+    type: project_website
+    url: https://musikverlage.slub-dresden.de/api
+    accessed_on: '2026-12-27'
+    passages:
+      api:
+        locator: API, search module
+        summary: Public search API documents Elasticsearch Query DSL and simple query strings, including
+          field filters; records are returned as JSON.
+project_sources:
+- source: HMT
+  locator: Geschmacksbildung und Verlagspolitik (seit 2020)
+  notes: DFG-funded HMT Leipzig and SLUB cooperation led by Christoph Hust and Barbara Wiermann; business
+    and calculation books support study of music publishing, repertoire and reception.
+- source: MVTEAM
+  locator: SLUB Dresden
+  notes: Barbara Wiermann leads SLUB work; Katrin Bicher coordinates it; Matthias Schrinner programs database
+    and website and works on visualization; Marie von Lehsten, Claudia Lubkoll, Ines Pampel, Sylvie Reinelt
+    and Nicole Waitz record authority data.
+- source: MVTEAM
+  locator: HMT Leipzig
+  notes: Christoph Hust leads HMT work, Maximilian Rosenthal coordinates the overall project; Christopher
+    Klatt, Linda Deckbar, Svenja Rademacher, Josias Schill and Elisabeth Posnjakow record business data.
+- source: MVDB
+  locator: 01.03.2020; 28.04.2020; 12.10.2020
+  notes: Project began in 2020. Source work and plate identifiers from publishers’ calculation books were
+    linked to GND records, initially using Excel as intermediate storage. Structured economic data were
+    entered into the database.
+- source: MVAPI
+  locator: API, search module
+  notes: Public search API documents Elasticsearch Query DSL and simple query strings, including field
+    filters; records are returned as JSON.
+- source: MVDB
+  locator: 02.09.2020; 12.10.2020
+  notes: Data model and online database implemented for flexible queries and reuse of raw source data.

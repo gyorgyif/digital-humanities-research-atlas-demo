@@ -1,0 +1,206 @@
+# Curated research record; SQL remains the executable seed.
+schema_version: '0.2'
+id: schlegel-correspondence
+project:
+  title: Digitale Edition der Korrespondenz August Wilhelm Schlegels
+  short_name: KAWS
+  start_year: 2012
+  end_year: 2021
+  status: ended
+  website: https://august-wilhelm-schlegel.de/
+  description: More than 5,000 letters in digital full text, usually with images; TEI XML downloadable
+    and linked authority metadata.
+  research_focus: Digital scholarly edition of historical correspondence.
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+institutions:
+- id: slub-dresden
+  name: Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden
+  short_name: SLUB Dresden
+  institution_type: research library
+  city: Dresden
+  country_code: DE
+  website: https://www.slub-dresden.de/
+  role: project partner
+  evidence:
+  - source: TRIER
+    passage: partners
+    role: supports
+  - source: KAWS
+    passage: project
+    role: supports
+- id: uni-marburg
+  name: Philipps-Universität Marburg
+  short_name: Universität Marburg
+  institution_type: university
+  city: Marburg
+  country_code: DE
+  website: https://www.uni-marburg.de/
+  role: project partner
+  evidence:
+  - source: TRIER
+    passage: partners
+    role: supports
+- id: uni-trier
+  name: Universität Trier — Trier Center for Digital Humanities
+  short_name: TCDH
+  institution_type: university
+  city: Trier
+  country_code: DE
+  website: https://tcdh.uni-trier.de/
+  role: project partner
+  evidence:
+  - source: TRIER
+    passage: partners
+    role: supports
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+material_types:
+- code: HISTORICAL_TEXT_MANUSCRIPT
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+methods:
+- code: DIG
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Digitized letter images accompany many texts.
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+- code: TEI
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: XML TEI downloadable by letter and corpus.
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+- code: CAT
+  assessment: documented_use
+  assessed_on: '2026-12-27'
+  is_research_focus: null
+  notes: Structured letter metadata and authority identifiers.
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+technologies:
+- name: TEI XML
+  type: data_standard
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Structured electronic scholarly edition.
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+- name: GND
+  type: data_standard
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Standardized person names and links to authority records.
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+activities:
+- activity: image_digitization
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Handwriting images available for many edited documents.
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+- activity: digital_scholarly_processing
+  assessment: documented
+  assessed_on: '2026-12-27'
+  notes: Full text, TEI, metadata and faceted search.
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+researchers:
+- full_name: Thomas Bürger
+  role: project lead (SLUB)
+  evidence:
+  - source: TRIER
+    passage: partners
+    role: supports
+- full_name: Jochen Strobel
+  role: project lead (Marburg)
+  evidence:
+  - source: TRIER
+    passage: partners
+    role: supports
+- full_name: Thomas Burch
+  role: project lead (Trier)
+  evidence:
+  - source: TRIER
+    passage: partners
+    role: supports
+scope_limits:
+- statement: TEI full text does not imply HTR/OCR. The edition contains newly transcribed letters and
+    reutilized print editions; the transcription workflow for individual letters remains unassessed.
+  evidence:
+  - source: MAINZ
+    passage: output
+    role: supports
+sources:
+  MAINZ:
+    title: DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS
+    type: institution_website
+    url: https://korrespondenzen-fruehromantik.uni-mainz.de/
+    accessed_on: '2026-12-27'
+    passages:
+      output:
+        locator: 'Unsere Basis: das Vorgängerprojekt'
+        summary: 2012–2021 edition provides over 5,000 letters in full text, usually with images; TEI
+          XML for individual letters or corpus; faceted search, GND identifiers and descriptive metadata.
+  TRIER:
+    title: KAWS — Trier Center for Digital Humanities
+    type: institution_website
+    url: https://tcdh.uni-trier.de/de/projekt/digitalisierung-und-elektronische-edition-der-korrespondenz-august-wilhelm-schlegels-kaws?page=0
+    accessed_on: '2026-12-27'
+    passages:
+      partners:
+        locator: Projektleitung; Laufzeit
+        summary: 2012–2021. Thomas Bürger (SLUB), Jochen Strobel (Marburg), Thomas Burch (Trier) are project
+          leads; Claudia Bamberg and Radoslav Petkov are named TCDH contacts.
+  KAWS:
+    title: Digitalisierung und elektronische Edition der Korrespondenz August Wilhelm Schlegels
+    type: institution_website
+    url: https://www.slub-dresden.de/ueber-uns/projekte/infrastruktur-und-softwareentwicklung/edition-schlegel-1
+    accessed_on: '2026-12-27'
+    passages:
+      project:
+        locator: Beschreibung
+        summary: Project aims to record, digitize and edit letters to and from Schlegel, including holdings
+          outside Dresden.
+project_sources:
+- source: MAINZ
+  locator: 'Unsere Basis: das Vorgängerprojekt'
+  notes: 2012–2021 edition provides over 5,000 letters in full text, usually with images; TEI XML for
+    individual letters or corpus; faceted search, GND identifiers and descriptive metadata.
+- source: TRIER
+  locator: Projektleitung; Laufzeit
+  notes: 2012–2021. Thomas Bürger (SLUB), Jochen Strobel (Marburg), Thomas Burch (Trier) are project leads;
+    Claudia Bamberg and Radoslav Petkov are named TCDH contacts.
+- source: KAWS
+  locator: Beschreibung
+  notes: Project aims to record, digitize and edit letters to and from Schlegel, including holdings outside
+    Dresden.
