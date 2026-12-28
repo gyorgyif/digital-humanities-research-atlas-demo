@@ -42,6 +42,38 @@ test('combines search, country and method; search ignores case and accents', () 
   assert.equal(titles({ query: 'xyz nichts' }).length, 0);
 });
 
+// research/*.md is the source; the JSON is maintained by hand next to it.
+test('matches the Markdown research notes (update both when an entry changes)', () => {
+  const readMarkdown = name => readFileSync(new URL(`../../${name}`, import.meta.url), 'utf8');
+  const words = value => value.toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
+  const sources = [...new Set(inventory.groups.map(g => g.source))];
+  const rowCount = markdown => markdown.split('\n## ').flatMap(section => candidateRows(section)).length;
+  function candidateRows(section) {
+    const lines = section.split('\n');
+    const start = lines.findIndex(line => line.startsWith('| Recherchekandidat'));
+    if (start < 0) return [];
+    const rest = lines.slice(start + 2);
+    const end = rest.findIndex(line => !line.startsWith('|'));
+    return end < 0 ? rest : rest.slice(0, end);
+  }
+  for (const group of inventory.groups) {
+    const markdown = readMarkdown(group.source);
+    const section = markdown.split('\n## ').find(part => part.split('\n')[0].trim() === group.sourceSection);
+    assert.ok(section, `Abschnitt fehlt im Markdown: ${group.sourceSection}`);
+    const rows = candidateRows(section);
+    const entries = inventory.entries.filter(e => e.group === group.id);
+    assert.equal(entries.length, rows.length, `${group.name}: Zahl der Einträge in Markdown und JSON verschieden`);
+    entries.forEach((entry, i) => {
+      const known = new Set(words(rows[i].split('|')[1]));
+      assert.deepEqual(words(entry.title).filter(word => !known.has(word)), [], `Titel weicht ab: ${entry.title}`);
+      for (const name of entry.technologies) assert.ok(rows[i].includes(name), `${entry.title}: ${name} steht nicht im Markdown`);
+      if (entry.url) assert.ok(markdown.includes(`(${entry.url})`), `${entry.title}: Link steht nicht im Markdown`);
+    });
+  }
+  const total = sources.reduce((sum, name) => sum + rowCount(readMarkdown(name)), 0);
+  assert.equal(inventory.entries.length, total, 'Markdown enthält Abschnitte, die im JSON fehlen');
+});
+
 test('filters by technology and never lists open checks as technologies', () => {
   assert.ok(titles({ technology: 'Kraken' }).includes('scriptott'));
   assert.ok(titles({ technology: 'MEI' }).length > 1);

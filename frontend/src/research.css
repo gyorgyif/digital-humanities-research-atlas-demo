@@ -8,8 +8,10 @@
 .filters--research { grid-template-columns: minmax(150px, 2fr) repeat(3, minmax(110px, 1fr)); }
 .tech-note { padding: 0 18px 14px; font-size: 12px; color: var(--muted); }
 .country { border-top: 1px solid var(--line); }
-.country > h2 { padding: 13px 18px; background: #f1f5ef; font-size: 15px; }
-.country > h2 span { margin-left: 6px; font-size: 12px; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
+.country-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 13px 18px; background: #f1f5ef; }
+.country-heading h2 { font-size: 15px; }
+.country-heading a { font-size: 12px; white-space: nowrap; }
+.country-heading h2 span { margin-left: 6px; font-size: 12px; font-weight: 500; color: var(--muted); font-variant-numeric: tabular-nums; }
 .leads, .chips { list-style: none; margin: 0; padding: 0; }
 .lead { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1.4fr) 150px; gap: 8px 24px; padding: 14px 18px; border-top: 1px solid #e8ece6; }
 .lead h3 { font-size: 14px; font-weight: 660; line-height: 1.4; }

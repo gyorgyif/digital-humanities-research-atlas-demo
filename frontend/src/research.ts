@@ -15,7 +15,13 @@ export const METHOD_LABEL = {
 export type MethodId = keyof typeof METHOD_LABEL;
 export const METHOD_IDS = Object.keys(METHOD_LABEL) as MethodId[];
 
-export interface ResearchGroup { id: string; name: string }
+export interface ResearchGroup {
+  id: string;
+  name: string;
+  /** Markdown document and heading these entries were taken from. */
+  source: string;
+  sourceSection: string;
+}
 export interface ResearchEntry {
   id: string;
   group: string;
@@ -55,7 +61,10 @@ export function parseInventory(raw: unknown): ResearchInventory {
   if (root.schemaVersion !== 1) throw new Error('inventory.schemaVersion: Version 1 erwartet');
   const groups = list(root.groups, 'groups').map((item, i) => {
     const group = record(item, `groups[${i}]`);
-    return { id: text(group.id, `groups[${i}].id`), name: text(group.name, `groups[${i}].name`) };
+    return {
+      id: text(group.id, `groups[${i}].id`), name: text(group.name, `groups[${i}].name`),
+      source: text(group.source, `groups[${i}].source`), sourceSection: text(group.sourceSection, `groups[${i}].sourceSection`),
+    };
   });
   const groupIds = new Set(groups.map(g => g.id));
   const seen = new Set<string>();

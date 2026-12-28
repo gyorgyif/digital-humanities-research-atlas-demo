@@ -9,6 +9,8 @@ import {
 type LoadState = { kind: 'loading' } | { kind: 'error'; message: string } |
   { kind: 'ready'; inventory: ResearchInventory; reviewedCount: number };
 
+const REPOSITORY = 'https://github.com/gyorgyif/digital-humanities-research-atlas-demo/blob/main/';
+
 const GLOSSARY: [string, string][] = [
   ['OCR', 'Der Computer liest gedruckte Schrift.'],
   ['HTR', 'Der Computer liest Handschrift.'],
@@ -46,7 +48,7 @@ function Entry({ entry }: { entry: ResearchEntry }) {
       {entry.methods.length > 0 && <ul className="chips" aria-label="Mögliche Methoden">
         {entry.methods.map(id => <li key={id}>{METHOD_LABEL[id]}</li>)}
       </ul>}
-      {entry.technologies.length > 0 && <p className="lead-tech"><span>Technologien:</span> {entry.technologies.join(' · ')}</p>}
+      {entry.technologies.length > 0 && <p className="lead-tech"><span>{entry.atlasId ? 'Technologien:' : 'Technologien (noch zu prüfen):'}</span> {entry.technologies.join(' · ')}</p>}
       {entry.keywords && <p className="lead-keywords">{entry.keywords}</p>}
     </div>
     <div className="lead-links">
@@ -66,6 +68,7 @@ function Inventory({ inventory, reviewedCount }: { inventory: ResearchInventory;
     .filter(group => group.entries.length > 0);
   const active = Object.values(filters).some(Boolean);
   const total = inventory.entries.length;
+  const reviewedEntries = inventory.entries.filter(e => e.atlasId).length;
   return <div className="shell">
     <Masthead current="research">Stand der Recherche <span className="snapshot-date">{dateFormat.format(new Date(inventory.asOf))}</span></Masthead>
     <main>
@@ -83,7 +86,7 @@ function Inventory({ inventory, reviewedCount }: { inventory: ResearchInventory;
         </a>
         <div className="tier">
           <strong>{total}</strong>
-          <span><b>Einträge recherchiert</b>Noch nicht einzeln geprüft, Überschneidungen möglich. Methoden und Technologien sind Hinweise für die weitere Prüfung.</span>
+          <span><b>Einträge recherchiert</b>{reviewedEntries} davon sind im Atlas belegt, die übrigen noch nicht einzeln geprüft. Überschneidungen möglich. Methoden und Technologien sind Hinweise für die weitere Prüfung.</span>
         </div>
       </section>
       <section className="matrix-panel" aria-labelledby="list-title">
@@ -114,10 +117,13 @@ function Inventory({ inventory, reviewedCount }: { inventory: ResearchInventory;
             </select>
           </label>
         </div>
-        <p className="tech-note">Technologien stehen nur bei {inventory.entries.filter(e => e.technologies.length > 0).length} Einträgen, bei denen die Recherche konkrete Werkzeuge, Formate oder Standards nennt. Auch sie sind noch nicht einzeln geprüft.</p>
+        <p className="tech-note">Technologien stehen nur bei {inventory.entries.filter(e => e.technologies.length > 0).length} Einträgen, bei denen die Recherche konkrete Werkzeuge, Formate oder Standards nennt. Das sind Hinweise, keine Nachweise.</p>
         {active && <div className="filter-actions"><span className="tiny muted">Filter aktiv</span><button className="text-button" type="button" onClick={() => setFilters(EMPTY_RESEARCH_FILTERS)}>Filter zurücksetzen</button></div>}
         {visible.map(group => <section className="country" key={group.id} aria-labelledby={`land-${group.id}`}>
-          <h2 id={`land-${group.id}`}>{group.name} <span>{group.entries.length}</span></h2>
+          <div className="country-heading">
+            <h2 id={`land-${group.id}`}>{group.name} <span>{group.entries.length}</span></h2>
+            <a href={REPOSITORY + group.source} target="_blank" rel="noopener noreferrer" aria-label={`Recherchenotizen zu ${group.name}`}>Recherchenotizen<span aria-hidden="true"> ↗</span></a>
+          </div>
           <ul className="leads">{group.entries.map(entry => <Entry key={entry.id} entry={entry}/>)}</ul>
         </section>)}
         {visible.length === 0 && <div className="empty"><h3>Keine passenden Einträge</h3><p>Ändere die Suche oder die Filter.</p><button className="reset-button" type="button" onClick={() => setFilters(EMPTY_RESEARCH_FILTERS)}>Alle Einträge anzeigen</button></div>}

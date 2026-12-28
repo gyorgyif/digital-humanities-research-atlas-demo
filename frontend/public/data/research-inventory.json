@@ -4,83 +4,123 @@
   "groups": [
     {
       "id": "us-ca",
-      "name": "USA und Kanada"
+      "name": "USA und Kanada",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Nordamerika – USA und Kanada"
     },
     {
       "id": "nl",
-      "name": "Niederlande"
+      "name": "Niederlande",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Niederlande"
     },
     {
       "id": "gb",
-      "name": "Großbritannien"
+      "name": "Großbritannien",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Großbritannien"
     },
     {
       "id": "be",
-      "name": "Belgien"
+      "name": "Belgien",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Belgien"
     },
     {
       "id": "fr",
-      "name": "Frankreich"
+      "name": "Frankreich",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Frankreich"
     },
     {
       "id": "de",
-      "name": "Deutschland"
+      "name": "Deutschland",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Deutschland"
     },
     {
       "id": "at",
-      "name": "Österreich"
+      "name": "Österreich",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Österreich"
     },
     {
       "id": "se",
-      "name": "Schweden"
+      "name": "Schweden",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Schweden"
     },
     {
       "id": "it",
-      "name": "Italien"
+      "name": "Italien",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Italien"
     },
     {
       "id": "pt",
-      "name": "Portugal"
+      "name": "Portugal",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Portugal"
     },
     {
       "id": "hu",
-      "name": "Ungarn"
+      "name": "Ungarn",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Ungarn"
     },
     {
       "id": "cz",
-      "name": "Tschechien"
+      "name": "Tschechien",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Tschechien"
     },
     {
       "id": "ch",
-      "name": "Schweiz und internationale Kooperationen"
+      "name": "Schweiz und internationale Kooperationen",
+      "source": "research/01-forschungsatlas.md",
+      "sourceSection": "Schweiz und internationale Kooperationen"
     },
     {
       "id": "tr",
-      "name": "Türkei"
+      "name": "Türkei",
+      "source": "research/02-globale-perspektiven.md",
+      "sourceSection": "Türkei"
     },
     {
       "id": "jp",
-      "name": "Japan"
+      "name": "Japan",
+      "source": "research/02-globale-perspektiven.md",
+      "sourceSection": "Japan"
     },
     {
       "id": "cn",
-      "name": "China und internationale Kooperation"
+      "name": "China und internationale Kooperation",
+      "source": "research/02-globale-perspektiven.md",
+      "sourceSection": "China und internationale Kooperation"
     },
     {
       "id": "tw",
-      "name": "Taiwan"
+      "name": "Taiwan",
+      "source": "research/02-globale-perspektiven.md",
+      "sourceSection": "Taiwan"
     },
     {
       "id": "in",
-      "name": "Indien"
+      "name": "Indien",
+      "source": "research/02-globale-perspektiven.md",
+      "sourceSection": "Indien"
     },
     {
       "id": "sg",
-      "name": "Singapur"
+      "name": "Singapur",
+      "source": "research/02-globale-perspektiven.md",
+      "sourceSection": "Singapur"
     },
     {
       "id": "kr",
-      "name": "Südkorea"
+      "name": "Südkorea",
+      "source": "research/02-globale-perspektiven.md",
+      "sourceSection": "Südkorea"
     }
   ],
   "entries": [
@@ -152,7 +192,7 @@
         "notation",
         "analysis"
       ],
-      "keywords": "Notenkodierung, Texte, Metadaten, computergestützte Analyse"
+      "keywords": "Notenkodierung, Texte, Metadaten, computergestützte Analyse; institutionelle Zuordnung prüfen"
     },
     {
       "id": "us-ca-indiana-university-thesaurus-musicarum-latinarum",
@@ -616,9 +656,7 @@
       "group": "fr",
       "title": "EarlyMuse",
       "topic": "Alte Musik, Forschung, Vermittlung und Digitalisierung",
-      "methods": [
-        "network"
-      ],
+      "methods": [],
       "keywords": "Wissenschaftliche Vernetzung"
     },
     {
@@ -1199,7 +1237,7 @@
         "R"
       ],
       "keywords": "Dublettenerkennung und Netzwerkanalyse",
-      "url": "https://ospa.iyte.edu.tr/"
+      "url": "https://github.com/iytedbb/ospa-prosopographical-network-docker"
     },
     {
       "id": "tr-ospa-etymology",
@@ -1445,9 +1483,9 @@
       "keywords": "Digitalisierung, Bereitstellung, Volltexterschließung"
     },
     {
-      "id": "sg-national-university-of-singapore-texts-heritage-and-culture",
+      "id": "sg-nus-texts-heritage-and-culture",
       "group": "sg",
-      "title": "National University of Singapore – Texts, Heritage and Culture",
+      "title": "NUS – Texts, Heritage and Culture",
       "topic": "Mehrsprachige Kulturerbe- und Textkorpora",
       "methods": [
         "analysis",

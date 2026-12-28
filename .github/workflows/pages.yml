@@ -5,6 +5,8 @@ on:
     branches: [main]
     paths:
       - 'frontend/**'
+      # The tests compare the research notes with the public JSON.
+      - 'research/**'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
 

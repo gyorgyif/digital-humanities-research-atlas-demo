@@ -242,7 +242,8 @@ Format oder einen Standard nennt; auch sie sind noch zu prüfen.
 
 Die Daten stehen in `frontend/public/data/research-inventory.json` und werden
 von Hand gepflegt: Wer in den Markdown-Dokumenten einen Eintrag ergänzt, trägt
-ihn dort ebenfalls ein. Hat ein Eintrag ein geprüftes Dossier im Atlas,
+ihn dort ebenfalls ein. Ein Test vergleicht Anzahl, Titel, Technologien und
+Links beider Bestände; Themen und Methoden vergleicht er nicht. Hat ein Eintrag ein geprüftes Dossier im Atlas,
 verweist `atlasId` darauf.
 
 ### Veröffentlichung über GitHub Pages
