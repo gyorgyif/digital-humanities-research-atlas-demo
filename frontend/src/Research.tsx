@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { parseAtlas, safeUrl } from './atlas';
 import { Masthead } from './Masthead';
 import {
-  EMPTY_RESEARCH_FILTERS, METHOD_IDS, METHOD_LABEL, filterEntries, parseInventory, sortedGroups,
+  EMPTY_RESEARCH_FILTERS, METHOD_IDS, METHOD_LABEL, filterEntries, parseInventory, sortedGroups, technologiesOf,
   type ResearchEntry, type ResearchFilters, type ResearchInventory,
 } from './research';
 
@@ -14,6 +14,9 @@ const GLOSSARY: [string, string][] = [
   ['HTR', 'Der Computer liest Handschrift.'],
   ['OMR', 'Der Computer liest Noten.'],
   ['TEI', 'Standard, um Texte für Computer auszuzeichnen.'],
+  ['Kraken', 'Software, die Schrift auf Bildern erkennt.'],
+  ['Verovio', 'Software, die Noten im Browser anzeigt.'],
+  ['IIIF', 'Standard, um digitalisierte Bilder zwischen Bibliotheken auszutauschen.'],
   ['MEI, MusicXML, Humdrum', 'Formate, um Noten für Computer aufzuschreiben.'],
   ['LOD, Linked Data', 'Daten, die über Projekte hinweg miteinander verknüpft sind.'],
   ['NLP, NER', 'Der Computer wertet Sprache aus und erkennt zum Beispiel Namen und Orte.'],
@@ -43,7 +46,8 @@ function Entry({ entry }: { entry: ResearchEntry }) {
       {entry.methods.length > 0 && <ul className="chips" aria-label="Mögliche Methoden">
         {entry.methods.map(id => <li key={id}>{METHOD_LABEL[id]}</li>)}
       </ul>}
-      <p className="lead-keywords">{entry.keywords}</p>
+      {entry.technologies.length > 0 && <p className="lead-tech"><span>Technologien:</span> {entry.technologies.join(' · ')}</p>}
+      {entry.keywords && <p className="lead-keywords">{entry.keywords}</p>}
     </div>
     <div className="lead-links">
       {href && <a href={href} target="_blank" rel="noopener noreferrer" aria-label={`Website zu ${entry.title}`}>Website<span aria-hidden="true"> ↗</span></a>}
@@ -55,6 +59,7 @@ function Entry({ entry }: { entry: ResearchEntry }) {
 function Inventory({ inventory, reviewedCount }: { inventory: ResearchInventory; reviewedCount: number }) {
   const [filters, setFilters] = useState<ResearchFilters>(EMPTY_RESEARCH_FILTERS);
   const groups = useMemo(() => sortedGroups(inventory), [inventory]);
+  const technologies = useMemo(() => technologiesOf(inventory), [inventory]);
   const filtered = useMemo(() => filterEntries(inventory, filters), [inventory, filters]);
   const visible = groups
     .map(group => ({ ...group, entries: filtered.filter(e => e.group === group.id) }))
@@ -78,7 +83,7 @@ function Inventory({ inventory, reviewedCount }: { inventory: ResearchInventory;
         </a>
         <div className="tier">
           <strong>{total}</strong>
-          <span><b>Einträge recherchiert</b>Noch nicht einzeln geprüft, Überschneidungen möglich. Die Methoden sind Hinweise für die weitere Prüfung.</span>
+          <span><b>Einträge recherchiert</b>Noch nicht einzeln geprüft, Überschneidungen möglich. Methoden und Technologien sind Hinweise für die weitere Prüfung.</span>
         </div>
       </section>
       <section className="matrix-panel" aria-labelledby="list-title">
@@ -102,7 +107,14 @@ function Inventory({ inventory, reviewedCount }: { inventory: ResearchInventory;
               {METHOD_IDS.map(id => <option key={id} value={id}>{METHOD_LABEL[id]}</option>)}
             </select>
           </label>
+          <label>Technologie
+            <select value={filters.technology} onChange={e => setFilters({ ...filters, technology: e.target.value })}>
+              <option value="">Alle Technologien</option>
+              {technologies.map(name => <option key={name} value={name}>{name}</option>)}
+            </select>
+          </label>
         </div>
+        <p className="tech-note">Technologien stehen nur bei {inventory.entries.filter(e => e.technologies.length > 0).length} Einträgen, bei denen die Recherche konkrete Werkzeuge, Formate oder Standards nennt. Auch sie sind noch nicht einzeln geprüft.</p>
         {active && <div className="filter-actions"><span className="tiny muted">Filter aktiv</span><button className="text-button" type="button" onClick={() => setFilters(EMPTY_RESEARCH_FILTERS)}>Filter zurücksetzen</button></div>}
         {visible.map(group => <section className="country" key={group.id} aria-labelledby={`land-${group.id}`}>
           <h2 id={`land-${group.id}`}>{group.name} <span>{group.entries.length}</span></h2>

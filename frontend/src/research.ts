@@ -22,7 +22,9 @@ export interface ResearchEntry {
   title: string;
   topic: string;
   methods: MethodId[];
-  keywords: string;
+  /** Tools, formats and standards named in the notes; absent when none is named. */
+  technologies: string[];
+  keywords?: string;
   url?: string;
   /** Set when a reviewed dossier for this entry exists in atlas-data.json. */
   atlasId?: string;
@@ -32,8 +34,8 @@ export interface ResearchInventory {
   groups: ResearchGroup[];
   entries: ResearchEntry[];
 }
-export interface ResearchFilters { query: string; group: string; method: '' | MethodId }
-export const EMPTY_RESEARCH_FILTERS: ResearchFilters = { query: '', group: '', method: '' };
+export interface ResearchFilters { query: string; group: string; method: '' | MethodId; technology: string }
+export const EMPTY_RESEARCH_FILTERS: ResearchFilters = { query: '', group: '', method: '', technology: '' };
 
 function record(value: unknown, path: string): Record<string, unknown> {
   if (typeof value !== 'object' || value === null || Array.isArray(value)) throw new Error(`${path}: Objekt erwartet`);
@@ -75,7 +77,9 @@ export function parseInventory(raw: unknown): ResearchInventory {
       title: text(entry.title, `${path}.title`),
       topic: text(entry.topic, `${path}.topic`),
       methods: entry.methods as MethodId[],
-      keywords: text(entry.keywords, `${path}.keywords`),
+      technologies: entry.technologies === undefined ? []
+        : list(entry.technologies, `${path}.technologies`).map((t, k) => text(t, `${path}.technologies[${k}]`)),
+      ...(entry.keywords === undefined ? {} : { keywords: text(entry.keywords, `${path}.keywords`) }),
       ...(entry.url === undefined ? {} : { url: text(entry.url, `${path}.url`) }),
       ...(entry.atlasId === undefined ? {} : { atlasId: text(entry.atlasId, `${path}.atlasId`) }),
     };
@@ -94,12 +98,17 @@ export function filterEntries(inventory: ResearchInventory, filters: ResearchFil
   return inventory.entries.filter(entry => {
     if (filters.group && entry.group !== filters.group) return false;
     if (filters.method && !entry.methods.includes(filters.method)) return false;
+    if (filters.technology && !entry.technologies.includes(filters.technology)) return false;
     const haystack = normalize([entry.title, entry.topic, entry.keywords, names.get(entry.group),
-      ...entry.methods.map(id => METHOD_LABEL[id])].join(' '));
+      ...entry.technologies, ...entry.methods.map(id => METHOD_LABEL[id])].join(' '));
     return words.every(word => haystack.includes(word));
   });
 }
 
 export function sortedGroups(inventory: ResearchInventory): ResearchGroup[] {
   return [...inventory.groups].sort((a, b) => a.name.localeCompare(b.name, 'de'));
+}
+
+export function technologiesOf(inventory: ResearchInventory): string[] {
+  return [...new Set(inventory.entries.flatMap(e => e.technologies))].sort((a, b) => a.localeCompare(b, 'de'));
 }

@@ -19,7 +19,7 @@ test('every country has entries, links are HTTPS and atlas references exist', ()
 });
 
 test('public entries contain only the agreed fields (no column for unverified names)', () => {
-  const allowed = new Set(['id', 'group', 'title', 'topic', 'methods', 'keywords', 'url', 'atlasId']);
+  const allowed = new Set(['id', 'group', 'title', 'topic', 'methods', 'technologies', 'keywords', 'url', 'atlasId']);
   for (const entry of raw.entries) {
     assert.deepEqual(Object.keys(entry).filter(key => !allowed.has(key)), [], entry.id);
   }
@@ -40,6 +40,14 @@ test('combines search, country and method; search ignores case and accents', () 
   assert.ok(recognized.includes('KuroNet (2019)'));
   assert.ok(!recognized.includes('Pre-Modern Japanese Text Dataset'));
   assert.equal(titles({ query: 'xyz nichts' }).length, 0);
+});
+
+test('filters by technology and never lists open checks as technologies', () => {
+  assert.ok(titles({ technology: 'Kraken' }).includes('scriptott'));
+  assert.ok(titles({ technology: 'MEI' }).length > 1);
+  for (const entry of inventory.entries) {
+    assert.ok(!entry.technologies.some(t => /prüfen|OMR/.test(t)), entry.id);
+  }
 });
 
 test('sorts countries alphabetically in German', () => {

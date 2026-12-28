@@ -119,6 +119,9 @@
         "notation",
         "analysis"
       ],
+      "technologies": [
+        "MuseData"
+      ],
       "keywords": "Symbolische Notenkodierung, Datenexport, Analyse",
       "url": "https://wiki.ccarh.org/wiki/MuseData"
     },
@@ -131,7 +134,11 @@
         "notation",
         "analysis"
       ],
-      "keywords": "Notenkodierung, MusicXML, Humdrum, computergestützte Analyse",
+      "technologies": [
+        "MusicXML",
+        "Humdrum"
+      ],
+      "keywords": "Notenkodierung, computergestützte Analyse",
       "url": "https://josquin.stanford.edu/"
     },
     {
@@ -201,7 +208,10 @@
         "edition",
         "software"
       ],
-      "keywords": "MEI, digitale Edition, Entwicklung eines Datenstandards",
+      "technologies": [
+        "MEI"
+      ],
+      "keywords": "Digitale Edition, Entwicklung eines Datenstandards",
       "url": "https://music-encoding.org/"
     },
     {
@@ -212,6 +222,9 @@
       "methods": [
         "notation",
         "analysis"
+      ],
+      "technologies": [
+        "Humdrum"
       ],
       "keywords": "Symbolische Notendaten, computergestützte Analyse"
     },
@@ -268,7 +281,10 @@
         "recognition",
         "analysis"
       ],
-      "keywords": "OMR, MEI, Machine Learning, computergestützte Analyse",
+      "technologies": [
+        "MEI"
+      ],
+      "keywords": "OMR, Machine Learning, computergestützte Analyse",
       "url": "https://ddmal.ca/"
     },
     {
@@ -305,7 +321,10 @@
         "text",
         "edition"
       ],
-      "keywords": "Digitalisierung teilweise, Texttranskription, TEI, Textkritik, multimediale Edition",
+      "technologies": [
+        "TEI"
+      ],
+      "keywords": "Digitalisierung teilweise, Texttranskription, Textkritik, multimediale Edition",
       "url": "https://tmiweb.science.uu.nl/"
     },
     {
@@ -374,7 +393,10 @@
         "notation",
         "analysis"
       ],
-      "keywords": "Notenkodierung, TabCode, Datenbank, computergestützte Analyse",
+      "technologies": [
+        "TabCode"
+      ],
+      "keywords": "Notenkodierung, Datenbank, computergestützte Analyse",
       "url": "https://igor.gold.ac.uk/isms/ecolm/"
     },
     {
@@ -608,7 +630,11 @@
         "edition",
         "notation"
       ],
-      "keywords": "MEI, digitale Edition, digitale Quellenvergleiche"
+      "technologies": [
+        "Edirom",
+        "MEI"
+      ],
+      "keywords": "Digitale Edition, digitale Quellenvergleiche"
     },
     {
       "id": "de-paderborn-beethovens-werkstatt",
@@ -619,7 +645,10 @@
         "notation",
         "edition"
       ],
-      "keywords": "MEI, genetische Musikedition"
+      "technologies": [
+        "MEI"
+      ],
+      "keywords": "Genetische Musikedition"
     },
     {
       "id": "de-akademie-der-wissenschaften-mainz",
@@ -631,7 +660,11 @@
         "notation",
         "edition"
       ],
-      "keywords": "Digitale Edition, TEI, MEI"
+      "technologies": [
+        "TEI",
+        "MEI"
+      ],
+      "keywords": "Digitale Edition"
     },
     {
       "id": "de-leipzig-bach-digital",
@@ -764,7 +797,11 @@
         "notation",
         "edition"
       ],
-      "keywords": "MEI, Verovio, Editionsvarianten"
+      "technologies": [
+        "MEI",
+        "Verovio"
+      ],
+      "keywords": "Editionsvarianten"
     },
     {
       "id": "at-wien-e-laute",
@@ -777,7 +814,11 @@
         "recognition",
         "network"
       ],
-      "keywords": "TEI, MEI, LOD, Notenkodierung, OMR"
+      "technologies": [
+        "TEI",
+        "MEI"
+      ],
+      "keywords": "LOD, Notenkodierung, OMR"
     },
     {
       "id": "at-graz-tartinians-in-europe",
@@ -801,7 +842,11 @@
         "notation",
         "edition"
       ],
-      "keywords": "TEI, MEI, Edirom"
+      "technologies": [
+        "TEI",
+        "MEI",
+        "Edirom"
+      ]
     },
     {
       "id": "se-uppsala-eastman-school-of-music-dueben-collection-database",
@@ -924,7 +969,10 @@
         "catalog",
         "notation"
       ],
-      "keywords": "Datenbank, musikalische Incipits, Verovio"
+      "technologies": [
+        "Verovio"
+      ],
+      "keywords": "Datenbank, musikalische Incipits"
     },
     {
       "id": "ch-basler-bibliographie-zur-historischen-musikpraxis",
@@ -955,7 +1003,10 @@
         "catalog",
         "notation"
       ],
-      "keywords": "Datenbank, Verovio, musikalische Incipits",
+      "technologies": [
+        "Verovio"
+      ],
+      "keywords": "Datenbank, musikalische Incipits",
       "url": "https://www.fhnw.ch/plattformen/motetcycles/mc-database/"
     },
     {
@@ -990,7 +1041,11 @@
         "analysis",
         "network"
       ],
-      "keywords": "TEI, MEI, Notenkodierung, LOD, KI, automatische Transkription",
+      "technologies": [
+        "TEI",
+        "MEI"
+      ],
+      "keywords": "Notenkodierung, LOD, KI, automatische Transkription",
       "url": "https://www.forschung.schola-cantorum-basiliensis.ch/de/forschung/e-laute.html"
     },
     {
@@ -1056,7 +1111,14 @@
         "catalog",
         "notation"
       ],
-      "keywords": "Datenbank, MEI, MARCXML, JSON-LD, Verovio, Solr, musikalische Incipits"
+      "technologies": [
+        "MEI",
+        "MARCXML",
+        "JSON-LD",
+        "Verovio",
+        "Solr"
+      ],
+      "keywords": "Datenbank, musikalische Incipits"
     },
     {
       "id": "tr-scriptott",
@@ -1067,7 +1129,10 @@
         "recognition",
         "software"
       ],
-      "keywords": "HTR, Kraken, Trainingsdaten, Methodenentwicklung",
+      "technologies": [
+        "Kraken"
+      ],
+      "keywords": "HTR, Trainingsdaten, Methodenentwicklung",
       "url": "https://dbb.iyte.edu.tr/scriptott/",
       "atlasId": "scriptott"
     },
@@ -1080,7 +1145,12 @@
         "recognition",
         "software"
       ],
-      "keywords": "OCR, Python, Docker, CUDA; Integration bestehender Modelle",
+      "technologies": [
+        "Python",
+        "Docker",
+        "CUDA"
+      ],
+      "keywords": "OCR; Integration bestehender Modelle",
       "url": "https://github.com/iytedbb/OSPA-SuryaOCR"
     },
     {
@@ -1093,7 +1163,12 @@
         "network",
         "software"
       ],
-      "keywords": "TEI, IIIF, XML, Linked Data, Software",
+      "technologies": [
+        "TEI",
+        "IIIF",
+        "XML"
+      ],
+      "keywords": "Linked Data, Software",
       "url": "https://dbb.iyte.edu.tr/etykette"
     },
     {
@@ -1117,7 +1192,13 @@
         "network",
         "software"
       ],
-      "keywords": "Flask, React, Neo4j, R, Dublettenerkennung und Netzwerkanalyse",
+      "technologies": [
+        "Flask",
+        "React",
+        "Neo4j",
+        "R"
+      ],
+      "keywords": "Dublettenerkennung und Netzwerkanalyse",
       "url": "https://ospa.iyte.edu.tr/"
     },
     {
@@ -1129,7 +1210,10 @@
         "analysis",
         "software"
       ],
-      "keywords": "Neuronale Netze, REST API",
+      "technologies": [
+        "REST API"
+      ],
+      "keywords": "Neuronale Netze",
       "url": "https://ospa.iyte.edu.tr/etimoloji"
     },
     {
@@ -1165,7 +1249,11 @@
       "methods": [
         "notation"
       ],
-      "keywords": "Symbolische Notendaten, MusicXML, MIDI, Text; mikrotonale Repräsentation; OMR-Nutzung gesondert prüfen",
+      "technologies": [
+        "MusicXML",
+        "MIDI"
+      ],
+      "keywords": "Symbolische Notendaten, Text; mikrotonale Repräsentation; OMR-Nutzung gesondert prüfen",
       "url": "https://github.com/MTG/SymbTr"
     },
     {
@@ -1190,7 +1278,10 @@
         "notation",
         "edition"
       ],
-      "keywords": "MEI, digitale kritische Edition, Quellenkataloge; OMR-Nutzung gesondert prüfen",
+      "technologies": [
+        "MEI"
+      ],
+      "keywords": "Digitale kritische Edition, Quellenkataloge; OMR-Nutzung gesondert prüfen",
       "url": "https://www.uni-muenster.de/CMO-Edition/muenster/muenster.html"
     },
     {
@@ -1224,7 +1315,10 @@
         "recognition",
         "analysis"
       ],
-      "keywords": "OCR/HTR, Deep Learning, Residual U-Net",
+      "technologies": [
+        "Residual U-Net"
+      ],
+      "keywords": "OCR/HTR, Deep Learning",
       "url": "https://codh.rois.ac.jp/kuronet/"
     },
     {
@@ -1296,7 +1390,10 @@
         "notation",
         "analysis"
       ],
-      "keywords": "Notenkodierung, MusicXML, Web Scraping, NLP, MIR",
+      "technologies": [
+        "MusicXML"
+      ],
+      "keywords": "Notenkodierung, Web Scraping, NLP, MIR",
       "url": "https://compmusic.upf.edu/datasets"
     },
     {
@@ -1412,7 +1509,10 @@
         "network",
         "software"
       ],
-      "keywords": "LLM-APIs, XML, Ontologien, Datenbank, Wiki, wissenschaftliche Validierung",
+      "technologies": [
+        "XML"
+      ],
+      "keywords": "LLM-APIs, Ontologien, Datenbank, Wiki, wissenschaftliche Validierung",
       "url": "https://www.accesson.kr/kjdh/v.3/2/1/60435?view=pubreader"
     }
   ]

@@ -237,6 +237,8 @@ Forschungsdaten bleiben unverändert.
 Filter. Die Einträge sind **noch nicht einzeln geprüft** und bleiben deshalb
 getrennt von den belegten Projekten im Atlas. Namensstichworte aus den
 Dokumenten werden nicht angezeigt, weil sie ungeprüfte Suchhilfen sind.
+Technologien stehen nur bei Einträgen, deren Notiz ein konkretes Werkzeug,
+Format oder einen Standard nennt; auch sie sind noch zu prüfen.
 
 Die Daten stehen in `frontend/public/data/research-inventory.json` und werden
 von Hand gepflegt: Wer in den Markdown-Dokumenten einen Eintrag ergänzt, trägt
