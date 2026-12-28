@@ -36,6 +36,8 @@ Methodennutzungen.
 
 Rechercheeinstiege: [IZTECH](https://dbb.iyte.edu.tr/en/) · [Digital Ottoman Corpora](https://www.digitalottomancorpora.org/) · [SymbTr](https://github.com/MTG/SymbTr) · [CompMusic](https://compmusic.upf.edu/datasets) · [CMO](https://www.uni-muenster.de/CMO-Edition/muenster/muenster.html)
 
+Weitere Einstiege, am 28. Dezember 2026 über die IZTECH-Projektübersicht ergänzt: [OSPA SuryaOCR](https://github.com/iytedbb/OSPA-SuryaOCR) · [Etykette](https://dbb.iyte.edu.tr/etykette) · [Tetebbu](https://dbb.iyte.edu.tr/tetebbu) · [OSPA Prosopographical Network](https://github.com/iytedbb/ospa-prosopographical-network-docker) · [OSPA Etymology](https://ospa.iyte.edu.tr/etimoloji) · [CISA-Modell](https://huggingface.co/dbbiyte/CISA-BERTurk-sentiment)
+
 ## Japan
 
 | Recherchekandidat | Arbeitsnotiz zum Gegenstand / Umfeld | Technische Prüfstichworte |
@@ -47,6 +49,8 @@ Rechercheeinstiege: [IZTECH](https://dbb.iyte.edu.tr/en/) · [Digital Ottoman Co
 | RURI (2022) | Weiterentwickeltes Erkennungsmodell | ML, Object Detection |
 
 Rechercheeinstiege: [CODH](https://codh.rois.ac.jp/about/index.html.en) · [Miwo](https://codh.rois.ac.jp/miwo/index.html.en)
+
+Weitere Einstiege, am 28. Dezember 2026 über CODH ergänzt: [Pre-Modern Japanese Text Dataset](https://codh.rois.ac.jp/pmjt/) · [Kuzushiji Dataset](https://codh.rois.ac.jp/char-shape/) · [KuroNet](https://codh.rois.ac.jp/kuronet/)
 
 ## China und internationale Kooperation
 

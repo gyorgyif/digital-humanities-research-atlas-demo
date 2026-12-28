@@ -6,6 +6,7 @@ import {
   type AtlasSnapshot, type Assessment, type Evidence, type Filters, type FormClaim,
   type FormId, type FormStatus, type Project, type Source,
 } from './atlas';
+import { Masthead } from './Masthead';
 
 type LoadState = { kind: 'loading' } | { kind: 'error'; message: string } |
   { kind: 'ready'; snapshot: AtlasSnapshot };
@@ -124,7 +125,11 @@ function ProjectDetail({ project }: { project: Project }) {
 
 function Atlas({ snapshot }: { snapshot: AtlasSnapshot }) {
   const [filters, setFilters] = useState<Filters>(EMPTY_FILTERS);
-  const [selectedId, setSelectedId] = useState(snapshot.projects[0]?.id ?? '');
+  const [selectedId, setSelectedId] = useState(() => {
+    // #projekt=<id> opens a dossier directly, e.g. from the research list.
+    const linked = new URLSearchParams(window.location.hash.slice(1)).get('projekt');
+    return snapshot.projects.find(p => p.id === linked)?.id ?? snapshot.projects[0]?.id ?? '';
+  });
   const countries = useMemo(() => [...new Set(snapshot.projects.flatMap(countriesOf))].sort(), [snapshot]);
   const filtered = useMemo(() => filterProjects(snapshot.projects, filters), [snapshot, filters]);
   const selected = filtered.find(p => p.id === selectedId) ?? filtered[0];
@@ -144,19 +149,14 @@ function Atlas({ snapshot }: { snapshot: AtlasSnapshot }) {
       : { ...current, form: id, status: 'documented' });
   }
   return <div className="shell">
-    <header className="masthead">
-      <div className="brand">
-        <div className="brand-mark" aria-hidden="true"><span/><span/><span/><span/></div>
-        <span>Digital Humanities <strong>Research Atlas</strong></span>
-      </div>
-      <div className="snapshot"><span className="snapshot-dot"/> Öffentlicher Datenexport <span className="snapshot-date">{snapshot.exportedOn}</span></div>
-    </header>
+    <Masthead current="atlas">Öffentlicher Datenexport <span className="snapshot-date">{snapshot.exportedOn}</span></Masthead>
     <main>
       <section className="intro" aria-labelledby="page-title">
         <div>
           <div className="eyebrow">Digital Musicology · Forschungssoftware</div>
           <h1 id="page-title">Forschungsprojekte im Vergleich</h1>
           <p>Wie werden historische Quellen digital erschlossen? Vergleiche dokumentierte Verfahren und prüfe die Belege im jeweiligen Projektdossier.</p>
+          <p><a href={`${import.meta.env.BASE_URL}recherche.html`}>Zur internationalen Recherche mit über 100 Einträgen →</a></p>
         </div>
         <div className="project-total"><strong>{snapshot.projects.length}</strong><span>Projekte im Export</span></div>
       </section>
