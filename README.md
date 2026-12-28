@@ -173,6 +173,47 @@ vollständige automatische Transkription; bei scriptott steht die
 Erkennungsform deshalb auf „in Arbeit“, während die Methode HTR als
 belegt erhalten bleibt. Fehlende Bewertungen bleiben ungeprüft.
 
+## Browser-Demo (React und TypeScript)
+
+Die Demo verwendet ausschließlich die freigegebene, versionierte
+JSON-Momentaufnahme aus dem vorherigen Abschnitt. PostgreSQL und Java müssen
+für die Browser-Ansicht nicht laufen; es gibt keine Datenbankzugangsdaten im
+Frontend und keine automatische Verbindung zur Arbeitsdatenbank.
+
+Voraussetzung für die lokale Entwicklung: Node.js ab 22.12 und npm.
+Vom Repository-Hauptordner aus:
+
+```bash
+cd frontend
+npm ci
+npm test
+npm run build
+npm run dev
+```
+
+Die im Terminal ausgegebene lokale Adresse (normalerweise
+`http://127.0.0.1:5173`) im Browser öffnen. Mit Strg+C den
+Entwicklungsserver beenden. Alternativ zeigt `npm run preview` den
+fertigen Build an. Die Tests prüfen den Datenvertrag des Snapshots,
+Such-/Filterlogik, ausgewählte wissenschaftliche Regressionen und
+zulässige externe Links. `npm run build` prüft zusätzlich TypeScript und
+erzeugt die statischen Dateien in `frontend/dist/` (nicht committen).
+
+Die Projektmatrix zeigt die vier unabhängigen Erschließungsformen **mit
+ihrem exportierten Belegstatus**, nicht einen Reifegrad. Die Kennzahlen
+oberhalb beziehen sich auf alle Projekte des aktuellen Exports; ein Klick
+filtert die Matrix nach belegter Form. Projekttitel öffnen die detaillierten
+Angaben zu Formen, Methoden, Personen, Institutionen und Quellen. Die
+Suchbegriffe können kombiniert werden; bei gewähltem Status ohne Form
+genügt eine passende Erschließungsform pro Projekt. Die Originaltexte der
+Forschungsdaten bleiben unverändert.
+
+Die relativen Assetpfade unterstützen auch einen Repository-Unterpfad wie
+bei GitHub Pages. Eine Veröffentlichung ist noch nicht eingerichtet. Der
+Build enthält die öffentliche JSON-Datei: deshalb Exporte grundsätzlich
+vor jedem Commit auf private Angaben prüfen und nie private Arbeitsdaten
+für den Browser verwenden.
+
 ## Beispielabfragen und tatsächliche Ergebnisse
 
 Die folgenden Ergebnisse dokumentieren die ursprünglichen zwei Pilotdatensätze vor der Dresdner Erweiterung am 27. Dezember 2026 (macOS/ARM64, Java 21, PostgreSQL 17, `BUILD SUCCESS`). Nach dem neuen Seed liefern dieselben Filter zusätzliche Treffer.
