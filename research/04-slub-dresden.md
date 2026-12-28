@@ -52,7 +52,9 @@ Erschließung; daraus folgt keine vollständige MEI- oder OMR-Fassung sämtliche
 ### Dresdner Opernarchiv
 
 Zwei getrennte Vorhaben: elektronische RISM-Katalogisierung (1993–1997, Ortrun Landmann)
-und Dresdner Opernarchiv digital (2012–2015). Die letztere Projektseite nennt rund
+und Dresdner Opernarchiv digital (SLUB: 2012–2014; Eichholz 2016, S. 211, Fn. 1: 2012–2015).
+Die Abweichung ist nicht geklärt; im numerischen Endjahr orientiert sich der Atlas an der Projektseite.
+Die letztere Projektseite nennt rund
 1.200 Handschriften zu etwa 650 Opern aus 1765–1900 und 834.117 Scans. Ergänzt
 wurden Katalogisate und Incipits. Bereitstellung in den Digitalen Sammlungen und
 Weitergabe an Deutsche Digitale Bibliothek und Europeana. Weitere Mitarbeiter
@@ -111,7 +113,7 @@ Vorhaben; das Ende des Gesamtprojekts ist nicht verifiziert.
 | Forschungsdaten/Technologie | Belegstatus |
 |---|---|
 | 1665, Mscr.Dresd.K.80 | 10 Seiten Ground Truth, eScriptorium, manuelle Korrektur; DOI 10.5281/zenodo.14356190 |
-| 1673, Mscr.Dresd.K.117 | 20 Seiten Ground Truth, Transkribus, eScriptorium, ALTO-XML, Bilddaten der SLUB |
+| 1673, Mscr.Dresd.K.117 | 20 Seiten Ground Truth, Transkribus, eScriptorium, ALTO-XML, von der SLUB bereitgestellte Scans; keine Aussage über vollständige Digitalisierung oder eigene Scanarbeit des Projekts |
 | TEI-Edition 1665 | Vom Datensatzautor als vollständige manuelle Transkription in TEI-XML beschrieben; direkter TEI-Datensatz-DOI noch zu verifizieren |
 | TEI-Edition 1673 | Autor beschreibt Zeilensegmentierung, HTR-Finetuning, Claude 3.7 Sonnet zur Korrektur und TEI-Auszeichnung; manuelle Prüfung; keine durchgängig diplomatische Wiedergabe |
 | Normdaten | Online-Edition und Normdatenerschließung im Stipendienbericht als Ziel beschrieben; keine pauschale RDF-Behauptung |
@@ -147,6 +149,8 @@ Trainingsdaten für automatische Texterkennung; wissenschaftliche Publikation
 beschreibt Juan Garcés als Verantwortlichen für XML-Erstellung und die
 Zusammenarbeit mit Prof. Alexander Lasch. Keine Annahme eines bestimmten
 HTR-Programms oder eines bereits vollständigen, semantisch annotierten Korpus.
+Im Atlas ist HTR-Nutzung belegt, die Erschließungsform „Erkannt“ steht für diesen
+belegten Trainingsstand auf „In Arbeit“.
 Digital Herrnhut (virTUos) ist eine damit verbundene, aber eigene Initiative.
 
 - [SLUB, Erschließung der Herrnhutischen Wissensarchive](https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive)

@@ -7,7 +7,7 @@ const raw = JSON.parse(readFileSync(new URL('../public/data/atlas-data.json', im
 const snapshot = parseAtlas(raw);
 const projects = snapshot.projects;
 
-test('reads actual step-09 snapshot without changing supplied assessments', () => {
+test('reads the reviewed snapshot without changing supplied assessments', () => {
   assert.ok(projects.length >= 8);
   const scriptott = projects.find(p => p.id === 'scriptott');
   assert.ok(scriptott);
@@ -15,7 +15,27 @@ test('reads actual step-09 snapshot without changing supplied assessments', () =
   assert.ok(scriptott.assessments.some(a => a.topic === 'HTR' && a.assessment === 'documented_use'));
   const moravian = projects.find(p => p.id === 'moravian-knowledge-network');
   assert.ok(moravian);
-  assert.equal(formOf(moravian, 'recognized').status, 'unassessed');
+  assert.equal(formOf(moravian, 'recognized').status, 'in_progress');
+  const htr = formOf(moravian, 'recognized').claims.find(c => c.topic === 'HTR');
+  assert.equal(htr?.assessment, 'documented_use');
+  assert.equal(htr?.formStatus, 'in_progress');
+  assert.match(htr?.scopeNote ?? '', /completed automatic recognition corpus is not established/);
+  assert.ok(htr?.evidence.some(e => e.role === 'supports'));
+
+  const hof = projects.find(p => p.id === 'herrschaft-vermessen');
+  assert.ok(hof);
+  const digitized = formOf(hof, 'digitized');
+  assert.equal(digitized.status, 'documented');
+  const images = digitized.claims.find(c => c.topic === 'image_digitization');
+  assert.match(images?.scopeNote ?? '', /20 pages.*SLUB/);
+  assert.ok(images?.evidence.some(e => e.url === 'https://zenodo.org/records/15303243' && e.role === 'supports'));
+
+  const opera = projects.find(p => p.id === 'dresdner-opernarchiv-digital');
+  assert.ok(opera);
+  assert.equal(opera.endYear, 2014);
+  assert.match(opera.description ?? '', /2012–2014.*2012–2015.*unresolved/);
+  assert.ok(opera.sources.some(e => e.locator === 'Laufzeit' && e.notes?.includes('2012–2014')));
+  assert.ok(opera.sources.some(e => e.locator === 'p. 211, footnote 1' && e.notes?.includes('2012–2015')));
 });
 
 test('rejects invalid snapshots, duplicate project IDs, invalid form status and missing evidence', () => {
@@ -38,7 +58,9 @@ test('combines country, search and documented-form filters', () => {
   const recognized = filterProjects(projects, { ...EMPTY_FILTERS, form: 'recognized', status: 'documented' });
   assert.ok(recognized.length > 0);
   assert.ok(recognized.every(p => formOf(p, 'recognized').status === 'documented'));
-  assert.ok(!recognized.some(p => p.id === 'scriptott'));
+  assert.ok(!recognized.some(p => ['scriptott', 'moravian-knowledge-network'].includes(p.id)));
+  const inProgress = filterProjects(projects, { ...EMPTY_FILTERS, form: 'recognized', status: 'in_progress' });
+  assert.deepEqual(inProgress.map(p => p.id).sort(), ['moravian-knowledge-network', 'scriptott']);
   const results = filterProjects(projects, { ...EMPTY_FILTERS, query: 'stefan beckert', country: 'DE', form: 'recognized', status: 'documented' });
   assert.deepEqual(results.map(p => p.id), ['herrschaft-vermessen']);
   assert.equal(filterProjects(projects, { ...EMPTY_FILTERS, query: 'no matched project xyz' }).length, 0);

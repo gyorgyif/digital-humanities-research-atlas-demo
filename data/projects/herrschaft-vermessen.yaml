@@ -8,12 +8,15 @@ project:
   end_year: null
   status: unknown
   website: https://tu-dresden.de/gsw/phil/ige/fnz/die-professur/beschaeftigte/stefan-beckert?set_language=de
-  description: Early modern court diaries digitized and transcribed; public HTR ground truth and author-described
-    TEI editions.
+  description: >-
+    Research on early modern court diaries; SLUB scans of 20 pages of the 1673 diary are included in a public HTR ground-truth dataset; the author describes TEI editions. No claim of digitization of the entire corpus or of scanning by the project itself.
   research_focus: Court life, festivities and historical music; HTR and digital history.
   evidence:
   - source: BECKERT
     passage: project
+    role: supports
+  - source: GT1673
+    passage: data
     role: supports
 institutions:
 - id: slub-dresden
@@ -133,6 +136,15 @@ technologies:
     passage: tei1673
     role: supports
 activities:
+- activity: image_digitization
+  assessment: documented
+  assessed_on: '2026-12-28'
+  notes: >-
+    SLUB supplied scans for the 20-page 1673 ground-truth dataset (Mscr.Dresd.K.117); neither scanning by the research project itself nor digitization of the whole diary corpus is established.
+  evidence:
+  - source: GT1673
+    passage: data
+    role: supports
 - activity: digital_scholarly_processing
   assessment: documented
   assessed_on: '2026-12-27'
@@ -159,6 +171,12 @@ researchers:
     passage: fellow
     role: supports
 scope_limits:
+- statement: >-
+    Source images for 20 pages of the 1673 diary are documented; scans were supplied by SLUB. This does not establish full-corpus digitization or new scanning by the research project.
+  evidence:
+  - source: GT1673
+    passage: data
+    role: supports
 - statement: Fellowship dates are March 2024–April 2025 according to the author; overall project end unknown.
     TEI claims rely on author publication descriptions (direct TEI dataset DOI not yet verified), not
     independent validation of files. No claim about every diary, court account book, or notation recognition.

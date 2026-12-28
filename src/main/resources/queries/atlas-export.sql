@@ -103,12 +103,10 @@ form_claims AS (
                    THEN 'unassessed'
                -- HTR workflow is attested, but a completed recognition output
                -- is not attested by these particular training-data sources.
-               WHEN p.slug = 'scriptott' AND f.form = 'recognized'
+               WHEN p.slug IN ('scriptott', 'moravian-knowledge-network')
+                    AND f.form = 'recognized' AND c.topic = 'HTR'
                     AND c.assessment = 'documented_use' AND c.supported
                    THEN 'in_progress'
-               WHEN p.slug = 'moravian-knowledge-network' AND f.form = 'recognized'
-                    AND c.assessment = 'documented_use'
-                   THEN 'unassessed'
                -- A new RDF record needs a scope review; do not infer that
                -- semantic links describe the contents of a historical source.
                WHEN f.scope = 'scope_requires_review' THEN 'unassessed'
@@ -125,7 +123,10 @@ form_claims AS (
                WHEN p.slug = 'scriptott' AND f.form = 'recognized'
                    THEN 'HTR workflow and training-data preparation are documented; a completed recognition output is not established.'
                WHEN p.slug = 'moravian-knowledge-network' AND f.form = 'recognized'
-                   THEN 'Training with checked transcriptions is documented; the automatic recognition output has not been assessed.'
+                   THEN 'Training with checked transcriptions is documented; recognition work is in progress in the reviewed evidence. A completed automatic recognition corpus is not established.'
+               WHEN p.slug = 'herrschaft-vermessen' AND f.form = 'digitized'
+                    AND c.topic = 'image_digitization'
+                   THEN 'Source images for 20 pages of the 1673 diary are documented; scans were supplied by SLUB. This does not establish full-corpus digitization or new scanning by the research project.'
                ELSE NULL
            END AS scope_note
     FROM selected p JOIN claim_documents c ON c.project_id = p.id

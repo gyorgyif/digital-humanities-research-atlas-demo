@@ -2,6 +2,8 @@
 
 **Digital Musicology · Historical Sources · Research Software Engineering**
 
+**[Öffentliche, interaktive Demo öffnen](https://gyorgyif.github.io/digital-humanities-research-atlas-demo/)**
+
 Musik ist der fachliche Schwerpunkt; vergleichbare Methoden und Technologien aus anderen geisteswissenschaftlichen Disziplinen gehören ausdrücklich zum Atlas.
 
 Wie werden historische Texte, Musikquellen und Archivbestände digital erschlossen?
@@ -15,7 +17,7 @@ Ausgangspunkt ist meine Arbeit als Musikerin in der historischen Aufführungspra
 und Hochschullehre. Die Software soll eine wachsende, quellenkritische
 Bestandsaufnahme systematisch durchsuchbar machen.
 
-**Status:** lauffähiger, lesender Java/PostgreSQL-Prototyp (27. Dezember 2026).
+**Status:** lauffähiger, lesender Java/PostgreSQL-Prototyp mit öffentlicher React/TypeScript-Demo und automatischer Veröffentlichung über GitHub Actions (28. Dezember 2026).
 Die Rechercheinventare führen 116 Recherchekandidaten (Einträge inklusive möglicher Überschneidungen). Die Recherche ist damit umfangreicher als der implementierte Datenbestand: Der SQL-Seed enthält acht quellenbezogene Pilotdatensätze, davon sieben im Dresdner SLUB-Forschungsumfeld. Weitere Forschungskandidaten werden erst nach Prüfung schrittweise importiert. Die Dresdner Fallstudie ergänzt das ursprüngliche Inventar; die Zahlen sind keine Gesamtzählung eindeutiger Projekte.
 
 ## Forschungsdokumentation
@@ -48,6 +50,8 @@ die jeweiligen Projektbelege.
   Erweiterung des bereits bestehenden Modells.
 - Acht YAML-Entwürfe mit nachvollziehbaren Quellenverweisen; momentan wird die
   relationale Demo durch SQL und noch nicht durch einen YAML-Importer befüllt.
+
+- Interaktive React/TypeScript-Demo mit Quellen, Projektmatrix und Filtern; automatische Tests, Build und Deployment über GitHub Pages.
 
 ## Datenmodell
 
@@ -128,6 +132,21 @@ beendet sich. PostgreSQL läuft separat.
 
 ## Öffentlicher JSON-Export
 
+**Bestehende Exportinstallation (vor dem Review vom 28.12.2026):** Nicht
+erneut seeden. Als Datenbankeigentümer das gezielte Korrekturskript in der
+bereits bestehenden, ausschließlich öffentlich freigegebenen Exportdatenbank
+ausführen (hier die Installations-Testdatenbank):
+
+```bash
+psql -d dh_research_install_test -X -v ON_ERROR_STOP=1 --single-transaction \
+  -f database/migrations/2026-12-28-atlas-review.sql
+```
+
+Für eine neue Installation sind die Korrekturen bereits im Seed enthalten.
+Das Skript verändert keine Struktur und löscht keine Datensätze; unerwartete
+Ausgangsdaten führen zum Abbruch. Danach den Export neu erzeugen, die JSON-Datei
+prüfen und die Frontend-Tests ausführen.
+
 Die öffentliche Browser-Ansicht wird aus einer separat aufgebauten
 PostgreSQL-Datenbank mit ausschließlich freigegebenen SQL-Seed-Daten gespeist.
 Der Java-Exporter akzeptiert dafür die Datenbanknamen
@@ -169,9 +188,10 @@ im SQL definiert, nicht in der Oberfläche. Katalogdaten, Quellenausschnitte
 und Quelleninhalte werden unterschieden. Verknüpfungen mit Normdaten sind
 nicht automatisch ein Nachweis von RDF oder semantisch erschlossenen
 Quelleninhalten. Ein dokumentierter HTR-Workflow ist kein Beweis für
-vollständige automatische Transkription; bei scriptott steht die
-Erkennungsform deshalb auf „in Arbeit“, während die Methode HTR als
-belegt erhalten bleibt. Fehlende Bewertungen bleiben ungeprüft.
+vollständige automatische Transkription; bei scriptott und dem Moravian Knowledge Network steht die
+Erkennungsform deshalb auf „in Arbeit“, während HTR-Nutzung belegt bleibt.
+Bei den Hofdiarien sind Quellenbilder für 20 Seiten (1673) belegt, nicht
+die Digitalisierung des gesamten Korpus. Fehlende Bewertungen bleiben ungeprüft.
 
 ## Browser-Demo (React und TypeScript)
 
@@ -226,7 +246,7 @@ den Build und die Veröffentlichung. Der Workflow kann auch manuell über
 den Actions-Tab gestartet werden. Ein fehlgeschlagener Test oder Build
 verhindert die Veröffentlichung der neuen Version.
 
-Vorgesehene öffentliche Adresse (erst nach erfolgreichem Deployment nutzbar):
+Öffentliche Adresse:
 https://gyorgyif.github.io/digital-humanities-research-atlas-demo/
 
 Der Build enthält die öffentliche JSON-Datei: deshalb Exporte grundsätzlich
@@ -234,9 +254,12 @@ vor jedem Commit auf private Angaben prüfen und nie private Arbeitsdaten
 für den Browser verwenden. Ein erfolgreicher automatischer Build ersetzt
 keine wissenschaftliche oder datenschutzbezogene Inhaltsprüfung.
 
-## Beispielabfragen und tatsächliche Ergebnisse
+## Beispielabfragen und erwartete Ergebnisse des aktuellen Seeds
 
-Die folgenden Ergebnisse dokumentieren die ursprünglichen zwei Pilotdatensätze vor der Dresdner Erweiterung am 27. Dezember 2026 (macOS/ARM64, Java 21, PostgreSQL 17, `BUILD SUCCESS`). Nach dem neuen Seed liefern dieselben Filter zusätzliche Treffer.
+Die folgenden Beispiele beziehen sich auf die acht kuratierten Pilotprojekte
+nach dem Review vom 28. Dezember 2026. Sie sind aus dem versionierten
+Datenbestand und der Filterlogik abgeleitet und können mit den Befehlen
+reproduziert werden.
 
 ### Deutschland, Startjahre 2000–2019
 
@@ -244,14 +267,18 @@ Die folgenden Ergebnisse dokumentieren die ursprünglichen zwei Pilotdatensätze
 mvn -B spring-boot:run -Dspring-boot.run.arguments="--country=DE --from=2000 --to=2019"
 ```
 
-| Ergebnis | Material | Dokumentierte Methoden | Maschinenlesbare Ansätze im Datensatz |
+| Ergebnis | Material | Dokumentierte Methoden | Maschinenlesbare Ansätze |
 |---|---|---|---|
-| Dresdner Hofkapelle — Schrank II (2008–2011) | Historische Notation | CAT, DIG | none recorded |
+| Dresdner Hofkapelle — Schrank II (2008–2011) | Historische Notation | CAT, DIG | keine erfasst |
+| Dresdner Opernarchiv digital (2012–2014 laut SLUB; 2012–2015 laut Eichholz) | Historische Notation | CAT, DIG, INC | keine erfasst |
+| Dresdner Hofkirche und Königliche Privat-Musikaliensammlung (2013–2016) | Historische Notation | CAT, DIG, INC | keine erfasst |
+| Digitale Edition der Korrespondenz August Wilhelm Schlegels (2012–2021) | Historische Textmanuskripte | CAT, DIG, TEI | TEI |
 
-Quelle: [SLUB-Projektbeschreibung, Abschnitt Beschreibung](https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche).
-Dieser einzelne Eintrag erfasst dokumentierte Katalogisierung und Digitalisierung.
-Er enthält keine Aussage gegen die Nutzung von OMR oder anderen Verfahren
-und keine Gesamtbewertung der SLUB.
+Incipits sind kurze Ausschnitte, keine vollständigen maschinenlesbaren
+Partituren. Die abweichenden Opernarchiv-Zeitangaben sind im
+[Projektbeleg](data/projects/dresdner-opernarchiv-digital.yaml) dokumentiert.
+Die Jahresfilter beziehen sich auf das Startjahr; die unbekannten Startjahre
+des Moravian Knowledge Network werden nicht mitgezählt.
 
 ### Dokumentierte Handschriftenerkennung (HTR)
 
@@ -259,15 +286,15 @@ und keine Gesamtbewertung der SLUB.
 mvn -B spring-boot:run -Dspring-boot.run.arguments="--method=HTR"
 ```
 
-| Ergebnis | Material | Dokumentierte Methode | Technologie |
-|---|---|---|---|
-| scriptott (seit 2026, ongoing) | Historische Textmanuskripte | HTR | Kraken |
+| Ergebnis | Dokumentierte Methode | Erschließungsform im Atlas |
+|---|---|---|
+| scriptott (seit 2026) | HTR | In Arbeit – Trainingsdaten |
+| Moravian Knowledge Network — Herrnhutische Wissensarchive | HTR | In Arbeit – Training mit geprüften Transkriptionen |
+| Herrschaft Vermessen — Dresdner Hofdiarien (seit 2024 erfasst) | HTR, TEI | Erkannt: Belegt – dokumentierter, begrenzter Quellenumfang |
 
-Quellen: [IZTECH-Projektübersicht](https://dbb.iyte.edu.tr/en/),
-[scriptott-Projektplattform](https://dbb.iyte.edu.tr/scriptott/). Belegt sind
-insbesondere Zeilensegmentierung, gemeinschaftliche Transkription und die
-Erstellung von Trainingsdaten; die Vollständigkeit fertig trainierter Modelle
-wurde nicht bewertet.
+Die Methode HTR wird für alle drei Projekte als belegt geführt; daraus folgt
+kein Nachweis vollständiger automatischer Transkription. Die Projektbelege
+stehen in den jeweiligen YAML-Datensätzen und im öffentlichen Dossier.
 
 Weitere Filter lassen sich miteinander kombinieren. Die Jahresfilter beziehen
 sich auf den **Beginn des Forschungsprojekts**, nicht auf das Alter seiner Quellen;

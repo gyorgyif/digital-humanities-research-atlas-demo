@@ -65,8 +65,8 @@ methods:
   assessment: documented_use
   assessed_on: '2026-12-27'
   is_research_focus: null
-  notes: Confirmed training of recognition software using checked transcriptions; complete automatic corpus
-    not verified.
+  notes: >-
+    Confirmed training of recognition software using checked transcriptions; recognition work in progress in this evidence, complete automatic corpus not verified.
   evidence:
   - source: MORAVIAN
     passage: work
@@ -108,6 +108,12 @@ researchers:
     passage: cooperation
     role: supports
 scope_limits:
+- statement: >-
+    Training with checked transcriptions is documented; recognition work is in progress in the reviewed evidence. A completed automatic recognition corpus is not established.
+  evidence:
+  - source: MORAVIAN
+    passage: work
+    role: supports
 - statement: Date boundaries, recognition engine, XML schema and completeness of the final dataset are
     not established. Not a music-only project.
   evidence:

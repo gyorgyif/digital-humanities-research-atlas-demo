@@ -128,7 +128,7 @@
         ],
         "title": "Dresdner Opernarchiv digital",
         "status": "ended",
-        "endYear": 2015,
+        "endYear": 2014,
         "sources": [
             {
                 "doi": null,
@@ -136,6 +136,15 @@
                 "notes": "About 1,200 manuscripts for about 650 operas, sources dating 1765–1900; 834,117 scans reported. The digitized collection is structured and accessible with RISM catalogue links.",
                 "title": "Dresdner Opernarchiv digital",
                 "locator": "Beschreibung",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                "notes": "SLUB lists the project period as 2012–2014. Eichholz (2016), p. 211, footnote 1, gives 2012–2015; the discrepancy remains unresolved.",
+                "title": "Dresdner Opernarchiv digital",
+                "locator": "Laufzeit",
                 "citation": null,
                 "accessedOn": "2026-12-27"
             },
@@ -296,7 +305,7 @@
                 "relationship": "uses"
             }
         ],
-        "description": "Digitization and structured online access to manuscripts of c. 650 operas; 834,117 scans reported.",
+        "description": "Digitization and structured online access to manuscripts of c. 650 operas; 834,117 scans reported. Project dates: 2012–2014 (SLUB project page); 2012–2015 (Eichholz 2016, p. 211, footnote 1). The discrepancy remains unresolved.",
         "disciplines": [
             "Digital Humanities",
             "Digital Musicology"
@@ -333,8 +342,32 @@
             {
                 "id": "digitized",
                 "claims": [
+                    {
+                        "label": "image_digitization",
+                        "notes": "SLUB supplied scans for the 20-page 1673 ground-truth dataset (Mscr.Dresd.K.117); neither scanning by the research project itself nor digitization of the whole diary corpus is established.",
+                        "scope": "source_images",
+                        "topic": "image_digitization",
+                        "category": "activity",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://zenodo.org/records/15303243",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                                "locator": "Description",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": "Source images for 20 pages of the 1673 diary are documented; scans were supplied by SLUB. This does not establish full-corpus digitization or new scanning by the research project.",
+                        "assessedOn": "2026-12-28",
+                        "assessment": "documented",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
                 ],
-                "status": "unassessed"
+                "status": "documented"
             },
             {
                 "id": "recognized",
@@ -539,6 +572,27 @@
                     }
                 ],
                 "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "image_digitization",
+                "notes": "SLUB supplied scans for the 20-page 1673 ground-truth dataset (Mscr.Dresd.K.117); neither scanning by the research project itself nor digitization of the whole diary corpus is established.",
+                "topic": "image_digitization",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://zenodo.org/records/15303243",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                        "locator": "Description",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-28",
                 "assessment": "documented",
                 "relationship": null
             },
@@ -750,7 +804,7 @@
                 "relationship": "uses"
             }
         ],
-        "description": "Early modern court diaries digitized and transcribed; public HTR ground truth and author-described TEI editions.",
+        "description": "Research on early modern court diaries; SLUB scans of 20 pages of the 1673 diary are included in a public HTR ground-truth dataset; the author describes TEI editions. No claim of digitization of the entire corpus or of scanning by the project itself.",
         "disciplines": [
             "Digital Humanities"
         ],
@@ -1341,7 +1395,7 @@
                 "claims": [
                     {
                         "label": "Handwritten Text Recognition",
-                        "notes": "Confirmed training of recognition software using checked transcriptions; complete automatic corpus not verified.",
+                        "notes": "Confirmed training of recognition software using checked transcriptions; recognition work in progress in this evidence, complete automatic corpus not verified.",
                         "scope": "source_content",
                         "topic": "HTR",
                         "category": "method",
@@ -1357,14 +1411,14 @@
                                 "accessedOn": "2026-12-27"
                             }
                         ],
-                        "scopeNote": "Training with checked transcriptions is documented; the automatic recognition output has not been assessed.",
+                        "scopeNote": "Training with checked transcriptions is documented; recognition work is in progress in the reviewed evidence. A completed automatic recognition corpus is not established.",
                         "assessedOn": "2026-12-27",
                         "assessment": "documented_use",
-                        "formStatus": "unassessed",
+                        "formStatus": "in_progress",
                         "relationship": null
                     }
                 ],
-                "status": "unassessed"
+                "status": "in_progress"
             },
             {
                 "id": "structured",
@@ -1444,7 +1498,7 @@
             },
             {
                 "label": "Handwritten Text Recognition",
-                "notes": "Confirmed training of recognition software using checked transcriptions; complete automatic corpus not verified.",
+                "notes": "Confirmed training of recognition software using checked transcriptions; recognition work in progress in this evidence, complete automatic corpus not verified.",
                 "topic": "HTR",
                 "category": "method",
                 "evidence": [
