@@ -208,11 +208,31 @@ Suchbegriffe können kombiniert werden; bei gewähltem Status ohne Form
 genügt eine passende Erschließungsform pro Projekt. Die Originaltexte der
 Forschungsdaten bleiben unverändert.
 
-Die relativen Assetpfade unterstützen auch einen Repository-Unterpfad wie
-bei GitHub Pages. Eine Veröffentlichung ist noch nicht eingerichtet. Der
-Build enthält die öffentliche JSON-Datei: deshalb Exporte grundsätzlich
+### Veröffentlichung über GitHub Pages
+
+Die relativen Assetpfade unterstützen auch den Repository-Unterpfad auf
+GitHub Pages. Der Workflow [pages.yml](.github/workflows/pages.yml) installiert
+die festgelegten npm-Abhängigkeiten mit Node.js 24, führt die Tests sowie den
+TypeScript-/Vite-Build aus und veröffentlicht nur die HTML-Datei, die erzeugten
+Assets und den freigegebenen JSON-Snapshot. Die Arbeitsdatenbank, Java-
+und SQL-Dateien, private Notizen und Zugangsdaten sind nicht Bestandteil
+des veröffentlichten Site-Artefakts. Der Workflow greift nicht auf PostgreSQL
+zu und erzeugt keinen neuen Datenexport.
+
+Einmalig im GitHub-Repository unter **Settings → Pages → Build and deployment**
+als Source **GitHub Actions** wählen. Änderungen am Frontend (einschließlich
+des freigegebenen JSON-Snapshots) oder am Workflow auf `main` starten danach
+den Build und die Veröffentlichung. Der Workflow kann auch manuell über
+den Actions-Tab gestartet werden. Ein fehlgeschlagener Test oder Build
+verhindert die Veröffentlichung der neuen Version.
+
+Vorgesehene öffentliche Adresse (erst nach erfolgreichem Deployment nutzbar):
+https://gyorgyif.github.io/digital-humanities-research-atlas-demo/
+
+Der Build enthält die öffentliche JSON-Datei: deshalb Exporte grundsätzlich
 vor jedem Commit auf private Angaben prüfen und nie private Arbeitsdaten
-für den Browser verwenden.
+für den Browser verwenden. Ein erfolgreicher automatischer Build ersetzt
+keine wissenschaftliche oder datenschutzbezogene Inhaltsprüfung.
 
 ## Beispielabfragen und tatsächliche Ergebnisse
 

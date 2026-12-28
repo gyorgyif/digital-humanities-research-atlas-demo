@@ -1,0 +1,96 @@
+name: Build and publish Research Atlas
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'frontend/**'
+      - '.github/workflows/pages.yml'
+  workflow_dispatch:
+
+# Read only by default; deployment alone needs Pages and OIDC permissions.
+permissions:
+  contents: read
+
+concurrency:
+  group: research-atlas-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Install locked dependencies
+        working-directory: frontend
+        run: npm ci
+
+      - name: Test public snapshot and frontend logic
+        working-directory: frontend
+        run: npm test
+
+      - name: Type-check and build frontend
+        working-directory: frontend
+        run: npm run build
+
+      # Publish an explicit list of build outputs, not the repository root,
+      # database, intermediate files, or arbitrary contents of public/.
+      # The JSON is still subject to manual public-data review before commit.
+      - name: Stage browser files
+        shell: bash
+        run: |
+          set -euo pipefail
+          site="$RUNNER_TEMP/atlas-site"
+          test -f frontend/dist/index.html
+          test -d frontend/dist/assets
+          test -f frontend/dist/data/atlas-data.json
+          mkdir -p "$site/data"
+          cp frontend/dist/index.html "$site/index.html"
+          cp -R frontend/dist/assets "$site/assets"
+          cp frontend/dist/data/atlas-data.json "$site/data/atlas-data.json"
+          # Fail closed: no symlinks or extra top-level files in the payload.
+          if find "$site" -type l -print -quit | grep -q .; then
+            echo "Unexpected symlink in Pages artifact"
+            exit 1
+          fi
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+
+      - name: Upload static site
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: ${{ runner.temp }}/atlas-site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
