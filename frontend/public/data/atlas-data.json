@@ -1,0 +1,3368 @@
+{
+  "schemaVersion": 1,
+  "exportedOn": "2026-12-28",
+  "projects": [
+    {
+        "id": "dresdner-opernarchiv-digital",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                    {
+                        "label": "image_digitization",
+                        "notes": "834,117 scans reported by the library.",
+                        "scope": "source_images",
+                        "topic": "image_digitization",
+                        "category": "activity",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Dresdner Opernarchiv digital",
+                                "locator": "Beschreibung",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented",
+                        "formStatus": "documented",
+                        "relationship": null
+                    },
+                    {
+                        "label": "Image digitization",
+                        "notes": "Full digitization reported for the project collection.",
+                        "scope": "source_images",
+                        "topic": "DIG",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Dresdner Opernarchiv digital",
+                                "locator": "Beschreibung",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                    {
+                        "label": "Source cataloguing",
+                        "notes": "Existing RISM records refined.",
+                        "scope": "catalogue_metadata",
+                        "topic": "CAT",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Dresdner Opernarchiv digital",
+                                "locator": "Beschreibung",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    },
+                    {
+                        "label": "Incipit encoding and indexing",
+                        "notes": "Notated and text incipits added in the 2012–2015 project.",
+                        "scope": "source_excerpts",
+                        "topic": "INC",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": "10.1515/bd-2016-0023",
+                                "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                                "locator": "p. 211, footnote 1",
+                                "citation": "Bibliotheksdienst 50(2), 210–225.",
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                ],
+                "status": "unassessed"
+            }
+        ],
+        "title": "Dresdner Opernarchiv digital",
+        "status": "ended",
+        "endYear": 2015,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                "notes": "About 1,200 manuscripts for about 650 operas, sources dating 1765–1900; 834,117 scans reported. The digitized collection is structured and accessible with RISM catalogue links.",
+                "title": "Dresdner Opernarchiv digital",
+                "locator": "Beschreibung",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": "10.1515/bd-2016-0023",
+                "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                "notes": "Ortrun Landmann catalogued the opera archive in RISM in 1993–1997; the 2012–2015 follow-up added incipits and digitized the sources.",
+                "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                "locator": "p. 211, footnote 1",
+                "citation": "Bibliotheksdienst 50(2), 210–225.",
+                "accessedOn": "2026-12-27"
+            }
+        ],
+        "website": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+        "materials": [
+            {
+                "code": "HISTORICAL_MUSIC_NOTATION",
+                "name": "Historical music notation"
+            }
+        ],
+        "shortName": "Opernarchiv digital",
+        "startYear": 2012,
+        "assessments": [
+            {
+                "label": "digital_scholarly_processing",
+                "notes": "Catalogue and structural navigation support access.",
+                "topic": "digital_scholarly_processing",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Dresdner Opernarchiv digital",
+                        "locator": "Beschreibung",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "p. 211, footnote 1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "image_digitization",
+                "notes": "834,117 scans reported by the library.",
+                "topic": "image_digitization",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Dresdner Opernarchiv digital",
+                        "locator": "Beschreibung",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Source cataloguing",
+                "notes": "Existing RISM records refined.",
+                "topic": "CAT",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Dresdner Opernarchiv digital",
+                        "locator": "Beschreibung",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Image digitization",
+                "notes": "Full digitization reported for the project collection.",
+                "topic": "DIG",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Dresdner Opernarchiv digital",
+                        "locator": "Beschreibung",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Incipit encoding and indexing",
+                "notes": "Notated and text incipits added in the 2012–2015 project.",
+                "topic": "INC",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "p. 211, footnote 1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "RISM",
+                "notes": "Public catalogue records.",
+                "topic": "RISM",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Dresdner Opernarchiv digital",
+                        "locator": "Beschreibung",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            }
+        ],
+        "description": "Digitization and structured online access to manuscripts of c. 650 operas; 834,117 scans reported.",
+        "disciplines": [
+            "Digital Humanities",
+            "Digital Musicology"
+        ],
+        "researchers": [
+        ],
+        "institutions": [
+            {
+                "city": "Dresden",
+                "name": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden",
+                "role": "host institution",
+                "website": "https://www.slub-dresden.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/dresdner-opernarchiv-digital",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Dresdner Opernarchiv digital",
+                        "locator": "Beschreibung",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "SLUB Dresden",
+                "countryCode": "DE"
+            }
+        ],
+        "researchFocus": "Opera performance sources from 1765–1900."
+    },
+    {
+        "id": "herrschaft-vermessen",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                    {
+                        "label": "Handwritten Text Recognition",
+                        "notes": "Ground truth and author-described fine-tuned handwritten text recognition.",
+                        "scope": "source_content",
+                        "topic": "HTR",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": "10.5281/zenodo.14356190",
+                                "url": "https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.14356190",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1665 (Mscr.Dresd.K.80)",
+                                "locator": "Abstract; DOI 10.5281/zenodo.14356190",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            },
+                            {
+                                "doi": null,
+                                "url": "https://zenodo.org/records/15303243",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                                "locator": "Description",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            },
+                            {
+                                "doi": null,
+                                "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Stefan Beckert — Data Publications",
+                                "locator": "TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                    {
+                        "label": "TEI-based text encoding",
+                        "notes": "Author reports TEI XML editions of the 1665 and 1673 diaries.",
+                        "scope": "source_content",
+                        "topic": "TEI",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Stefan Beckert — Data Publications",
+                                "locator": "TEI:XML des Hofdiariums ... von 1665 (SLUB Mscr.Dresd.K.80), Zenodo 2025",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            },
+                            {
+                                "doi": null,
+                                "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Stefan Beckert — Data Publications",
+                                "locator": "TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                ],
+                "status": "unassessed"
+            }
+        ],
+        "title": "Herrschaft Vermessen — Dresdner Hofdiarien",
+        "status": "unknown",
+        "endYear": null,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://tu-dresden.de/gsw/phil/ige/fnz/die-professur/beschaeftigte/stefan-beckert?set_language=de",
+                "notes": "SLUB research fellow since 2024 working on Hofdiarien in Herrschaft Vermessen; Digital History teaching at TU Dresden includes TEI XML and XQuery.",
+                "title": "Dr. Stefan Beckert — Professur für Geschichte der Frühen Neuzeit",
+                "locator": "Profile and curriculum vitae",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": "10.5281/zenodo.14356190",
+                "url": "https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.14356190",
+                "notes": "Ten pages of aligned ground truth from the 1665 diary, with eScriptorium segmentation and manual correction.",
+                "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1665 (Mscr.Dresd.K.80)",
+                "locator": "Abstract; DOI 10.5281/zenodo.14356190",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://zenodo.org/records/15303243",
+                "notes": "20 pages of aligned image/transcription ground truth; Transkribus segmentation, manual correction in eScriptorium, ALTO XML and JPG images from the SLUB.",
+                "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                "locator": "Description",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://blog.slub-dresden.de/en/slublog/2024/04/02/stipendien-2023",
+                "notes": "Fellowship began March 2024 in the manuscript collection; plans include online edition and authority data enrichment of court diaries.",
+                "title": "SLUB erforscht: Stipendienprogramm ermöglicht Forschungen in den wissenschaftlichen Sammlungen der Bibliothek",
+                "locator": "Stefan Beckert, 2024 fellowship",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                "notes": "Author dates SLUB fellowship March 2024–April 2025; overall project end not established.",
+                "title": "Stefan Beckert — Data Publications",
+                "locator": "Profile, fellowship entry",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                "notes": "Author describes full manual transcription in TEI XML with PDF reading version; direct TEI dataset DOI still to be verified.",
+                "title": "Stefan Beckert — Data Publications",
+                "locator": "TEI:XML des Hofdiariums ... von 1665 (SLUB Mscr.Dresd.K.80), Zenodo 2025",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                "notes": "Author describes semi-automated transcription of court festivities and music using Transkribus, fine-tuned HTR, Claude 3.7 Sonnet for correction and TEI tagging, and human checking; not consistently diplomatic transcription.",
+                "title": "Stefan Beckert — Data Publications",
+                "locator": "TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            }
+        ],
+        "website": "https://tu-dresden.de/gsw/phil/ige/fnz/die-professur/beschaeftigte/stefan-beckert?set_language=de",
+        "materials": [
+            {
+                "code": "HISTORICAL_TEXT_MANUSCRIPT",
+                "name": "Historical textual manuscripts"
+            }
+        ],
+        "shortName": "Hofdiarien",
+        "startYear": 2024,
+        "assessments": [
+            {
+                "label": "digital_scholarly_processing",
+                "notes": "Training data and TEI full texts reported; not necessarily diplomatic transcription.",
+                "topic": "digital_scholarly_processing",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://zenodo.org/records/15303243",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                        "locator": "Description",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Stefan Beckert — Data Publications",
+                        "locator": "TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Handwritten Text Recognition",
+                "notes": "Ground truth and author-described fine-tuned handwritten text recognition.",
+                "topic": "HTR",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": "10.5281/zenodo.14356190",
+                        "url": "https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.14356190",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1665 (Mscr.Dresd.K.80)",
+                        "locator": "Abstract; DOI 10.5281/zenodo.14356190",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://zenodo.org/records/15303243",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                        "locator": "Description",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Stefan Beckert — Data Publications",
+                        "locator": "TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "TEI-based text encoding",
+                "notes": "Author reports TEI XML editions of the 1665 and 1673 diaries.",
+                "topic": "TEI",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Stefan Beckert — Data Publications",
+                        "locator": "TEI:XML des Hofdiariums ... von 1665 (SLUB Mscr.Dresd.K.80), Zenodo 2025",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Stefan Beckert — Data Publications",
+                        "locator": "TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "ALTO XML",
+                "notes": "Aligned text and layout data with scanned images.",
+                "topic": "ALTO XML",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://zenodo.org/records/15303243",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                        "locator": "Description",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "Claude 3.7 Sonnet",
+                "notes": "Author reports using the LLM to correct HTR and encode TEI, followed by human checks.",
+                "topic": "Claude 3.7 Sonnet",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Stefan Beckert — Data Publications",
+                        "locator": "TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "eScriptorium",
+                "notes": "Alignment and manual correction of ground truth.",
+                "topic": "eScriptorium",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": "10.5281/zenodo.14356190",
+                        "url": "https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.14356190",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1665 (Mscr.Dresd.K.80)",
+                        "locator": "Abstract; DOI 10.5281/zenodo.14356190",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://zenodo.org/records/15303243",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                        "locator": "Description",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "TEI XML",
+                "notes": "Text encoding reported by the dataset author.",
+                "topic": "TEI XML",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Stefan Beckert — Data Publications",
+                        "locator": "TEI:XML des Hofdiariums ... von 1665 (SLUB Mscr.Dresd.K.80), Zenodo 2025",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Stefan Beckert — Data Publications",
+                        "locator": "TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "Transkribus",
+                "notes": "Line segmentation and alignment.",
+                "topic": "Transkribus",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://zenodo.org/records/15303243",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                        "locator": "Description",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Stefan Beckert — Data Publications",
+                        "locator": "TEI:XML des Hofdiariums ... von 1673 (SLUB Mscr.Dresd.K.117), Zenodo 2025",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            }
+        ],
+        "description": "Early modern court diaries digitized and transcribed; public HTR ground truth and author-described TEI editions.",
+        "disciplines": [
+            "Digital Humanities"
+        ],
+        "researchers": [
+            {
+                "name": "Stefan Beckert",
+                "role": "research fellow and data creator",
+                "orcid": null,
+                "website": "https://tu-dresden.de/gsw/phil/ige/fnz/die-professur/beschaeftigte/stefan-beckert?set_language=de",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://tu-dresden.de/gsw/phil/ige/fnz/die-professur/beschaeftigte/stefan-beckert?set_language=de",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Dr. Stefan Beckert — Professur für Geschichte der Frühen Neuzeit",
+                        "locator": "Profile and curriculum vitae",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://zenodo.org/records/15303243",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                        "locator": "Description",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://iapp.academia.edu/StefanBeckert/Data%20Publications",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Stefan Beckert — Data Publications",
+                        "locator": "Profile, fellowship entry",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Dresden",
+                "name": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden",
+                "role": "fellowship host and source holding institution",
+                "website": "https://www.slub-dresden.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://zenodo.org/records/15303243",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Ground Truth Set for Handwritten Text Recognition (HTR/OCR): Dresdner Hofdiarium 1673 (Mscr.Dresd.K.117) - 17th century Kurrent manuscript",
+                        "locator": "Description",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://blog.slub-dresden.de/en/slublog/2024/04/02/stipendien-2023",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB erforscht: Stipendienprogramm ermöglicht Forschungen in den wissenschaftlichen Sammlungen der Bibliothek",
+                        "locator": "Stefan Beckert, 2024 fellowship",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "SLUB Dresden",
+                "countryCode": "DE"
+            }
+        ],
+        "researchFocus": "Court life, festivities and historical music; HTR and digital history."
+    },
+    {
+        "id": "hofkirche-kpms",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                    {
+                        "label": "image_digitization",
+                        "notes": "2,300 digitized musical sources across the participating holdings.",
+                        "scope": "source_images",
+                        "topic": "image_digitization",
+                        "category": "activity",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                                "locator": "Beschreibung; Laufzeit",
+                                "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented",
+                        "formStatus": "documented",
+                        "relationship": null
+                    },
+                    {
+                        "label": "Image digitization",
+                        "notes": "Digital facsimiles of musical sources.",
+                        "scope": "source_images",
+                        "topic": "DIG",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                                "locator": "Beschreibung; Laufzeit",
+                                "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                    {
+                        "label": "Source cataloguing",
+                        "notes": "Detailed catalogue records, copyists, watermarks and provenance.",
+                        "scope": "catalogue_metadata",
+                        "topic": "CAT",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                                "locator": "Beschreibung; Laufzeit",
+                                "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    },
+                    {
+                        "label": "Incipit encoding and indexing",
+                        "notes": "Text and music incipits anchor individual sections and catalogue entries.",
+                        "scope": "source_excerpts",
+                        "topic": "INC",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": "10.1515/bd-2016-0023",
+                                "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                                "locator": "pp. 221–223, sections 4.1–4.2",
+                                "citation": "Bibliotheksdienst 50(2), 210–225.",
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                ],
+                "status": "unassessed"
+            }
+        ],
+        "title": "Dresdner Hofkirche und Königliche Privat-Musikaliensammlung",
+        "status": "ended",
+        "endYear": 2016,
+        "sources": [
+            {
+                "doi": "10.1515/bd-2016-0023",
+                "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                "notes": "Nina Eichholz and Roberto Scoccimarro: scholarly cataloguing; Claudia Lubkoll: watermark identification; Sylvie Reinelt: digitization preparation and follow-up.",
+                "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                "locator": "p. 212, section 1",
+                "citation": "Bibliotheksdienst 50(2), 210–225.",
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": "10.1515/bd-2016-0023",
+                "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                "notes": "Goobi manages digitization; SWB identifiers connect records. The project automatically maps Kallisto MARC fields to PICA, unlike the earlier manual WinIBW process.",
+                "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                "locator": "pp. 219–220, section 4.1",
+                "citation": "Bibliotheksdienst 50(2), 210–225.",
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": "10.1515/bd-2016-0023",
+                "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                "notes": "Digital facsimiles are structured using text and notation incipits, individual parts and constituent works; images and metadata enter preservation.",
+                "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                "locator": "pp. 221–223, sections 4.1–4.2",
+                "citation": "Bibliotheksdienst 50(2), 210–225.",
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                "notes": "2013–2016 project: more than 1,700 sources described in RISM; 2,300 digitized items, including 65 items held elsewhere; 600 scribal hands and 1,200 watermarks documented.",
+                "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                "locator": "Beschreibung; Laufzeit",
+                "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                "accessedOn": "2026-12-27"
+            }
+        ],
+        "website": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+        "materials": [
+            {
+                "code": "HISTORICAL_MUSIC_NOTATION",
+                "name": "Historical music notation"
+            }
+        ],
+        "shortName": "Hofkirche / KPMS",
+        "startYear": 2013,
+        "assessments": [
+            {
+                "label": "digital_scholarly_processing",
+                "notes": "Source metadata, copyists, watermarks, incipits and structured image navigation.",
+                "topic": "digital_scholarly_processing",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "pp. 221–223, sections 4.1–4.2",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung; Laufzeit",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "image_digitization",
+                "notes": "2,300 digitized musical sources across the participating holdings.",
+                "topic": "image_digitization",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung; Laufzeit",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Source cataloguing",
+                "notes": "Detailed catalogue records, copyists, watermarks and provenance.",
+                "topic": "CAT",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung; Laufzeit",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Image digitization",
+                "notes": "Digital facsimiles of musical sources.",
+                "topic": "DIG",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung; Laufzeit",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Incipit encoding and indexing",
+                "notes": "Text and music incipits anchor individual sections and catalogue entries.",
+                "topic": "INC",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "pp. 221–223, sections 4.1–4.2",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Goobi",
+                "notes": "Historical digitization workflow software.",
+                "topic": "Goobi",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "pp. 219–220, section 4.1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "Kallisto",
+                "notes": "Historical cataloguing client creating RISM records.",
+                "topic": "Kallisto",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "pp. 219–220, section 4.1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "MARC",
+                "notes": "Catalogue information mapped to PICA fields.",
+                "topic": "MARC",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "pp. 219–220, section 4.1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "PICA",
+                "notes": "Union catalogue field mapping.",
+                "topic": "PICA",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "pp. 219–220, section 4.1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "RISM",
+                "notes": "Music source database and catalogue.",
+                "topic": "RISM",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung; Laufzeit",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            }
+        ],
+        "description": "Digitized 2,300 musical sources and documented more than 1,700 in RISM; virtual reunion of 65 manuscripts held elsewhere.",
+        "disciplines": [
+            "Digital Humanities",
+            "Digital Musicology"
+        ],
+        "researchers": [
+            {
+                "name": "Claudia Lubkoll",
+                "role": "watermark identification",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "p. 212, section 1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Nina Eichholz",
+                "role": "scholarly cataloguing",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "p. 212, section 1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Roberto Scoccimarro",
+                "role": "scholarly cataloguing",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "p. 212, section 1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Sylvie Reinelt",
+                "role": "digitization preparation and follow-up",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "p. 212, section 1",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Dresden",
+                "name": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden",
+                "role": "host institution",
+                "website": "https://www.slub-dresden.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung; Laufzeit",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "SLUB Dresden",
+                "countryCode": "DE"
+            }
+        ],
+        "researchFocus": "Court church music and the Royal Private Music Collection of the Saxon-Polish union."
+    },
+    {
+        "id": "moravian-knowledge-network",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                    {
+                        "label": "Handwritten Text Recognition",
+                        "notes": "Confirmed training of recognition software using checked transcriptions; complete automatic corpus not verified.",
+                        "scope": "source_content",
+                        "topic": "HTR",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Erschließung der Herrnhutischen Wissensarchive",
+                                "locator": "Narrative on Transkriptionen of Gemein-Nachrichten",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": "Training with checked transcriptions is documented; the automatic recognition output has not been assessed.",
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "unassessed",
+                        "relationship": null
+                    }
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                ],
+                "status": "unassessed"
+            }
+        ],
+        "title": "Moravian Knowledge Network — Herrnhutische Wissensarchive",
+        "status": "unknown",
+        "endYear": null,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://tu-dresden.de/bereichsuebergreifendes/virtuos/einzelvorhaben/digitalherrnhut",
+                "notes": "Names Alexander Lasch, Juan Garcés and Kay-Michael Würzner for connected collaborative workshops; Lasch directs Digital Herrnhut, a related but distinct project.",
+                "title": "Digital Herrnhut — virTUos, TU Dresden",
+                "locator": "Moravian Knowledge Network and publications",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive",
+                "notes": "SLUB cooperates in Moravian Knowledge Network. Citizen transcriptions of Kurrent manuscripts, supplemented by TU Dresden transcriptions, train automated recognition; text corpus is the goal.",
+                "title": "Erschließung der Herrnhutischen Wissensarchive",
+                "locator": "Narrative on Transkriptionen of Gemein-Nachrichten",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://www.ssoar.info/ssoar/bitstream/handle/document/94812/ssoar-2024-cremer_et_al-Projektmanagement_und_Digital_Humanities_Zur.pdf#page=104",
+                "notes": "Cooperation with TU Dresden (Prof. Lasch) and SLUB TextLab; training on checked transcriptions; Juan Garcés responsible for XML creation, described as part of workflow.",
+                "title": "Projektmanagement und Digital Humanities — Zur klugen Gestaltung der Zusammenarbeit",
+                "locator": "Moravian Knowledge Network, pp. 102–103",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            }
+        ],
+        "website": "https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive",
+        "materials": [
+            {
+                "code": "HISTORICAL_TEXT_MANUSCRIPT",
+                "name": "Historical textual manuscripts"
+            }
+        ],
+        "shortName": "Moravian Knowledge Network",
+        "startYear": null,
+        "assessments": [
+            {
+                "label": "digital_scholarly_processing",
+                "notes": "Collaborative checked transcriptions and training workflow.",
+                "topic": "digital_scholarly_processing",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung der Herrnhutischen Wissensarchive",
+                        "locator": "Narrative on Transkriptionen of Gemein-Nachrichten",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Handwritten Text Recognition",
+                "notes": "Confirmed training of recognition software using checked transcriptions; complete automatic corpus not verified.",
+                "topic": "HTR",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung der Herrnhutischen Wissensarchive",
+                        "locator": "Narrative on Transkriptionen of Gemein-Nachrichten",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "XML",
+                "notes": "XML encoding is described as part of the workflow; particular schema not established.",
+                "topic": "XML",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.ssoar.info/ssoar/bitstream/handle/document/94812/ssoar-2024-cremer_et_al-Projektmanagement_und_Digital_Humanities_Zur.pdf#page=104",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Projektmanagement und Digital Humanities — Zur klugen Gestaltung der Zusammenarbeit",
+                        "locator": "Moravian Knowledge Network, pp. 102–103",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "planned",
+                "relationship": "uses"
+            }
+        ],
+        "description": "Collaborative transcription of historical Kurrent manuscripts and training for automatic text recognition.",
+        "disciplines": [
+            "Digital Humanities"
+        ],
+        "researchers": [
+            {
+                "name": "Alexander Lasch",
+                "role": "TU Dresden cooperation",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://tu-dresden.de/bereichsuebergreifendes/virtuos/einzelvorhaben/digitalherrnhut",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Digital Herrnhut — virTUos, TU Dresden",
+                        "locator": "Moravian Knowledge Network and publications",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://www.ssoar.info/ssoar/bitstream/handle/document/94812/ssoar-2024-cremer_et_al-Projektmanagement_und_Digital_Humanities_Zur.pdf#page=104",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Projektmanagement und Digital Humanities — Zur klugen Gestaltung der Zusammenarbeit",
+                        "locator": "Moravian Knowledge Network, pp. 102–103",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Juan Garcés",
+                "role": "XML workflow",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.ssoar.info/ssoar/bitstream/handle/document/94812/ssoar-2024-cremer_et_al-Projektmanagement_und_Digital_Humanities_Zur.pdf#page=104",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Projektmanagement und Digital Humanities — Zur klugen Gestaltung der Zusammenarbeit",
+                        "locator": "Moravian Knowledge Network, pp. 102–103",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Dresden",
+                "name": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden",
+                "role": "research partner and TextLab",
+                "website": "https://www.slub-dresden.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung der Herrnhutischen Wissensarchive",
+                        "locator": "Narrative on Transkriptionen of Gemein-Nachrichten",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://www.ssoar.info/ssoar/bitstream/handle/document/94812/ssoar-2024-cremer_et_al-Projektmanagement_und_Digital_Humanities_Zur.pdf#page=104",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Projektmanagement und Digital Humanities — Zur klugen Gestaltung der Zusammenarbeit",
+                        "locator": "Moravian Knowledge Network, pp. 102–103",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "SLUB Dresden",
+                "countryCode": "DE"
+            },
+            {
+                "city": "Dresden",
+                "name": "Technische Universität Dresden",
+                "role": "research partner",
+                "website": "https://tu-dresden.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/forschen/digital-humanities/erschliessung-der-herrnhutischen-wissensarchive",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung der Herrnhutischen Wissensarchive",
+                        "locator": "Narrative on Transkriptionen of Gemein-Nachrichten",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://www.ssoar.info/ssoar/bitstream/handle/document/94812/ssoar-2024-cremer_et_al-Projektmanagement_und_Digital_Humanities_Zur.pdf#page=104",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Projektmanagement und Digital Humanities — Zur klugen Gestaltung der Zusammenarbeit",
+                        "locator": "Moravian Knowledge Network, pp. 102–103",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "TU Dresden",
+                "countryCode": "DE"
+            }
+        ],
+        "researchFocus": "Travel accounts and other manuscript texts in the Gemein-Nachrichten of the Moravian Church."
+    },
+    {
+        "id": "musikverlagsdatenbank",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                    {
+                        "label": "Source cataloguing",
+                        "notes": "Works and persons linked with authority data.",
+                        "scope": "catalogue_metadata",
+                        "topic": "CAT",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://musikverlage.slub-dresden.de/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Musikverlagsdatenbank — Projektchronik",
+                                "locator": "01.03.2020; 28.04.2020; 12.10.2020",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    },
+                    {
+                        "label": "Structured historical data extraction",
+                        "notes": "Historical source values transferred into queryable structured records; not automatic handwriting recognition.",
+                        "scope": "source_content",
+                        "topic": "STRUCT",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://musikverlage.slub-dresden.de/api",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Musikverlagsdatenbank — API",
+                                "locator": "API, search module",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            },
+                            {
+                                "doi": null,
+                                "url": "https://musikverlage.slub-dresden.de/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Musikverlagsdatenbank — Projektchronik",
+                                "locator": "01.03.2020; 28.04.2020; 12.10.2020",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                    {
+                        "label": "GND",
+                        "notes": "Authority identifiers for musical works and persons.",
+                        "scope": "catalogue_metadata",
+                        "topic": "GND",
+                        "category": "technology",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://musikverlage.slub-dresden.de/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Musikverlagsdatenbank — Projektchronik",
+                                "locator": "01.03.2020; 28.04.2020; 12.10.2020",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented",
+                        "formStatus": "documented",
+                        "relationship": "uses"
+                    }
+                ],
+                "status": "documented"
+            }
+        ],
+        "title": "Geschmacksbildung und Verlagspolitik — Musikverlagsdatenbank",
+        "status": "unknown",
+        "endYear": null,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://www.hmt-leipzig.de/hochschule/wissenschaft/forschung",
+                "notes": "DFG-funded HMT Leipzig and SLUB cooperation led by Christoph Hust and Barbara Wiermann; business and calculation books support study of music publishing, repertoire and reception.",
+                "title": "HMT Leipzig — Forschung: Geschmacksbildung und Verlagspolitik",
+                "locator": "Geschmacksbildung und Verlagspolitik (seit 2020)",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://musikverlage.slub-dresden.de/api",
+                "notes": "Public search API documents Elasticsearch Query DSL and simple query strings, including field filters; records are returned as JSON.",
+                "title": "Musikverlagsdatenbank — API",
+                "locator": "API, search module",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://musikverlage.slub-dresden.de/",
+                "notes": "Project began in 2020. Source work and plate identifiers from publishers’ calculation books were linked to GND records, initially using Excel as intermediate storage. Structured economic data were entered into the database.",
+                "title": "Musikverlagsdatenbank — Projektchronik",
+                "locator": "01.03.2020; 28.04.2020; 12.10.2020",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://musikverlage.slub-dresden.de/",
+                "notes": "Data model and online database implemented for flexible queries and reuse of raw source data.",
+                "title": "Musikverlagsdatenbank — Projektchronik",
+                "locator": "02.09.2020; 12.10.2020",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://musikverlage.slub-dresden.de/team",
+                "notes": "Christoph Hust leads HMT work, Maximilian Rosenthal coordinates the overall project; Christopher Klatt, Linda Deckbar, Svenja Rademacher, Josias Schill and Elisabeth Posnjakow record business data.",
+                "title": "Musikverlagsdatenbank — Team",
+                "locator": "HMT Leipzig",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://musikverlage.slub-dresden.de/team",
+                "notes": "Barbara Wiermann leads SLUB work; Katrin Bicher coordinates it; Matthias Schrinner programs database and website and works on visualization; Marie von Lehsten, Claudia Lubkoll, Ines Pampel, Sylvie Reinelt and Nicole Waitz record authority data.",
+                "title": "Musikverlagsdatenbank — Team",
+                "locator": "SLUB Dresden",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            }
+        ],
+        "website": "https://musikverlage.slub-dresden.de/",
+        "materials": [
+            {
+                "code": "HISTORICAL_BUSINESS_RECORD",
+                "name": "Historical business and account records"
+            }
+        ],
+        "shortName": "MVDB",
+        "startYear": 2020,
+        "assessments": [
+            {
+                "label": "digital_scholarly_processing",
+                "notes": "Structured business data linked to authority records and searchable via API.",
+                "topic": "digital_scholarly_processing",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/api",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — API",
+                        "locator": "API, search module",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Projektchronik",
+                        "locator": "01.03.2020; 28.04.2020; 12.10.2020",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "research_software_development",
+                "notes": "Database and website programming and visualization documented.",
+                "topic": "research_software_development",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Projektchronik",
+                        "locator": "02.09.2020; 12.10.2020",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Source cataloguing",
+                "notes": "Works and persons linked with authority data.",
+                "topic": "CAT",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Projektchronik",
+                        "locator": "01.03.2020; 28.04.2020; 12.10.2020",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Structured historical data extraction",
+                "notes": "Historical source values transferred into queryable structured records; not automatic handwriting recognition.",
+                "topic": "STRUCT",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/api",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — API",
+                        "locator": "API, search module",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Projektchronik",
+                        "locator": "01.03.2020; 28.04.2020; 12.10.2020",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Elasticsearch",
+                "notes": "Search API documents Elasticsearch Query DSL.",
+                "topic": "Elasticsearch",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/api",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — API",
+                        "locator": "API, search module",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "GND",
+                "notes": "Authority identifiers for musical works and persons.",
+                "topic": "GND",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Projektchronik",
+                        "locator": "01.03.2020; 28.04.2020; 12.10.2020",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "JSON",
+                "notes": "API response format.",
+                "topic": "JSON",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/api",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — API",
+                        "locator": "API, search module",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "Microsoft Excel",
+                "notes": "Intermediate working table for the initial authority data capture.",
+                "topic": "Microsoft Excel",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Projektchronik",
+                        "locator": "01.03.2020; 28.04.2020; 12.10.2020",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            }
+        ],
+        "description": "Structured historical business data of three Leipzig music publishers, with authority linking and a public search API.",
+        "disciplines": [
+            "Digital Humanities",
+            "Digital Musicology"
+        ],
+        "researchers": [
+            {
+                "name": "Barbara Wiermann",
+                "role": "project lead (SLUB)",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Christoph Hust",
+                "role": "project lead (HMT)",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "HMT Leipzig",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Christopher Klatt",
+                "role": "business data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "HMT Leipzig",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Claudia Lubkoll",
+                "role": "authority data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Elisabeth Posnjakow",
+                "role": "business data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "HMT Leipzig",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Ines Pampel",
+                "role": "authority data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Josias Schill",
+                "role": "business data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "HMT Leipzig",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Katrin Bicher",
+                "role": "SLUB project coordination",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Linda Deckbar",
+                "role": "business data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "HMT Leipzig",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Marie von Lehsten",
+                "role": "authority data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Matthias Schrinner",
+                "role": "database and website programming; visualization",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Maximilian Rosenthal",
+                "role": "overall project coordination",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "HMT Leipzig",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Nicole Waitz",
+                "role": "authority data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Svenja Rademacher",
+                "role": "business data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "HMT Leipzig",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Sylvie Reinelt",
+                "role": "authority data recording",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Leipzig",
+                "name": "Hochschule für Musik und Theater „Felix Mendelssohn Bartholdy“ Leipzig",
+                "role": "research partner",
+                "website": "https://www.hmt-leipzig.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.hmt-leipzig.de/hochschule/wissenschaft/forschung",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "HMT Leipzig — Forschung: Geschmacksbildung und Verlagspolitik",
+                        "locator": "Geschmacksbildung und Verlagspolitik (seit 2020)",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "HMT Leipzig",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "HMT Leipzig",
+                "countryCode": "DE"
+            },
+            {
+                "city": "Dresden",
+                "name": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden",
+                "role": "research and technical partner",
+                "website": "https://www.slub-dresden.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.hmt-leipzig.de/hochschule/wissenschaft/forschung",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "HMT Leipzig — Forschung: Geschmacksbildung und Verlagspolitik",
+                        "locator": "Geschmacksbildung und Verlagspolitik (seit 2020)",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://musikverlage.slub-dresden.de/team",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Musikverlagsdatenbank — Team",
+                        "locator": "SLUB Dresden",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "SLUB Dresden",
+                "countryCode": "DE"
+            }
+        ],
+        "researchFocus": "Music publishing, economic history, repertoire and reception (c. 1830–1930)."
+    },
+    {
+        "id": "schlegel-correspondence",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                    {
+                        "label": "image_digitization",
+                        "notes": "Handwriting images available for many edited documents.",
+                        "scope": "source_images",
+                        "topic": "image_digitization",
+                        "category": "activity",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                                "locator": "Unsere Basis: das Vorgängerprojekt",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented",
+                        "formStatus": "documented",
+                        "relationship": null
+                    },
+                    {
+                        "label": "Image digitization",
+                        "notes": "Digitized letter images accompany many texts.",
+                        "scope": "source_images",
+                        "topic": "DIG",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                                "locator": "Unsere Basis: das Vorgängerprojekt",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                    {
+                        "label": "Source cataloguing",
+                        "notes": "Structured letter metadata and authority identifiers.",
+                        "scope": "catalogue_metadata",
+                        "topic": "CAT",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                                "locator": "Unsere Basis: das Vorgängerprojekt",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    },
+                    {
+                        "label": "TEI-based text encoding",
+                        "notes": "XML TEI downloadable by letter and corpus.",
+                        "scope": "source_content",
+                        "topic": "TEI",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                                "locator": "Unsere Basis: das Vorgängerprojekt",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                    {
+                        "label": "GND",
+                        "notes": "Standardized person names and links to authority records.",
+                        "scope": "catalogue_metadata",
+                        "topic": "GND",
+                        "category": "technology",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                                "locator": "Unsere Basis: das Vorgängerprojekt",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented",
+                        "formStatus": "documented",
+                        "relationship": "uses"
+                    }
+                ],
+                "status": "documented"
+            }
+        ],
+        "title": "Digitale Edition der Korrespondenz August Wilhelm Schlegels",
+        "status": "ended",
+        "endYear": 2021,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                "notes": "2012–2021 edition provides over 5,000 letters in full text, usually with images; TEI XML for individual letters or corpus; faceted search, GND identifiers and descriptive metadata.",
+                "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                "locator": "Unsere Basis: das Vorgängerprojekt",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://www.slub-dresden.de/ueber-uns/projekte/infrastruktur-und-softwareentwicklung/edition-schlegel-1",
+                "notes": "Project aims to record, digitize and edit letters to and from Schlegel, including holdings outside Dresden.",
+                "title": "Digitalisierung und elektronische Edition der Korrespondenz August Wilhelm Schlegels",
+                "locator": "Beschreibung",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://tcdh.uni-trier.de/de/projekt/digitalisierung-und-elektronische-edition-der-korrespondenz-august-wilhelm-schlegels-kaws?page=0",
+                "notes": "2012–2021. Thomas Bürger (SLUB), Jochen Strobel (Marburg), Thomas Burch (Trier) are project leads; Claudia Bamberg and Radoslav Petkov are named TCDH contacts.",
+                "title": "KAWS — Trier Center for Digital Humanities",
+                "locator": "Projektleitung; Laufzeit",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            }
+        ],
+        "website": "https://august-wilhelm-schlegel.de/",
+        "materials": [
+            {
+                "code": "HISTORICAL_TEXT_MANUSCRIPT",
+                "name": "Historical textual manuscripts"
+            }
+        ],
+        "shortName": "KAWS",
+        "startYear": 2012,
+        "assessments": [
+            {
+                "label": "digital_scholarly_processing",
+                "notes": "Full text, TEI, metadata and faceted search.",
+                "topic": "digital_scholarly_processing",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                        "locator": "Unsere Basis: das Vorgängerprojekt",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "image_digitization",
+                "notes": "Handwriting images available for many edited documents.",
+                "topic": "image_digitization",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                        "locator": "Unsere Basis: das Vorgängerprojekt",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Source cataloguing",
+                "notes": "Structured letter metadata and authority identifiers.",
+                "topic": "CAT",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                        "locator": "Unsere Basis: das Vorgängerprojekt",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Image digitization",
+                "notes": "Digitized letter images accompany many texts.",
+                "topic": "DIG",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                        "locator": "Unsere Basis: das Vorgängerprojekt",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "TEI-based text encoding",
+                "notes": "XML TEI downloadable by letter and corpus.",
+                "topic": "TEI",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                        "locator": "Unsere Basis: das Vorgängerprojekt",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "GND",
+                "notes": "Standardized person names and links to authority records.",
+                "topic": "GND",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                        "locator": "Unsere Basis: das Vorgängerprojekt",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "TEI XML",
+                "notes": "Structured electronic scholarly edition.",
+                "topic": "TEI XML",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://korrespondenzen-fruehromantik.uni-mainz.de/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "DFG-Projekt Korrespondenzen der Frühromantik — Vorgängerprojekt KAWS",
+                        "locator": "Unsere Basis: das Vorgängerprojekt",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            }
+        ],
+        "description": "More than 5,000 letters in digital full text, usually with images; TEI XML downloadable and linked authority metadata.",
+        "disciplines": [
+            "Digital Humanities"
+        ],
+        "researchers": [
+            {
+                "name": "Jochen Strobel",
+                "role": "project lead (Marburg)",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://tcdh.uni-trier.de/de/projekt/digitalisierung-und-elektronische-edition-der-korrespondenz-august-wilhelm-schlegels-kaws?page=0",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "KAWS — Trier Center for Digital Humanities",
+                        "locator": "Projektleitung; Laufzeit",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Thomas Burch",
+                "role": "project lead (Trier)",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://tcdh.uni-trier.de/de/projekt/digitalisierung-und-elektronische-edition-der-korrespondenz-august-wilhelm-schlegels-kaws?page=0",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "KAWS — Trier Center for Digital Humanities",
+                        "locator": "Projektleitung; Laufzeit",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Thomas Bürger",
+                "role": "project lead (SLUB)",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://tcdh.uni-trier.de/de/projekt/digitalisierung-und-elektronische-edition-der-korrespondenz-august-wilhelm-schlegels-kaws?page=0",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "KAWS — Trier Center for Digital Humanities",
+                        "locator": "Projektleitung; Laufzeit",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Marburg",
+                "name": "Philipps-Universität Marburg",
+                "role": "project partner",
+                "website": "https://www.uni-marburg.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://tcdh.uni-trier.de/de/projekt/digitalisierung-und-elektronische-edition-der-korrespondenz-august-wilhelm-schlegels-kaws?page=0",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "KAWS — Trier Center for Digital Humanities",
+                        "locator": "Projektleitung; Laufzeit",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "Universität Marburg",
+                "countryCode": "DE"
+            },
+            {
+                "city": "Dresden",
+                "name": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden",
+                "role": "project partner",
+                "website": "https://www.slub-dresden.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/infrastruktur-und-softwareentwicklung/edition-schlegel-1",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Digitalisierung und elektronische Edition der Korrespondenz August Wilhelm Schlegels",
+                        "locator": "Beschreibung",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://tcdh.uni-trier.de/de/projekt/digitalisierung-und-elektronische-edition-der-korrespondenz-august-wilhelm-schlegels-kaws?page=0",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "KAWS — Trier Center for Digital Humanities",
+                        "locator": "Projektleitung; Laufzeit",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "SLUB Dresden",
+                "countryCode": "DE"
+            },
+            {
+                "city": "Trier",
+                "name": "Universität Trier — Trier Center for Digital Humanities",
+                "role": "project partner",
+                "website": "https://tcdh.uni-trier.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://tcdh.uni-trier.de/de/projekt/digitalisierung-und-elektronische-edition-der-korrespondenz-august-wilhelm-schlegels-kaws?page=0",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "KAWS — Trier Center for Digital Humanities",
+                        "locator": "Projektleitung; Laufzeit",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "TCDH",
+                "countryCode": "DE"
+            }
+        ],
+        "researchFocus": "Digital scholarly edition of historical correspondence."
+    },
+    {
+        "id": "schrank-ii",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                    {
+                        "label": "image_digitization",
+                        "notes": "Manuscript digitization is documented by the institution.",
+                        "scope": "source_images",
+                        "topic": "image_digitization",
+                        "category": "activity",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                                "locator": "Beschreibung",
+                                "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented",
+                        "formStatus": "documented",
+                        "relationship": null
+                    },
+                    {
+                        "label": "Image digitization",
+                        "notes": "Digital images of manuscript sources.",
+                        "scope": "source_images",
+                        "topic": "DIG",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                                "locator": "Beschreibung",
+                                "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                    {
+                        "label": "Source cataloguing",
+                        "notes": "The source manuscripts were catalogued.",
+                        "scope": "catalogue_metadata",
+                        "topic": "CAT",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                                "locator": "Beschreibung",
+                                "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                ],
+                "status": "unassessed"
+            }
+        ],
+        "title": "Dresdner Hofkapelle — Schrank II",
+        "status": "ended",
+        "endYear": 2011,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://blog.slub-dresden.de/beitrag/2011/06/14/digitalisate-aus-der-slub-zu-gehoer-gebracht-neues-zum-projekt-dresdner-hofkapelle",
+                "notes": "Contemporary account of the project.",
+                "title": "Digitalisate aus der SLUB - zu Gehör gebracht. Neues zum Projekt \"Dresdner Hofkapelle\"",
+                "locator": "Article text",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": "10.1515/bd-2016-0023",
+                "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                "notes": "For Schrank II, Kallisto records provided metadata manually transferred in WinIBW. Earlier project established specialized copyist and watermark catalogues.",
+                "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                "locator": "p. 219, section 4.1; p. 223, section 4.2",
+                "citation": "Bibliotheksdienst 50(2), 210–225.",
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://mf.journals.qucosa.de/mf/article/download/515/2644/2729#page=3",
+                "notes": "Katrin Bemmann and Steffen Voss are scholarly project staff; Karl Wilhelm Geck is project supervisor. Electronic RISM cataloguing is the aim.",
+                "title": "Mitteilungen: DFG-Projekt zur Instrumentalmusik der Dresdner Hofkapelle",
+                "locator": "Mitteilungen, notice beginning with SLUB project started July 2008",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://de.rism.info/projects/laufende-arbeiten.html",
+                "notes": "RISM confirms cataloguing of Schranck II and the subsequent Hofkirche and KPMS project.",
+                "title": "RISM Deutschland — Laufende Arbeiten (Musikhandschriften)",
+                "locator": "Dresden (D-Dl)",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                "notes": "Project dates and cataloguing/digitization.",
+                "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                "locator": "Beschreibung",
+                "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                "accessedOn": "2026-12-27"
+            }
+        ],
+        "website": "https://blog.slub-dresden.de/beitrag/2011/06/14/digitalisate-aus-der-slub-zu-gehoer-gebracht-neues-zum-projekt-dresdner-hofkapelle",
+        "materials": [
+            {
+                "code": "HISTORICAL_MUSIC_NOTATION",
+                "name": "Historical music notation"
+            }
+        ],
+        "shortName": "Schrank II",
+        "startYear": 2008,
+        "assessments": [
+            {
+                "label": "digital_scholarly_processing",
+                "notes": "Scholarly source cataloguing accompanies the digitization.",
+                "topic": "digital_scholarly_processing",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "image_digitization",
+                "notes": "Manuscript digitization is documented by the institution.",
+                "topic": "image_digitization",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Source cataloguing",
+                "notes": "The source manuscripts were catalogued.",
+                "topic": "CAT",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Image digitization",
+                "notes": "Digital images of manuscript sources.",
+                "topic": "DIG",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.slub-dresden.de/ueber-uns/projekte/juengst-abgeschlossene-projekte/notenbestaende-dresdner-hofkirche",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "SLUB Dresden — project on the music collections of the Court Church and Royal Private Music Collection",
+                        "locator": "Beschreibung",
+                        "citation": "Project description also documents the preceding Schrank II project (2008–2011).",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Kallisto",
+                "notes": "Historical RISM cataloguing client.",
+                "topic": "Kallisto",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "p. 219, section 4.1; p. 223, section 4.2",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "RISM",
+                "notes": "Electronic music source catalogue.",
+                "topic": "RISM",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://de.rism.info/projects/laufende-arbeiten.html",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Deutschland — Laufende Arbeiten (Musikhandschriften)",
+                        "locator": "Dresden (D-Dl)",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "WinIBW",
+                "notes": "Manual transfer of core catalogue information into union catalogue records during this project.",
+                "topic": "WinIBW",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": "10.1515/bd-2016-0023",
+                        "url": "https://hofmusik.slub-dresden.de/fileadmin/groups/hofmusik/Artikel_Eichholz_Bibliotheksdienst_50__Heft_2_Febr.2016.pdf",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Erschließung, Digitalisierung und Internetpräsentation im Projekt „Die Notenbestände der Dresdner Hofkirche und der Königlichen Privat-Musikaliensammlung aus der Zeit der sächsisch-polnischen Union“ der SLUB Dresden",
+                        "locator": "p. 219, section 4.1; p. 223, section 4.2",
+                        "citation": "Bibliotheksdienst 50(2), 210–225.",
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            }
+        ],
+        "description": "DFG-funded cataloguing and digitization of more than 1,750 instrumental sources, with specialized copyist and watermark catalogues.",
+        "disciplines": [
+            "Digital Humanities",
+            "Digital Musicology"
+        ],
+        "researchers": [
+            {
+                "name": "Karl Wilhelm Geck",
+                "role": "project supervisor",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://mf.journals.qucosa.de/mf/article/download/515/2644/2729#page=3",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Mitteilungen: DFG-Projekt zur Instrumentalmusik der Dresdner Hofkapelle",
+                        "locator": "Mitteilungen, notice beginning with SLUB project started July 2008",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Katrin Bemmann",
+                "role": "scholarly project staff",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://mf.journals.qucosa.de/mf/article/download/515/2644/2729#page=3",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Mitteilungen: DFG-Projekt zur Instrumentalmusik der Dresdner Hofkapelle",
+                        "locator": "Mitteilungen, notice beginning with SLUB project started July 2008",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            },
+            {
+                "name": "Steffen Voss",
+                "role": "scholarly project staff",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://mf.journals.qucosa.de/mf/article/download/515/2644/2729#page=3",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Mitteilungen: DFG-Projekt zur Instrumentalmusik der Dresdner Hofkapelle",
+                        "locator": "Mitteilungen, notice beginning with SLUB project started July 2008",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Dresden",
+                "name": "Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden",
+                "role": "host institution",
+                "website": "https://www.slub-dresden.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://blog.slub-dresden.de/beitrag/2011/06/14/digitalisate-aus-der-slub-zu-gehoer-gebracht-neues-zum-projekt-dresdner-hofkapelle",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Digitalisate aus der SLUB - zu Gehör gebracht. Neues zum Projekt \"Dresdner Hofkapelle\"",
+                        "locator": "Opening paragraph",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "SLUB Dresden",
+                "countryCode": "DE"
+            }
+        ],
+        "researchFocus": "Eighteenth-century sources from the repertoire of the Dresden court orchestra."
+    },
+    {
+        "id": "scriptott",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                    {
+                        "label": "Handwritten Text Recognition",
+                        "notes": "The project combines line segmentation and community transcription to build HTR training data.",
+                        "scope": "source_content",
+                        "topic": "HTR",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://dbb.iyte.edu.tr/en/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "IZTECH Digital Humanities and AI Laboratory — project overview",
+                                "locator": "scriptott project entry",
+                                "citation": null,
+                                "accessedOn": "2026-12-27"
+                            }
+                        ],
+                        "scopeNote": "HTR workflow and training-data preparation are documented; a completed recognition output is not established.",
+                        "assessedOn": "2026-12-27",
+                        "assessment": "documented_use",
+                        "formStatus": "in_progress",
+                        "relationship": null
+                    }
+                ],
+                "status": "in_progress"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                ],
+                "status": "unassessed"
+            }
+        ],
+        "title": "scriptott — Ottoman Handwritten Text Recognition",
+        "status": "ongoing",
+        "endYear": null,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://dbb.iyte.edu.tr/en/",
+                "notes": "Project start year, scope and active status.",
+                "title": "IZTECH Digital Humanities and AI Laboratory — project overview",
+                "locator": "scriptott project entry",
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            },
+            {
+                "doi": null,
+                "url": "https://dbb.iyte.edu.tr/scriptott/",
+                "notes": "Project platform and workflow.",
+                "title": "scriptott — official project platform",
+                "locator": null,
+                "citation": null,
+                "accessedOn": "2026-12-27"
+            }
+        ],
+        "website": "https://dbb.iyte.edu.tr/scriptott/",
+        "materials": [
+            {
+                "code": "HISTORICAL_TEXT_MANUSCRIPT",
+                "name": "Historical textual manuscripts"
+            }
+        ],
+        "shortName": "scriptott",
+        "startYear": 2026,
+        "assessments": [
+            {
+                "label": "research_software_development",
+                "notes": "Online platform supports collaborative transcription and creation of HTR training data.",
+                "topic": "research_software_development",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://dbb.iyte.edu.tr/scriptott/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "scriptott — official project platform",
+                        "locator": null,
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Handwritten Text Recognition",
+                "notes": "The project combines line segmentation and community transcription to build HTR training data.",
+                "topic": "HTR",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://dbb.iyte.edu.tr/en/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "IZTECH Digital Humanities and AI Laboratory — project overview",
+                        "locator": "scriptott project entry",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Kraken",
+                "notes": "Automatic line segmentation.",
+                "topic": "Kraken",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://dbb.iyte.edu.tr/en/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "IZTECH Digital Humanities and AI Laboratory — project overview",
+                        "locator": "scriptott project entry",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "assessedOn": "2026-12-27",
+                "assessment": "documented",
+                "relationship": "uses"
+            }
+        ],
+        "description": "Collaborative transcription of Ottoman manuscripts and preparation of training data for open HTR models.",
+        "disciplines": [
+            "Digital Humanities"
+        ],
+        "researchers": [
+        ],
+        "institutions": [
+            {
+                "city": "İzmir",
+                "name": "Izmir Institute of Technology — Digital Humanities and AI Laboratory",
+                "role": "host institution",
+                "website": "https://dbb.iyte.edu.tr/en/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://dbb.iyte.edu.tr/en/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "IZTECH Digital Humanities and AI Laboratory — project overview",
+                        "locator": "scriptott project entry",
+                        "citation": null,
+                        "accessedOn": "2026-12-27"
+                    }
+                ],
+                "shortName": "IZTECH DH & AI Lab",
+                "countryCode": "TR"
+            }
+        ],
+        "researchFocus": "Handwritten text recognition across eight Ottoman writing styles."
+    }
+  ]
+}

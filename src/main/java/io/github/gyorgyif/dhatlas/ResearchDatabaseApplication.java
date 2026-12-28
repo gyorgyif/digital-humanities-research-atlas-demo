@@ -17,10 +17,15 @@ public class ResearchDatabaseApplication {
     }
 
     @Bean
-    CommandLineRunner searchProjects(ProjectRepository repository) {
+    CommandLineRunner searchProjects(ProjectRepository repository, AtlasExporter exporter) {
         return args -> {
             if (Arrays.asList(args).contains("--help")) {
                 printHelp();
+                return;
+            }
+
+            if (Arrays.equals(args, new String[]{"--export-demo"})) {
+                exporter.export();
                 return;
             }
 
@@ -78,6 +83,7 @@ public class ResearchDatabaseApplication {
               --method=HTR   documented use of a method
               --from=2000    earliest project start year (inclusive)
               --to=2019      latest project start year (inclusive)
+              --export-demo  export reviewed public-seed data to frontend/public/data/atlas-data.json
 
             Filters may be combined. Without filters, all recorded projects appear.
             """);

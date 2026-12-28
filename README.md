@@ -126,6 +126,53 @@ Die Java-Anwendung ist ein Kommandozeilenprogramm, kein dauerhaft laufender
 Webserver. Sie liest Daten aus PostgreSQL, gibt Ergebnisse und Quellen aus und
 beendet sich. PostgreSQL läuft separat.
 
+## Öffentlicher JSON-Export
+
+Die öffentliche Browser-Ansicht wird aus einer separat aufgebauten
+PostgreSQL-Datenbank mit ausschließlich freigegebenen SQL-Seed-Daten gespeist.
+Der Java-Exporter akzeptiert dafür die Datenbanknamen
+`dh_research_public` und `dh_research_install_test`. Ein Name allein ist
+keine Sicherheitsgrenze: niemals private Recherche oder private Notizen in
+die Exportdatenbank übernehmen.
+
+Für eine neue Exportdatenbank einmalig (als lokaler Datenbankeigentümer):
+
+```bash
+createdb dh_research_public
+psql -d dh_research_public -X -v ON_ERROR_STOP=1 --single-transaction \
+  -f database/schema.sql \
+  -f database/constraints.sql \
+  -f database/seed.sql
+psql -d dh_research_public -X -v ON_ERROR_STOP=1 \
+  -c "GRANT CONNECT ON DATABASE dh_research_public TO dh_atlas_app; GRANT USAGE ON SCHEMA public TO dh_atlas_app; GRANT SELECT ON ALL TABLES IN SCHEMA public TO dh_atlas_app;"
+```
+
+Danach mit der zuvor im Terminal gesetzten Passwortvariable:
+
+```bash
+DH_DB_URL=jdbc:postgresql://127.0.0.1:5432/dh_research_public \
+  mvn -B spring-boot:run -Dspring-boot.run.arguments="--export-demo"
+```
+
+Java schreibt den versionierten Export nach
+`frontend/public/data/atlas-data.json`. Die PostgreSQL-Abfrage
+[`atlas-export.sql`](src/main/resources/queries/atlas-export.sql) beschränkt
+die Projekte auf eine explizite Freigabeliste und liefert strukturierte
+Daten, einzelne Bewertungen sowie die zugehörigen Quellen und Fundstellen.
+Fehlende oder doppelte freigegebene Projekte brechen den Export ab.
+Die JSON-Datei nach jeder Aktualisierung vor dem Commit auf private Angaben
+prüfen. Die Arbeitsdatenbank wird nicht exportiert.
+
+Die Erschließungsformen **Digitalisiert**, **Erkannt**, **Strukturiert** und
+**Semantisch verknüpft** sind unabhängige Dimensionen. Die Zuordnung wird
+im SQL definiert, nicht in der Oberfläche. Katalogdaten, Quellenausschnitte
+und Quelleninhalte werden unterschieden. Verknüpfungen mit Normdaten sind
+nicht automatisch ein Nachweis von RDF oder semantisch erschlossenen
+Quelleninhalten. Ein dokumentierter HTR-Workflow ist kein Beweis für
+vollständige automatische Transkription; bei scriptott steht die
+Erkennungsform deshalb auf „in Arbeit“, während die Methode HTR als
+belegt erhalten bleibt. Fehlende Bewertungen bleiben ungeprüft.
+
 ## Beispielabfragen und tatsächliche Ergebnisse
 
 Die folgenden Ergebnisse dokumentieren die ursprünglichen zwei Pilotdatensätze vor der Dresdner Erweiterung am 27. Dezember 2026 (macOS/ARM64, Java 21, PostgreSQL 17, `BUILD SUCCESS`). Nach dem neuen Seed liefern dieselben Filter zusätzliche Treffer.
