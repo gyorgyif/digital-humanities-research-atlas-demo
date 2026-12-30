@@ -54,6 +54,48 @@ BEGIN
     ) THEN
         RAISE EXCEPTION 'Vienna project must not claim completed planned methods or software';
     END IF;
-    RAISE NOTICE 'Four international projects and reviewed method evidence verified.';
+    IF NOT EXISTS (SELECT 1 FROM projects WHERE title = 'PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit'
+                   AND start_year = 2016 AND end_year = 2023 AND status = 'ended'
+                   AND description LIKE '%June 2017–March 2022%'
+                   AND description LIKE '%2017–2020%'
+                   AND description LIKE '%20–21 March 2023%') THEN
+        RAISE EXCEPTION 'PCP project dates or source distinctions missing';
+    END IF;
+    IF EXISTS (
+        SELECT 1 FROM (VALUES
+            ('Thomas Riechert', 'project lead (HTWK Leipzig)'),
+            ('Ulrike Gleixner', 'project lead (HAB)'),
+            ('Hartmut Beyer', 'project lead (HAB)')
+        ) AS expected(full_name, project_role)
+        WHERE NOT EXISTS (
+            SELECT 1 FROM projects p JOIN project_researchers pr ON pr.project_id = p.id
+            JOIN researchers r ON r.id = pr.researcher_id
+            JOIN project_researcher_evidence e ON e.project_researcher_id = pr.id
+            JOIN sources s ON s.id = e.source_id
+            WHERE p.title = 'PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit'
+              AND r.full_name = expected.full_name AND pr.role = expected.project_role
+              AND e.role = 'supports' AND e.locator = 'Project description — Project participants'
+              AND s.url = 'https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/'
+        )
+    ) THEN
+        RAISE EXCEPTION 'PCP project leadership or supporting HAB evidence missing';
+    END IF;
+    IF EXISTS (
+        SELECT 1 FROM (VALUES
+            ('https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/', 'Project description — Project participants', 'HAB names Thomas Riechert as the HTWK project lead and Ulrike Gleixner and Hartmut Beyer as the HAB project leads.'),
+            ('https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/', 'Project data — Duration', 'HAB lists June 2017–March 2022, with publication forthcoming.'),
+            ('https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/deutsche-forschungsgemeinschaft-htwk-leipzig-ist-meistgefoerderte-ostdeutsche-hochschule-fuer-angewandte-wissenschaften', 'Professorale Karrieremuster der Frühen Neuzeit', 'The HTWK overview of DFG-funded projects lists Thomas Riechert and the period 2016–2023.'),
+            ('https://pcp-on-web.htwk-leipzig.de/project/', 'Closing Meeting of the Research Project; DFG project number', 'The official project website identifies DFG project 317044652 and announces the closing meeting on 20–21 March 2023 in Helmstedt.')
+        ) AS expected(url, locator, notes)
+        WHERE NOT EXISTS (
+            SELECT 1 FROM projects p JOIN project_sources ps ON ps.project_id = p.id
+            JOIN sources s ON s.id = ps.source_id
+            WHERE p.title = 'PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit' AND s.url = expected.url
+              AND ps.locator = expected.locator AND ps.notes = expected.notes
+        )
+    ) THEN
+        RAISE EXCEPTION 'PCP source or locator missing';
+    END IF;
+    RAISE NOTICE 'Four international projects, including PCP dates and leadership, verified.';
 END;
 $verify$;

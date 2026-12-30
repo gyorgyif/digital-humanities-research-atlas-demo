@@ -4,13 +4,15 @@ id: pcp-on-web
 project:
   title: PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit
   short_name: PCP-on-Web
-  start_year: 2017
-  end_year: null
-  status: unknown
+  start_year: 2016
+  end_year: 2023
+  status: ended
   website: https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen
   description: Historical professor catalogues are mapped to a shared research ontology to compare academic
-    careers. DFG funding is documented for 2017–2020; a later ontology release is documented in 2021.
-    An overall project end date has not been verified.
+    careers. HTWK lists the DFG-funded project as 2016–2023; HAB gives June 2017–March 2022 and the AKSW
+    profile lists funding for 2017–2020. The official project site records the closing meeting on 20–21
+    March 2023 (DFG project 317044652). The source-specific periods are retained and need not refer to identical
+    phases.
   research_focus: Prosopography, career stages and relationships between early modern universities.
   evidence:
   - &id001
@@ -21,6 +23,14 @@ project:
   - source: FUNDING
     passage: review
   - source: HTWK
+    passage: review
+  - source: HAB
+    passage: participants
+  - source: HAB
+    passage: duration
+  - source: HTWK_FUNDING
+    passage: review
+  - source: PROJECT
     passage: review
 institutions:
 - name: Hochschule für Technik, Wirtschaft und Kultur Leipzig
@@ -142,6 +152,24 @@ researchers:
   - source: DEMO
     passage: review
     role: supports
+- full_name: Thomas Riechert
+  role: project lead (HTWK Leipzig)
+  evidence:
+  - source: HAB
+    passage: participants
+    role: supports
+- full_name: Ulrike Gleixner
+  role: project lead (HAB)
+  evidence:
+  - source: HAB
+    passage: participants
+    role: supports
+- full_name: Hartmut Beyer
+  role: project lead (HAB)
+  evidence:
+  - source: HAB
+    passage: participants
+    role: supports
 scope_limits:
 - statement: Integration of existing catalogue information, not evidence of digitizing originals or automatic
     text recognition.
@@ -149,9 +177,20 @@ scope_limits:
   - source: CHAPTER
     passage: review
     role: supports
-- statement: The 2017–2020 period is funding, not proof of the final project end.
+- statement: The 2016–2023 dates follow HTWK’s funding overview; HAB and the AKSW profile give different
+    periods. The official project website lists the closing meeting in March 2023. Do not equate these institutional
+    periods or infer exact project start and end days.
   evidence:
+  - source: HTWK_FUNDING
+    passage: review
+    role: supports
+  - source: HAB
+    passage: duration
+    role: supports
   - source: FUNDING
+    passage: review
+    role: supports
+  - source: PROJECT
     passage: review
     role: supports
 sources:
@@ -194,6 +233,38 @@ sources:
         locator: Verknüpfte Datenbanken frei zugänglich
         summary: The university describes linked professor catalogue models and published algorithms for
           research on historical databases.
+  HAB:
+    title: HAB — Professorial career patterns in the early modern period
+    type: institution_website
+    url: https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/
+    accessed_on: '2026-12-31'
+    passages:
+      participants:
+        locator: Project description — Project participants
+        summary: HAB names Thomas Riechert as the HTWK project lead and Ulrike Gleixner and Hartmut Beyer
+          as the HAB project leads.
+      duration:
+        locator: Project data — Duration
+        summary: HAB lists June 2017–March 2022, with publication forthcoming.
+  HTWK_FUNDING:
+    title: HTWK Leipzig — DFG-funded research projects
+    type: institution_website
+    url: https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/deutsche-forschungsgemeinschaft-htwk-leipzig-ist-meistgefoerderte-ostdeutsche-hochschule-fuer-angewandte-wissenschaften
+    accessed_on: '2026-12-31'
+    passages:
+      review:
+        locator: Professorale Karrieremuster der Frühen Neuzeit
+        summary: The HTWK overview of DFG-funded projects lists Thomas Riechert and the period 2016–2023.
+  PROJECT:
+    title: PCP-on-Web — research project website
+    type: project_website
+    url: https://pcp-on-web.htwk-leipzig.de/project/
+    accessed_on: '2026-12-31'
+    passages:
+      review:
+        locator: Closing Meeting of the Research Project; DFG project number
+        summary: The official project website identifies DFG project 317044652 and announces the closing
+          meeting on 20–21 March 2023 in Helmstedt.
 project_sources:
 - source: DEMO
   locator: Anfragen; Kontakt
@@ -210,3 +281,17 @@ project_sources:
   locator: Verknüpfte Datenbanken frei zugänglich
   notes: The university describes linked professor catalogue models and published algorithms for research
     on historical databases.
+- source: HAB
+  locator: Project description — Project participants
+  notes: HAB names Thomas Riechert as the HTWK project lead and Ulrike Gleixner and Hartmut Beyer as the
+    HAB project leads.
+- source: HAB
+  locator: Project data — Duration
+  notes: HAB lists June 2017–March 2022, with publication forthcoming.
+- source: HTWK_FUNDING
+  locator: Professorale Karrieremuster der Frühen Neuzeit
+  notes: The HTWK overview of DFG-funded projects lists Thomas Riechert and the period 2016–2023.
+- source: PROJECT
+  locator: Closing Meeting of the Research Project; DFG project number
+  notes: The official project website identifies DFG project 317044652 and announces the closing meeting
+    on 20–21 March 2023 in Helmstedt.

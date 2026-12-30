@@ -95,8 +95,19 @@ test('international dossiers retain evidence, scope, countries and planned statu
     assert.ok(p.assessments.every(a => a.evidence.some(e => e.role === 'supports' && e.url && e.locator)), id);
   }
   const pcp = projects.find(p => p.id === 'pcp-on-web');
-  assert.equal(pcp.endYear, null);
-  assert.ok(pcp.researchers.some(r => r.name === 'Thomas Riechert'));
+  assert.equal(pcp.startYear, 2016);
+  assert.equal(pcp.endYear, 2023);
+  assert.equal(pcp.status, 'ended');
+  assert.match(pcp.description ?? '', /June 2017–March 2022.*2017–2020.*20–21 March 2023/);
+  for (const [name, role] of [["Thomas Riechert", "project lead (HTWK Leipzig)"], ["Ulrike Gleixner", "project lead (HAB)"], ["Hartmut Beyer", "project lead (HAB)"]]) {
+    const lead = pcp.researchers.find(r => r.name === name && r.role === role);
+    assert.ok(lead?.evidence.some(e => e.role === 'supports' && e.url === 'https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/' && e.locator === 'Project description — Project participants'), name);
+  }
+  assert.ok(pcp.sources.some(e => e.url === 'https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/deutsche-forschungsgemeinschaft-htwk-leipzig-ist-meistgefoerderte-ostdeutsche-hochschule-fuer-angewandte-wissenschaften' && e.notes?.includes('2016–2023')));
+  assert.ok(pcp.sources.some(e => e.url === 'https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/' && e.notes?.includes('June 2017–March 2022')));
+  assert.ok(pcp.sources.some(e => e.url === 'https://pcp-on-web.htwk-leipzig.de/project/' && e.notes?.includes('20–21 March 2023')));
+  assert.ok(pcp.researchers.some(r => r.name === 'Thomas Riechert' && r.role === 'ontology co-author'));
+  assert.ok(pcp.researchers.some(r => r.name === 'Thomas Riechert' && r.role === 'project contact'));
   assert.ok(formOf(pcp, 'semantic').claims.some(c => c.topic === 'RDF' && c.scope === 'historical_person_data'));
   const rism = projects.find(p => p.id === 'rism-online');
   assert.ok(rism.researchers.some(r => r.name === 'Laurent Pugin'));

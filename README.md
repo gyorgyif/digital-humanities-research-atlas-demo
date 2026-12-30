@@ -159,6 +159,32 @@ Keine dieser Akten belegt neue Bilddigitalisierung oder automatische
 Quellenerkennung. Die vier YAML-Dateien enthalten die einzelnen Fundstellen
 und Grenzen der Aussagen. Das Wiener Vorhaben ist keine abgeschlossene Software.
 
+## Quellenkorrektur PCP-on-Web (31.12.2026)
+
+Für die Projektlaufzeit verwenden wir 2016–2023 gemäß der HTWK-Übersicht der
+DFG-geförderten Projekte. Die HAB nennt Juni 2017–März 2022; das AKSW-Profil
+nennt 2017–2020. Die offizielle Projektwebsite dokumentiert das Abschlusstreffen
+am 20.–21. März 2023. Alle Angaben mit ihren unterschiedlichen Bezugsrahmen
+bleiben im Dossier erhalten. Die HAB belegt außerdem Thomas Riechert als
+Projektleiter der HTWK sowie Ulrike Gleixner und Hartmut Beyer als Projektleitung
+der HAB. Bestehende technische Bewertungen werden nicht geändert.
+
+Für die bereits importierte Zwölf-Projekte-Exportdatenbank als Eigentümer
+(nicht erneut seeden):
+
+```bash
+psql -d dh_research_install_test -X -v ON_ERROR_STOP=1 --single-transaction \
+  -f database/migrations/2026-12-31-pcp-review.sql \
+  -f database/tests/international-review.sql
+```
+
+Das Skript aktualisiert ausschließlich die geprüfte PCP-Projektakte und ergänzt
+Quellen und belegte Rollen. Es ist auf bekannten Datenständen wiederholbar; bei
+einer unerwarteten Projektakte bricht es ab. Neuinstallationen enthalten die
+Korrektur bereits im Seed. Anschließend den Java-Export neu erzeugen,
+`npm test && npm run build` ausführen und die exportierte JSON-Datei gemeinsam
+mit den Quellenkorrekturen committen.
+
 ## Öffentlicher JSON-Export
 
 **Bestehende Exportinstallation (vor dem Review vom 28.12.2026):** Nicht
@@ -319,7 +345,7 @@ mvn -B spring-boot:run -Dspring-boot.run.arguments="--country=DE --from=2000 --t
 | Dresdner Opernarchiv digital (2012–2014 laut SLUB; 2012–2015 laut Eichholz) | Historische Notation | CAT, DIG, INC | keine erfasst |
 | Dresdner Hofkirche und Königliche Privat-Musikaliensammlung (2013–2016) | Historische Notation | CAT, DIG, INC | keine erfasst |
 | Digitale Edition der Korrespondenz August Wilhelm Schlegels (2012–2021) | Historische Textmanuskripte | CAT, DIG, TEI | TEI |
-| PCP-on-Web (DFG-Förderbeginn 2017) | Historische biografische und Karrieredaten | RDF, STRUCT | RDF, STRUCT |
+| PCP-on-Web (2016–2023 laut HTWK) | Historische biografische und Karrieredaten | RDF, STRUCT | RDF, STRUCT |
 
 Incipits sind kurze Ausschnitte, keine vollständigen maschinenlesbaren
 Partituren. Die abweichenden Opernarchiv-Zeitangaben sind im

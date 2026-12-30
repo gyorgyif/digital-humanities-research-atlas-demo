@@ -119,7 +119,9 @@ automatische Erkennung noch maschinenlesbare Quelleninhalte.
 | Würzburg, Corpus Monodicum | Mittelalterliche einstimmige Musik | Musikalische Transkription, digitale Edition | Konstantin Voigt und weitere Forscher |
 | Hochschule Niederrhein, iPattern | Automatische Erkennung historischer Lautentabulaturen | Mustererkennung | Technisches Forschungsteam, Tim Crawford als Kooperationspartner |
 | Gesellschaft für Musikforschung | Digitale Musikwissenschaft | Wissenschaftlicher Austausch | Fachgruppe seit 2017 |
-| [PCP-on-Web](https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen) | Professorale Karrieremuster der Frühen Neuzeit | RDF, SPARQL, Prosopografie | Thomas Riechert, Jennifer Blanke, HTWK Leipzig und HAB |
+| [PCP-on-Web](https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen) | Professorale Karrieremuster der Frühen Neuzeit | RDF, SPARQL, Prosopografie | Thomas Riechert (Projektleitung HTWK), Ulrike Gleixner und Hartmut Beyer (Projektleitung HAB), Jennifer Blanke |
+
+PCP-on-Web: Die [HTWK-Übersicht](https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/deutsche-forschungsgemeinschaft-htwk-leipzig-ist-meistgefoerderte-ostdeutsche-hochschule-fuer-angewandte-wissenschaften) nennt 2016–2023; die [HAB-Projektseite](https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/) nennt Juni 2017–März 2022 und belegt die Projektleitungen. Das [AKSW-Profil](https://aksw.github.io/ThomasRiechert) nennt 2017–2020; auf der [offiziellen Projektwebsite](https://pcp-on-web.htwk-leipzig.de/project/) ist das Abschlusstreffen am 20.–21. März 2023 dokumentiert. Die Angaben werden im Dossier getrennt nach Quelle erhalten.
 
 ## Österreich
 

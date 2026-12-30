@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedOn": "2026-12-30",
+  "exportedOn": "2026-12-31",
   "projects": [
     {
         "id": "dresdner-opernarchiv-digital",
@@ -2966,8 +2966,8 @@
             }
         ],
         "title": "PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit",
-        "status": "unknown",
-        "endYear": null,
+        "status": "ended",
+        "endYear": 2023,
         "sources": [
             {
                 "doi": null,
@@ -2977,6 +2977,33 @@
                 "locator": "Research profile, PCP funding paragraph",
                 "citation": null,
                 "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/",
+                "notes": "HAB lists June 2017–March 2022, with publication forthcoming.",
+                "title": "HAB — Professorial career patterns in the early modern period",
+                "locator": "Project data — Duration",
+                "citation": null,
+                "accessedOn": "2026-12-31"
+            },
+            {
+                "doi": null,
+                "url": "https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/",
+                "notes": "HAB names Thomas Riechert as the HTWK project lead and Ulrike Gleixner and Hartmut Beyer as the HAB project leads.",
+                "title": "HAB — Professorial career patterns in the early modern period",
+                "locator": "Project description — Project participants",
+                "citation": null,
+                "accessedOn": "2026-12-31"
+            },
+            {
+                "doi": null,
+                "url": "https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/deutsche-forschungsgemeinschaft-htwk-leipzig-ist-meistgefoerderte-ostdeutsche-hochschule-fuer-angewandte-wissenschaften",
+                "notes": "The HTWK overview of DFG-funded projects lists Thomas Riechert and the period 2016–2023.",
+                "title": "HTWK Leipzig — DFG-funded research projects",
+                "locator": "Professorale Karrieremuster der Frühen Neuzeit",
+                "citation": null,
+                "accessedOn": "2026-12-31"
             },
             {
                 "doi": null,
@@ -2998,6 +3025,15 @@
             },
             {
                 "doi": null,
+                "url": "https://pcp-on-web.htwk-leipzig.de/project/",
+                "notes": "The official project website identifies DFG project 317044652 and announces the closing meeting on 20–21 March 2023 in Helmstedt.",
+                "title": "PCP-on-Web — research project website",
+                "locator": "Closing Meeting of the Research Project; DFG project number",
+                "citation": null,
+                "accessedOn": "2026-12-31"
+            },
+            {
+                "doi": null,
                 "url": "https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6",
                 "notes": "The shared ontology maps semantic professor catalogues; person roles, career stages, institutions, times and places can be related. The cited ontology release is 2021-07-02.",
                 "title": "Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart",
@@ -3014,7 +3050,7 @@
             }
         ],
         "shortName": "PCP-on-Web",
-        "startYear": 2017,
+        "startYear": 2016,
         "assessments": [
             {
                 "label": "digital_scholarly_processing",
@@ -3143,12 +3179,30 @@
                 "relationship": "uses"
             }
         ],
-        "description": "Historical professor catalogues are mapped to a shared research ontology to compare academic careers. DFG funding is documented for 2017–2020; a later ontology release is documented in 2021. An overall project end date has not been verified.",
+        "description": "Historical professor catalogues are mapped to a shared research ontology to compare academic careers. HTWK lists the DFG-funded project as 2016–2023; HAB gives June 2017–March 2022 and the AKSW profile lists funding for 2017–2020. The official project site records the closing meeting on 20–21 March 2023 (DFG project 317044652). The source-specific periods are retained and need not refer to identical phases.",
         "disciplines": [
             "Digital Humanities"
         ],
         "researchers": [
             {
+                "name": "Hartmut Beyer",
+                "role": "project lead (HAB)",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "HAB — Professorial career patterns in the early modern period",
+                        "locator": "Project description — Project participants",
+                        "citation": null,
+                        "accessedOn": "2026-12-31"
+                    }
+                ]
+            },
+            {
                 "name": "Jennifer Blanke",
                 "role": "ontology co-author",
                 "orcid": null,
@@ -3217,6 +3271,42 @@
                         "locator": "Anfragen; Kontakt",
                         "citation": null,
                         "accessedOn": "2026-12-30"
+                    }
+                ]
+            },
+            {
+                "name": "Thomas Riechert",
+                "role": "project lead (HTWK Leipzig)",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "HAB — Professorial career patterns in the early modern period",
+                        "locator": "Project description — Project participants",
+                        "citation": null,
+                        "accessedOn": "2026-12-31"
+                    }
+                ]
+            },
+            {
+                "name": "Ulrike Gleixner",
+                "role": "project lead (HAB)",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "HAB — Professorial career patterns in the early modern period",
+                        "locator": "Project description — Project participants",
+                        "citation": null,
+                        "accessedOn": "2026-12-31"
                     }
                 ]
             }

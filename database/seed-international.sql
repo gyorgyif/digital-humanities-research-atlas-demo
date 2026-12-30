@@ -20,7 +20,7 @@ BEGIN
     INSERT INTO methods (code, name, description) VALUES ('LOD', 'Linked Data modelling and annotation', 'Representation or annotation of information through linked resource identifiers.') ON CONFLICT (code) DO NOTHING;
 
     -- pcp-on-web
-    INSERT INTO projects (title, short_name, start_year, end_year, status, website, description, research_focus) VALUES ('PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit', 'PCP-on-Web', 2017, NULL, 'unknown', 'https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen', 'Historical professor catalogues are mapped to a shared research ontology to compare academic careers. DFG funding is documented for 2017–2020; a later ontology release is documented in 2021. An overall project end date has not been verified.', 'Prosopography, career stages and relationships between early modern universities.') RETURNING id INTO p;
+    INSERT INTO projects (title, short_name, start_year, end_year, status, website, description, research_focus) VALUES ('PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit', 'PCP-on-Web', 2016, 2023, 'ended', 'https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen', 'Historical professor catalogues are mapped to a shared research ontology to compare academic careers. HTWK lists the DFG-funded project as 2016–2023; HAB gives June 2017–March 2022 and the AKSW profile lists funding for 2017–2020. The official project site records the closing meeting on 20–21 March 2023 (DFG project 317044652). The source-specific periods are retained and need not refer to identical phases.', 'Prosopography, career stages and relationships between early modern universities.') RETURNING id INTO p;
     IF NOT EXISTS (SELECT 1 FROM sources WHERE url = 'https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen') THEN
         INSERT INTO sources (title, type, url, accessed_on) VALUES ('PCP-on-Web — demonstration of project results', 'project_website', 'https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen', '2026-12-30');
     END IF;
@@ -41,6 +41,22 @@ BEGIN
     END IF;
     SELECT id INTO STRICT s FROM sources WHERE url = 'https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/digitale-archive-durchforsten';
     INSERT INTO project_sources (project_id, source_id, locator, notes) VALUES (p, s, 'Verknüpfte Datenbanken frei zugänglich', 'The university describes linked professor catalogue models and published algorithms for research on historical databases.');
+    IF NOT EXISTS (SELECT 1 FROM sources WHERE url = 'https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/') THEN
+        INSERT INTO sources (title, type, url, accessed_on) VALUES ('HAB — Professorial career patterns in the early modern period', 'institution_website', 'https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/', '2026-12-31');
+    END IF;
+    SELECT id INTO STRICT s FROM sources WHERE url = 'https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/';
+    INSERT INTO project_sources (project_id, source_id, locator, notes) VALUES (p, s, 'Project description — Project participants', 'HAB names Thomas Riechert as the HTWK project lead and Ulrike Gleixner and Hartmut Beyer as the HAB project leads.');
+    INSERT INTO project_sources (project_id, source_id, locator, notes) VALUES (p, s, 'Project data — Duration', 'HAB lists June 2017–March 2022, with publication forthcoming.');
+    IF NOT EXISTS (SELECT 1 FROM sources WHERE url = 'https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/deutsche-forschungsgemeinschaft-htwk-leipzig-ist-meistgefoerderte-ostdeutsche-hochschule-fuer-angewandte-wissenschaften') THEN
+        INSERT INTO sources (title, type, url, accessed_on) VALUES ('HTWK Leipzig — DFG-funded research projects', 'institution_website', 'https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/deutsche-forschungsgemeinschaft-htwk-leipzig-ist-meistgefoerderte-ostdeutsche-hochschule-fuer-angewandte-wissenschaften', '2026-12-31');
+    END IF;
+    SELECT id INTO STRICT s FROM sources WHERE url = 'https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/deutsche-forschungsgemeinschaft-htwk-leipzig-ist-meistgefoerderte-ostdeutsche-hochschule-fuer-angewandte-wissenschaften';
+    INSERT INTO project_sources (project_id, source_id, locator, notes) VALUES (p, s, 'Professorale Karrieremuster der Frühen Neuzeit', 'The HTWK overview of DFG-funded projects lists Thomas Riechert and the period 2016–2023.');
+    IF NOT EXISTS (SELECT 1 FROM sources WHERE url = 'https://pcp-on-web.htwk-leipzig.de/project/') THEN
+        INSERT INTO sources (title, type, url, accessed_on) VALUES ('PCP-on-Web — research project website', 'project_website', 'https://pcp-on-web.htwk-leipzig.de/project/', '2026-12-31');
+    END IF;
+    SELECT id INTO STRICT s FROM sources WHERE url = 'https://pcp-on-web.htwk-leipzig.de/project/';
+    INSERT INTO project_sources (project_id, source_id, locator, notes) VALUES (p, s, 'Closing Meeting of the Research Project; DFG project number', 'The official project website identifies DFG project 317044652 and announces the closing meeting on 20–21 March 2023 in Helmstedt.');
     IF NOT EXISTS (SELECT 1 FROM institutions WHERE name = 'Hochschule für Technik, Wirtschaft und Kultur Leipzig') THEN
         INSERT INTO institutions (name, short_name, institution_type, city, country_code, website) VALUES ('Hochschule für Technik, Wirtschaft und Kultur Leipzig', 'HTWK Leipzig', 'university', 'Leipzig', 'DE', 'https://www.htwk-leipzig.de/');
     END IF;
@@ -83,6 +99,27 @@ BEGIN
     INSERT INTO project_researchers (project_id, researcher_id, role) VALUES (p, r, 'project contact') RETURNING id INTO l;
     SELECT id INTO STRICT s FROM sources WHERE url = 'https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen';
     INSERT INTO project_researcher_evidence (project_researcher_id, source_id, role, locator) VALUES (l, s, 'supports', 'Anfragen; Kontakt');
+    IF NOT EXISTS (SELECT 1 FROM researchers WHERE full_name = 'Thomas Riechert') THEN
+        INSERT INTO researchers (full_name) VALUES ('Thomas Riechert');
+    END IF;
+    SELECT id INTO STRICT r FROM researchers WHERE full_name = 'Thomas Riechert';
+    INSERT INTO project_researchers (project_id, researcher_id, role) VALUES (p, r, 'project lead (HTWK Leipzig)') RETURNING id INTO l;
+    SELECT id INTO STRICT s FROM sources WHERE url = 'https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/';
+    INSERT INTO project_researcher_evidence (project_researcher_id, source_id, role, locator) VALUES (l, s, 'supports', 'Project description — Project participants');
+    IF NOT EXISTS (SELECT 1 FROM researchers WHERE full_name = 'Ulrike Gleixner') THEN
+        INSERT INTO researchers (full_name) VALUES ('Ulrike Gleixner');
+    END IF;
+    SELECT id INTO STRICT r FROM researchers WHERE full_name = 'Ulrike Gleixner';
+    INSERT INTO project_researchers (project_id, researcher_id, role) VALUES (p, r, 'project lead (HAB)') RETURNING id INTO l;
+    SELECT id INTO STRICT s FROM sources WHERE url = 'https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/';
+    INSERT INTO project_researcher_evidence (project_researcher_id, source_id, role, locator) VALUES (l, s, 'supports', 'Project description — Project participants');
+    IF NOT EXISTS (SELECT 1 FROM researchers WHERE full_name = 'Hartmut Beyer') THEN
+        INSERT INTO researchers (full_name) VALUES ('Hartmut Beyer');
+    END IF;
+    SELECT id INTO STRICT r FROM researchers WHERE full_name = 'Hartmut Beyer';
+    INSERT INTO project_researchers (project_id, researcher_id, role) VALUES (p, r, 'project lead (HAB)') RETURNING id INTO l;
+    SELECT id INTO STRICT s FROM sources WHERE url = 'https://www.hab.de/en/research/projects/professorial-career-patterns-in-the-early-modern-period/';
+    INSERT INTO project_researcher_evidence (project_researcher_id, source_id, role, locator) VALUES (l, s, 'supports', 'Project description — Project participants');
     SELECT id INTO STRICT m FROM disciplines WHERE name = 'Digital Humanities';
     INSERT INTO project_disciplines (project_id, discipline_id) VALUES (p, m);
     SELECT id INTO STRICT m FROM material_types WHERE code = 'HISTORICAL_PERSON_RECORD';
