@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedOn": "2026-12-28",
+  "exportedOn": "2026-12-30",
   "projects": [
     {
         "id": "dresdner-opernarchiv-digital",
@@ -335,6 +335,221 @@
             }
         ],
         "researchFocus": "Opera performance sources from 1765–1900."
+    },
+    {
+        "id": "executable-workflows-digital-music-research",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                    {
+                        "label": "Linked Data modelling and annotation",
+                        "notes": "Planned library for annotating linked music data; completion and specific RDF implementation are not established.",
+                        "scope": "scope_requires_review",
+                        "topic": "LOD",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://www.mdw.ac.at/iwk/?PageId=211",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "mdw IWK — Executable Workflows for Digital Music Research",
+                                "locator": "Project facts and Kurzfassung",
+                                "citation": null,
+                                "accessedOn": "2026-12-30"
+                            }
+                        ],
+                        "scopeNote": "The project plan describes linked music data annotation; finished components and concrete RDF implementation are not established.",
+                        "assessedOn": "2026-12-30",
+                        "assessment": "planned_use",
+                        "formStatus": "planned",
+                        "relationship": null
+                    }
+                ],
+                "status": "planned"
+            }
+        ],
+        "title": "Executable Workflows for Digital Music Research",
+        "status": "ongoing",
+        "endYear": 2028,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://www.mdw.ac.at/iwk/?PageId=211",
+                "notes": "The project lists David Morrison-Weigl as lead and dates 1 September 2026 to 31 August 2028; the abstract describes three planned components: a JavaScript annotation library for linked music data, a web API template and GitHub workflows.",
+                "title": "mdw IWK — Executable Workflows for Digital Music Research",
+                "locator": "Project facts and Kurzfassung",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://www.mdw.ac.at/iwk/projects/",
+                "notes": "The institute lists the current WWTF project and its project lead.",
+                "title": "mdw IWK — Research Projects",
+                "locator": "Executable Workflows for Digital Music Research",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            }
+        ],
+        "website": "https://www.mdw.ac.at/iwk/?PageId=211",
+        "materials": [
+        ],
+        "shortName": "Executable Workflows",
+        "startYear": 2026,
+        "assessments": [
+            {
+                "label": "research_software_development",
+                "notes": "Three modular software components are described as project objectives, not verified finished products.",
+                "topic": "research_software_development",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.mdw.ac.at/iwk/?PageId=211",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "mdw IWK — Executable Workflows for Digital Music Research",
+                        "locator": "Project facts and Kurzfassung",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "planned",
+                "relationship": null
+            },
+            {
+                "label": "Linked Data modelling and annotation",
+                "notes": "Planned library for annotating linked music data; completion and specific RDF implementation are not established.",
+                "topic": "LOD",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.mdw.ac.at/iwk/?PageId=211",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "mdw IWK — Executable Workflows for Digital Music Research",
+                        "locator": "Project facts and Kurzfassung",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "planned_use",
+                "relationship": null
+            },
+            {
+                "label": "GitHub",
+                "notes": "Planned workflows for collaborative music encoding.",
+                "topic": "GitHub",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.mdw.ac.at/iwk/?PageId=211",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "mdw IWK — Executable Workflows for Digital Music Research",
+                        "locator": "Project facts and Kurzfassung",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "planned",
+                "relationship": "uses"
+            },
+            {
+                "label": "JavaScript",
+                "notes": "Planned annotation library.",
+                "topic": "JavaScript",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.mdw.ac.at/iwk/?PageId=211",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "mdw IWK — Executable Workflows for Digital Music Research",
+                        "locator": "Project facts and Kurzfassung",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "planned",
+                "relationship": "uses"
+            }
+        ],
+        "description": "WWTF project DARE25-003 (2026-09-01 to expected 2028-08-31) at mdw Vienna. Plans reusable components for Linked Data annotation, browser-accessible analysis tools and collaborative music encoding workflows.",
+        "disciplines": [
+            "Digital Humanities",
+            "Digital Musicology"
+        ],
+        "researchers": [
+            {
+                "name": "David Morrison-Weigl",
+                "role": "project lead",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.mdw.ac.at/iwk/?PageId=211",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "mdw IWK — Executable Workflows for Digital Music Research",
+                        "locator": "Project facts and Kurzfassung",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Wien",
+                "name": "mdw — Institut für musikalische Akustik – Wiener Klangstil (IWK)",
+                "role": "host institution",
+                "website": "https://www.mdw.ac.at/iwk/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.mdw.ac.at/iwk/?PageId=211",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "mdw IWK — Executable Workflows for Digital Music Research",
+                        "locator": "Project facts and Kurzfassung",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "shortName": "mdw IWK",
+                "countryCode": "AT"
+            }
+        ],
+        "researchFocus": "Reusable software workflows for digital music research and collaborative music encoding."
     },
     {
         "id": "herrschaft-vermessen",
@@ -1656,6 +1871,306 @@
         "researchFocus": "Travel accounts and other manuscript texts in the Gemein-Nachrichten of the Moravian Church."
     },
     {
+        "id": "musefrem",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                    {
+                        "label": "Structured historical data extraction",
+                        "notes": "Structured prosopographical biographies reconstructed from historical records; transcription is described, but no automatic recognition method is established.",
+                        "scope": "historical_person_data",
+                        "topic": "STRUCT",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://cmbv.fr/fr/actualites/musefrem-17e-mise-en-ligne-dans-la-base-de-donnees-des-musiciens-d-eglise-en-1790",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "CMBV — Muséfrem, 17e mise en ligne",
+                                "locator": "Project description; Comité scientifique and Comité éditorial",
+                                "citation": null,
+                                "accessedOn": "2026-12-30"
+                            }
+                        ],
+                        "scopeNote": "Reconstructed biographies from archival records; transcription is described, but automatic recognition and image digitization are not established.",
+                        "assessedOn": "2026-12-30",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                ],
+                "status": "unassessed"
+            }
+        ],
+        "title": "Muséfrem — Musiciens d’Église à l’époque moderne",
+        "status": "ongoing",
+        "endYear": null,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://cmbv.fr/fr/actualites/musefrem-17e-mise-en-ligne-dans-la-base-de-donnees-des-musiciens-d-eglise-en-1790",
+                "notes": "The CMBV describes reconstructed biographies, departmental studies and transcription of petitions after institutional suppression in 1790, and identifies the consortium committees.",
+                "title": "CMBV — Muséfrem, 17e mise en ligne",
+                "locator": "Project description; Comité scientifique and Comité éditorial",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://cmbv.fr/fr/musefrem-deux-nouveaux-departements-ajoutes-la-base-de-donnees-des-musiciens-d-eglise-l-epoque-moderne",
+                "notes": "The eighteenth release adds biographies from Alpes-Maritimes and Somme and updates previous departmental records.",
+                "title": "CMBV — Muséfrem, two new departments",
+                "locator": "Opening paragraph; database description",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://philidor.cmbv.fr/Publications/Bases-prosopographiques/MUSEFREM-Base-de-donnees-prosopographique-des-musiciens-d-Eglise-en-1790/Histoire-de-l-enquete-Musefrem",
+                "notes": "The initiative held its inaugural meeting on 11 January 2002, entered its first database notice in March 2003, developed the database with CMBV technical staff from 2004 to 2008, received ANR funding in 2009–2013 and continued analysis and publication.",
+                "title": "PHILIDOR — Histoire de l’enquête Muséfrem",
+                "locator": "Plus de dix ans d’enquête de terrain; 2002–2003; 2004–2008; 2009–2013; depuis 2013",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://philidor.cmbv.fr/Publications/Bases-prosopographiques/MUSEFREM-Base-de-donnees-prosopographique-des-musiciens-d-Eglise-en-1790/Les-partenaires-scientifiques",
+                "notes": "CHEC initiated the project with CMBV support. Continuing partners include CHEC and CMBV, among others.",
+                "title": "PHILIDOR — Les partenaires scientifiques",
+                "locator": "Les partenaires scientifiques du programme de recherche Muséfrem",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            }
+        ],
+        "website": "https://philidor.cmbv.fr/musefrem",
+        "materials": [
+            {
+                "code": "HISTORICAL_PERSON_RECORD",
+                "name": "Historical biographical and career records"
+            }
+        ],
+        "shortName": "Muséfrem",
+        "startYear": 2002,
+        "assessments": [
+            {
+                "label": "digital_scholarly_processing",
+                "notes": "Archival transcription and reconstruction of biographical records published in a searchable database.",
+                "topic": "digital_scholarly_processing",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://cmbv.fr/fr/actualites/musefrem-17e-mise-en-ligne-dans-la-base-de-donnees-des-musiciens-d-eglise-en-1790",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "CMBV — Muséfrem, 17e mise en ligne",
+                        "locator": "Project description; Comité scientifique and Comité éditorial",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "research_software_development",
+                "notes": "Database tool development accompanied archival research at CMBV from 2004 to 2008; no specific database engine is named.",
+                "topic": "research_software_development",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://philidor.cmbv.fr/Publications/Bases-prosopographiques/MUSEFREM-Base-de-donnees-prosopographique-des-musiciens-d-Eglise-en-1790/Histoire-de-l-enquete-Musefrem",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PHILIDOR — Histoire de l’enquête Muséfrem",
+                        "locator": "Plus de dix ans d’enquête de terrain; 2002–2003; 2004–2008; 2009–2013; depuis 2013",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Structured historical data extraction",
+                "notes": "Structured prosopographical biographies reconstructed from historical records; transcription is described, but no automatic recognition method is established.",
+                "topic": "STRUCT",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://cmbv.fr/fr/actualites/musefrem-17e-mise-en-ligne-dans-la-base-de-donnees-des-musiciens-d-eglise-en-1790",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "CMBV — Muséfrem, 17e mise en ligne",
+                        "locator": "Project description; Comité scientifique and Comité éditorial",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented_use",
+                "relationship": null
+            }
+        ],
+        "description": "Prosopographical database of French church musicians around 1790, reconstructed from petitions and complementary archival records. The enquiry began with a meeting in 2002; the first database entry dates from 2003. ANR funding ran from 2009 to 2013. The CHEC initiated the project with CMBV support; continuing editorial publication is documented.",
+        "disciplines": [
+            "Digital Humanities",
+            "Digital Musicology"
+        ],
+        "researchers": [
+            {
+                "name": "Benoît Michel",
+                "role": "database development, 2004–2008",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://philidor.cmbv.fr/Publications/Bases-prosopographiques/MUSEFREM-Base-de-donnees-prosopographique-des-musiciens-d-Eglise-en-1790/Histoire-de-l-enquete-Musefrem",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PHILIDOR — Histoire de l’enquête Muséfrem",
+                        "locator": "Plus de dix ans d’enquête de terrain; 2002–2003; 2004–2008; 2009–2013; depuis 2013",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            },
+            {
+                "name": "Bernard Dompnier",
+                "role": "scientific and editorial committee member",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://cmbv.fr/fr/actualites/musefrem-17e-mise-en-ligne-dans-la-base-de-donnees-des-musiciens-d-eglise-en-1790",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "CMBV — Muséfrem, 17e mise en ligne",
+                        "locator": "Project description; Comité scientifique and Comité éditorial",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            },
+            {
+                "name": "Jérémy Crublet",
+                "role": "database development, 2004–2008",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://philidor.cmbv.fr/Publications/Bases-prosopographiques/MUSEFREM-Base-de-donnees-prosopographique-des-musiciens-d-Eglise-en-1790/Histoire-de-l-enquete-Musefrem",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PHILIDOR — Histoire de l’enquête Muséfrem",
+                        "locator": "Plus de dix ans d’enquête de terrain; 2002–2003; 2004–2008; 2009–2013; depuis 2013",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            },
+            {
+                "name": "Youri Carbonnier",
+                "role": "scientific and editorial committee member",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://cmbv.fr/fr/actualites/musefrem-17e-mise-en-ligne-dans-la-base-de-donnees-des-musiciens-d-eglise-en-1790",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "CMBV — Muséfrem, 17e mise en ligne",
+                        "locator": "Project description; Comité scientifique and Comité éditorial",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Versailles",
+                "name": "Centre de musique baroque de Versailles",
+                "role": "publication and technical partner",
+                "website": "https://cmbv.fr/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://cmbv.fr/fr/actualites/musefrem-17e-mise-en-ligne-dans-la-base-de-donnees-des-musiciens-d-eglise-en-1790",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "CMBV — Muséfrem, 17e mise en ligne",
+                        "locator": "Project description; Comité scientifique and Comité éditorial",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://philidor.cmbv.fr/Publications/Bases-prosopographiques/MUSEFREM-Base-de-donnees-prosopographique-des-musiciens-d-Eglise-en-1790/Histoire-de-l-enquete-Musefrem",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PHILIDOR — Histoire de l’enquête Muséfrem",
+                        "locator": "Plus de dix ans d’enquête de terrain; 2002–2003; 2004–2008; 2009–2013; depuis 2013",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "shortName": "CMBV",
+                "countryCode": "FR"
+            },
+            {
+                "city": "Clermont-Ferrand",
+                "name": "Centre d’Histoire Espaces et Cultures",
+                "role": "initiating research centre",
+                "website": "https://philidor.cmbv.fr/musefrem",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://philidor.cmbv.fr/Publications/Bases-prosopographiques/MUSEFREM-Base-de-donnees-prosopographique-des-musiciens-d-Eglise-en-1790/Les-partenaires-scientifiques",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PHILIDOR — Les partenaires scientifiques",
+                        "locator": "Les partenaires scientifiques du programme de recherche Muséfrem",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "shortName": "CHEC",
+                "countryCode": "FR"
+            }
+        ],
+        "researchFocus": "Musicians, careers and institutions of church music in France at the end of the Ancien Régime."
+    },
+    {
         "id": "musikverlagsdatenbank",
         "forms": [
             {
@@ -2373,6 +2888,877 @@
             }
         ],
         "researchFocus": "Music publishing, economic history, repertoire and reception (c. 1830–1930)."
+    },
+    {
+        "id": "pcp-on-web",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                    {
+                        "label": "Structured historical data extraction",
+                        "notes": "Harmonisation of structured biographical data from existing professor catalogues; not new manuscript transcription.",
+                        "scope": "historical_person_data",
+                        "topic": "STRUCT",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart",
+                                "locator": "p. 8, ontology discussion and footnote 20",
+                                "citation": null,
+                                "accessedOn": "2026-12-30"
+                            }
+                        ],
+                        "scopeNote": "Structured historical career data from existing professor catalogues; semantic links do not establish original manuscript digitization or transcription.",
+                        "assessedOn": "2026-12-30",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                    {
+                        "label": "RDF-based Linked Data",
+                        "notes": "Shared research ontology connects people, career stages, universities, time and place using RDF-based data.",
+                        "scope": "historical_person_data",
+                        "topic": "RDF",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart",
+                                "locator": "p. 8, ontology discussion and footnote 20",
+                                "citation": null,
+                                "accessedOn": "2026-12-30"
+                            }
+                        ],
+                        "scopeNote": "Structured historical career data from existing professor catalogues; semantic links do not establish original manuscript digitization or transcription.",
+                        "assessedOn": "2026-12-30",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            }
+        ],
+        "title": "PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit",
+        "status": "unknown",
+        "endYear": null,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://aksw.github.io/ThomasRiechert",
+                "notes": "The profile gives the DFG funding period as 2017–2020.",
+                "title": "AKSW — Thomas Riechert research profile",
+                "locator": "Research profile, PCP funding paragraph",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/digitale-archive-durchforsten",
+                "notes": "The university describes linked professor catalogue models and published algorithms for research on historical databases.",
+                "title": "HTWK Leipzig — Digitale Archive durchforsten",
+                "locator": "Verknüpfte Datenbanken frei zugänglich",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen",
+                "notes": "The HTWK Leipzig and Herzog August Bibliothek demonstrator provides SPARQL queries against the research ontology and names the project contacts.",
+                "title": "PCP-on-Web — demonstration of project results",
+                "locator": "Anfragen; Kontakt",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6",
+                "notes": "The shared ontology maps semantic professor catalogues; person roles, career stages, institutions, times and places can be related. The cited ontology release is 2021-07-02.",
+                "title": "Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart",
+                "locator": "p. 8, ontology discussion and footnote 20",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            }
+        ],
+        "website": "https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen",
+        "materials": [
+            {
+                "code": "HISTORICAL_PERSON_RECORD",
+                "name": "Historical biographical and career records"
+            }
+        ],
+        "shortName": "PCP-on-Web",
+        "startYear": 2017,
+        "assessments": [
+            {
+                "label": "digital_scholarly_processing",
+                "notes": "Historical career data are brought into a common data model.",
+                "topic": "digital_scholarly_processing",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/digitale-archive-durchforsten",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "HTWK Leipzig — Digitale Archive durchforsten",
+                        "locator": "Verknüpfte Datenbanken frei zugänglich",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "research_software_development",
+                "notes": "Demonstrator and algorithms supporting distributed history databases.",
+                "topic": "research_software_development",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/digitale-archive-durchforsten",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "HTWK Leipzig — Digitale Archive durchforsten",
+                        "locator": "Verknüpfte Datenbanken frei zugänglich",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "RDF-based Linked Data",
+                "notes": "Shared research ontology connects people, career stages, universities, time and place using RDF-based data.",
+                "topic": "RDF",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart",
+                        "locator": "p. 8, ontology discussion and footnote 20",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Structured historical data extraction",
+                "notes": "Harmonisation of structured biographical data from existing professor catalogues; not new manuscript transcription.",
+                "topic": "STRUCT",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart",
+                        "locator": "p. 8, ontology discussion and footnote 20",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "RDF",
+                "notes": "Data model for semantic professor catalogues.",
+                "topic": "RDF",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart",
+                        "locator": "p. 8, ontology discussion and footnote 20",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "SPARQL",
+                "notes": "Query language used by the public demonstrator.",
+                "topic": "SPARQL",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PCP-on-Web — demonstration of project results",
+                        "locator": "Anfragen; Kontakt",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": "uses"
+            }
+        ],
+        "description": "Historical professor catalogues are mapped to a shared research ontology to compare academic careers. DFG funding is documented for 2017–2020; a later ontology release is documented in 2021. An overall project end date has not been verified.",
+        "disciplines": [
+            "Digital Humanities"
+        ],
+        "researchers": [
+            {
+                "name": "Jennifer Blanke",
+                "role": "ontology co-author",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart",
+                        "locator": "p. 8, ontology discussion and footnote 20",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            },
+            {
+                "name": "Jennifer Blanke",
+                "role": "project contact",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PCP-on-Web — demonstration of project results",
+                        "locator": "Anfragen; Kontakt",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            },
+            {
+                "name": "Thomas Riechert",
+                "role": "ontology co-author",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart",
+                        "locator": "p. 8, ontology discussion and footnote 20",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            },
+            {
+                "name": "Thomas Riechert",
+                "role": "project contact",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PCP-on-Web — demonstration of project results",
+                        "locator": "Anfragen; Kontakt",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Wolfenbüttel",
+                "name": "Herzog August Bibliothek Wolfenbüttel",
+                "role": "project partner",
+                "website": "https://www.hab.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PCP-on-Web — demonstration of project results",
+                        "locator": "Anfragen; Kontakt",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "shortName": "HAB",
+                "countryCode": "DE"
+            },
+            {
+                "city": "Leipzig",
+                "name": "Hochschule für Technik, Wirtschaft und Kultur Leipzig",
+                "role": "project partner",
+                "website": "https://www.htwk-leipzig.de/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "PCP-on-Web — demonstration of project results",
+                        "locator": "Anfragen; Kontakt",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "shortName": "HTWK Leipzig",
+                "countryCode": "DE"
+            }
+        ],
+        "researchFocus": "Prosopography, career stages and relationships between early modern universities."
+    },
+    {
+        "id": "rism-online",
+        "forms": [
+            {
+                "id": "digitized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "recognized",
+                "claims": [
+                ],
+                "status": "unassessed"
+            },
+            {
+                "id": "structured",
+                "claims": [
+                    {
+                        "label": "Source cataloguing",
+                        "notes": "Structured catalogue and authority records are exposed by the platform; this does not assert new cataloguing by every platform developer.",
+                        "scope": "catalogue_metadata",
+                        "topic": "CAT",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://rism.online/docs/api/resource-api/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "RISM Online Documentation — Resource API",
+                                "locator": "The Resource API; Addresses and Identifiers",
+                                "citation": null,
+                                "accessedOn": "2026-12-30"
+                            }
+                        ],
+                        "scopeNote": null,
+                        "assessedOn": "2026-12-30",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    },
+                    {
+                        "label": "Incipit encoding and indexing",
+                        "notes": "Machine-processable musical incipits, not complete scores.",
+                        "scope": "source_excerpts",
+                        "topic": "INC",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://rism.online/docs/api/incipit-search/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "RISM Online Documentation — Incipit search",
+                                "locator": "Plaine and Easie; search representations",
+                                "citation": null,
+                                "accessedOn": "2026-12-30"
+                            }
+                        ],
+                        "scopeNote": "Encoded melodic incipits only, not full scores or OMR output.",
+                        "assessedOn": "2026-12-30",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            },
+            {
+                "id": "semantic",
+                "claims": [
+                    {
+                        "label": "RDF-based Linked Data",
+                        "notes": "JSON-LD resource identifiers and linked authority data; scope is catalogue metadata, not semantically encoded full musical works.",
+                        "scope": "catalogue_metadata",
+                        "topic": "RDF",
+                        "category": "method",
+                        "evidence": [
+                            {
+                                "doi": null,
+                                "url": "https://rism.online/people/75095",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "RISM Online — Ferdinand Hérold authority record",
+                                "locator": "External authority; Record URI; API Viewer",
+                                "citation": null,
+                                "accessedOn": "2026-12-30"
+                            },
+                            {
+                                "doi": null,
+                                "url": "https://rism.online/docs/api/resource-api/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "RISM Online Documentation — Resource API",
+                                "locator": "The Resource API; Addresses and Identifiers",
+                                "citation": null,
+                                "accessedOn": "2026-12-30"
+                            },
+                            {
+                                "doi": null,
+                                "url": "https://catalogs.rism.online/",
+                                "role": "supports",
+                                "notes": null,
+                                "title": "Work catalogs in RISM Online",
+                                "locator": "Introduction",
+                                "citation": null,
+                                "accessedOn": "2026-12-30"
+                            }
+                        ],
+                        "scopeNote": "Linked catalogue and authority metadata, not semantically encoded full musical works.",
+                        "assessedOn": "2026-12-30",
+                        "assessment": "documented_use",
+                        "formStatus": "documented",
+                        "relationship": null
+                    }
+                ],
+                "status": "documented"
+            }
+        ],
+        "title": "RISM Online",
+        "status": "ongoing",
+        "endYear": null,
+        "sources": [
+            {
+                "doi": null,
+                "url": "https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=19",
+                "notes": "Andrew Hankinson and Laurent Pugin jointly presented the new RISM Online gateway at IAML in July 2022 and an incipit-search workshop in September.",
+                "title": "RISM Digital Center — Jahresbericht 2022",
+                "locator": "p. 18, presentations: inauguration of RISM Online and incipit-search workshop",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=3",
+                "notes": "The report confirms the July 2022 launch, direct connection to Muscat cataloguing software and API access for other projects.",
+                "title": "RISM Digital Center — Jahresbericht 2022, introduction",
+                "locator": "p. 2, Einleitung",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://rism.digital/",
+                "notes": "RISM Digital provides RISM Online and develops tools and services for the community.",
+                "title": "RISM Digital Center — tools and services",
+                "locator": "RISM Online; Tools and services",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://rism.online/people/75095",
+                "notes": "Example of a person record with an external authority link, stable URI and JSON-LD API access.",
+                "title": "RISM Online — Ferdinand Hérold authority record",
+                "locator": "External authority; Record URI; API Viewer",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://rism.online/docs/api/incipit-search/",
+                "notes": "The search API uses PAE notation for musical opening phrases, Verovio processing and a Solr index; not all catalogue incipits have music notation.",
+                "title": "RISM Online Documentation — Incipit search",
+                "locator": "Plaine and Easie; search representations",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://rism.online/docs/api/resource-api/",
+                "notes": "Public source and authority records have machine-processable JSON-LD representations and stable resource identifiers.",
+                "title": "RISM Online Documentation — Resource API",
+                "locator": "The Resource API; Addresses and Identifiers",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            },
+            {
+                "doi": null,
+                "url": "https://catalogs.rism.online/",
+                "notes": "Thematic catalogues connect works to musical sources, persons and music institutions within RISM.",
+                "title": "Work catalogs in RISM Online",
+                "locator": "Introduction",
+                "citation": null,
+                "accessedOn": "2026-12-30"
+            }
+        ],
+        "website": "https://rism.online/",
+        "materials": [
+            {
+                "code": "HISTORICAL_MUSIC_NOTATION",
+                "name": "Historical music notation"
+            }
+        ],
+        "shortName": "RISM Online",
+        "startYear": 2022,
+        "assessments": [
+            {
+                "label": "research_software_development",
+                "notes": "Public gateway and machine-readable search/API access.",
+                "topic": "research_software_development",
+                "category": "activity",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=19",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Digital Center — Jahresbericht 2022",
+                        "locator": "p. 18, presentations: inauguration of RISM Online and incipit-search workshop",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": null
+            },
+            {
+                "label": "Source cataloguing",
+                "notes": "Structured catalogue and authority records are exposed by the platform; this does not assert new cataloguing by every platform developer.",
+                "topic": "CAT",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.online/docs/api/resource-api/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Online Documentation — Resource API",
+                        "locator": "The Resource API; Addresses and Identifiers",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "Incipit encoding and indexing",
+                "notes": "Machine-processable musical incipits, not complete scores.",
+                "topic": "INC",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.online/docs/api/incipit-search/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Online Documentation — Incipit search",
+                        "locator": "Plaine and Easie; search representations",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "RDF-based Linked Data",
+                "notes": "JSON-LD resource identifiers and linked authority data; scope is catalogue metadata, not semantically encoded full musical works.",
+                "topic": "RDF",
+                "category": "method",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.online/people/75095",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Online — Ferdinand Hérold authority record",
+                        "locator": "External authority; Record URI; API Viewer",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://rism.online/docs/api/resource-api/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Online Documentation — Resource API",
+                        "locator": "The Resource API; Addresses and Identifiers",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://catalogs.rism.online/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "Work catalogs in RISM Online",
+                        "locator": "Introduction",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented_use",
+                "relationship": null
+            },
+            {
+                "label": "JSON-LD",
+                "notes": "Machine-processable representation of catalogue resources.",
+                "topic": "JSON-LD",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.online/docs/api/resource-api/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Online Documentation — Resource API",
+                        "locator": "The Resource API; Addresses and Identifiers",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "Muscat",
+                "notes": "RISM Online accesses data directly from the cataloguing software.",
+                "topic": "Muscat",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=3",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Digital Center — Jahresbericht 2022, introduction",
+                        "locator": "p. 2, Einleitung",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "Plaine and Easie (PAE)",
+                "notes": "Encoding for melodic incipits.",
+                "topic": "Plaine and Easie (PAE)",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.online/docs/api/incipit-search/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Online Documentation — Incipit search",
+                        "locator": "Plaine and Easie; search representations",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "Solr",
+                "notes": "Search index used for incipit queries.",
+                "topic": "Solr",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.online/docs/api/incipit-search/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Online Documentation — Incipit search",
+                        "locator": "Plaine and Easie; search representations",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": "uses"
+            },
+            {
+                "label": "Verovio",
+                "notes": "Processes PAE for incipit search.",
+                "topic": "Verovio",
+                "category": "technology",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.online/docs/api/incipit-search/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Online Documentation — Incipit search",
+                        "locator": "Plaine and Easie; search representations",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "assessedOn": "2026-12-30",
+                "assessment": "documented",
+                "relationship": "uses"
+            }
+        ],
+        "description": "Public search and data-access platform inaugurated in 2022. It exposes RISM source and authority records through a machine-processable API and supports melodic incipit search. This record covers the platform rather than the entire RISM organisation.",
+        "disciplines": [
+            "Digital Humanities",
+            "Digital Musicology"
+        ],
+        "researchers": [
+            {
+                "name": "Andrew Hankinson",
+                "role": "co-presenter of platform inauguration and incipit search",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=19",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Digital Center — Jahresbericht 2022",
+                        "locator": "p. 18, presentations: inauguration of RISM Online and incipit-search workshop",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            },
+            {
+                "name": "Laurent Pugin",
+                "role": "co-presenter of platform inauguration and incipit search",
+                "orcid": null,
+                "website": null,
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=19",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Digital Center — Jahresbericht 2022",
+                        "locator": "p. 18, presentations: inauguration of RISM Online and incipit-search workshop",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ]
+            }
+        ],
+        "institutions": [
+            {
+                "city": "Bern",
+                "name": "RISM Digital Center",
+                "role": "platform development and maintenance",
+                "website": "https://rism.digital/",
+                "evidence": [
+                    {
+                        "doi": null,
+                        "url": "https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=19",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Digital Center — Jahresbericht 2022",
+                        "locator": "p. 18, presentations: inauguration of RISM Online and incipit-search workshop",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=3",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Digital Center — Jahresbericht 2022, introduction",
+                        "locator": "p. 2, Einleitung",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    },
+                    {
+                        "doi": null,
+                        "url": "https://rism.digital/",
+                        "role": "supports",
+                        "notes": null,
+                        "title": "RISM Digital Center — tools and services",
+                        "locator": "RISM Online; Tools and services",
+                        "citation": null,
+                        "accessedOn": "2026-12-30"
+                    }
+                ],
+                "shortName": "RISM Digital Center",
+                "countryCode": "CH"
+            }
+        ],
+        "researchFocus": "Discovery, reuse and linking of music-source catalogue records and encoded musical incipits."
     },
     {
         "id": "schlegel-correspondence",

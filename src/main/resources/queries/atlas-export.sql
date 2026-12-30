@@ -10,7 +10,11 @@ WITH approved(slug, title) AS (
         ('musikverlagsdatenbank', 'Geschmacksbildung und Verlagspolitik — Musikverlagsdatenbank'),
         ('schlegel-correspondence', 'Digitale Edition der Korrespondenz August Wilhelm Schlegels'),
         ('herrschaft-vermessen', 'Herrschaft Vermessen — Dresdner Hofdiarien'),
-        ('moravian-knowledge-network', 'Moravian Knowledge Network — Herrnhutische Wissensarchive')
+        ('moravian-knowledge-network', 'Moravian Knowledge Network — Herrnhutische Wissensarchive'),
+        ('pcp-on-web', 'PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit'),
+        ('musefrem', 'Muséfrem — Musiciens d’Église à l’époque moderne'),
+        ('rism-online', 'RISM Online'),
+        ('executable-workflows-digital-music-research', 'Executable Workflows for Digital Music Research')
 ),
 selected AS (
     SELECT a.slug, p.*
@@ -89,13 +93,22 @@ form_rules(category, topic, form, scope) AS (
         ('method', 'TEI', 'structured', 'source_content'),
         ('method', 'MEI', 'structured', 'source_content'),
         ('method', 'RDF', 'semantic', 'scope_requires_review'),
+        ('method', 'LOD', 'semantic', 'scope_requires_review'),
         ('technology', 'GND', 'semantic', 'catalogue_metadata')
 ),
 form_names(form, position) AS (
     VALUES ('digitized', 1), ('recognized', 2), ('structured', 3), ('semantic', 4)
 ),
 form_claims AS (
-    SELECT p.id AS project_id, f.form, f.scope, c.category, c.topic,
+    SELECT p.id AS project_id, f.form,
+           CASE
+               WHEN p.slug IN ('pcp-on-web', 'musefrem') AND c.topic IN ('STRUCT', 'RDF')
+                   THEN 'historical_person_data'
+               WHEN p.slug = 'rism-online' AND c.topic = 'RDF'
+                   THEN 'catalogue_metadata'
+               ELSE f.scope
+           END AS scope,
+           c.category, c.topic,
            c.claim_id, c.document,
            CASE
                WHEN c.contradicted THEN 'unassessed'
@@ -109,6 +122,12 @@ form_claims AS (
                    THEN 'in_progress'
                -- A new RDF record needs a scope review; do not infer that
                -- semantic links describe the contents of a historical source.
+               WHEN p.slug IN ('pcp-on-web', 'rism-online') AND c.topic = 'RDF'
+                    AND c.assessment = 'documented_use' AND c.supported
+                   THEN 'documented'
+               WHEN p.slug = 'executable-workflows-digital-music-research'
+                    AND c.topic = 'LOD' AND c.assessment = 'planned_use' AND c.supported
+                   THEN 'planned'
                WHEN f.scope = 'scope_requires_review' THEN 'unassessed'
                WHEN c.assessment IN ('documented_use', 'documented') AND c.supported
                    THEN 'documented'
@@ -127,6 +146,16 @@ form_claims AS (
                WHEN p.slug = 'herrschaft-vermessen' AND f.form = 'digitized'
                     AND c.topic = 'image_digitization'
                    THEN 'Source images for 20 pages of the 1673 diary are documented; scans were supplied by SLUB. This does not establish full-corpus digitization or new scanning by the research project.'
+               WHEN p.slug = 'pcp-on-web' AND c.topic IN ('STRUCT', 'RDF')
+                   THEN 'Structured historical career data from existing professor catalogues; semantic links do not establish original manuscript digitization or transcription.'
+               WHEN p.slug = 'musefrem' AND c.topic = 'STRUCT'
+                   THEN 'Reconstructed biographies from archival records; transcription is described, but automatic recognition and image digitization are not established.'
+               WHEN p.slug = 'rism-online' AND c.topic = 'RDF'
+                   THEN 'Linked catalogue and authority metadata, not semantically encoded full musical works.'
+               WHEN p.slug = 'rism-online' AND c.topic = 'INC'
+                   THEN 'Encoded melodic incipits only, not full scores or OMR output.'
+               WHEN p.slug = 'executable-workflows-digital-music-research' AND c.topic = 'LOD'
+                   THEN 'The project plan describes linked music data annotation; finished components and concrete RDF implementation are not established.'
                ELSE NULL
            END AS scope_note
     FROM selected p JOIN claim_documents c ON c.project_id = p.id

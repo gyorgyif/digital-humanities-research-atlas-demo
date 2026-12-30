@@ -1,6 +1,6 @@
 # Forschungsatlas Digital Musicology
 
-Stand: 27. Dezember 2026 · öffentliche, kuratierte Arbeitsfassung
+Stand: 30. Dezember 2026 · öffentliche, kuratierte Arbeitsfassung
 
 ## Ziel und Dokumentationsstatus
 
@@ -11,7 +11,7 @@ Schwerpunkte sind historische Musiktraktate und Noten, digitale Editionen,
 Musikbibliotheken, Forschung an Notationsrepräsentationen und
 computergestützte musikwissenschaftliche Methoden.
 
-Die Tabellen enthalten **86 Recherchekandidaten** (Projekte, Institutionen,
+Die Tabellen enthalten **88 Recherchekandidaten** (Projekte, Institutionen,
 Sammlungen, Forschungsinfrastrukturen und Standards; keine Anzahl unabhängiger,
 vollständig geprüfter Projekte). Arbeitsnotizen zum Gegenstand, Methoden und
 Namensstichworte sind bewusst als **Prüfaufträge** für die Quellenrecherche
@@ -21,11 +21,9 @@ Rechercheeinstiege aus der bisherigen Bestandsaufnahme, nicht Einzelbelege
 für jede Tabellenzelle. Ein fehlender Link bedeutet, dass ein präziser
 Originalbeleg noch zu ergänzen ist.
 
-Zwei Pilotprojekte sind bereits mit Quellenangaben in der Software erfasst:
-[scriptott](../data/projects/scriptott.yaml) und
-[Schrank II](../data/projects/schrank-ii.yaml).
-Nur Aussagen in deren überprüften Projektumfang gehen in die gegenwärtige
-SQL-Demo ein. Die Länderabschnitte dienen der Organisation der Recherche,
+Zwölf Pilotprojekte sind inzwischen mit Quellenangaben in der Software erfasst.
+Nur die überprüften Aussagen in den [Projektbelegen](../data/projects/) gehen in
+die SQL-Demo ein. Die Länderabschnitte dienen der Organisation der Recherche,
 nicht der endgültigen Zuordnung multinationaler Projekte.
 
 Die [methodische Klassifikation](03-forschungsdesign.md) unterscheidet
@@ -96,7 +94,7 @@ automatische Erkennung noch maschinenlesbare Quelleninhalte.
 |---|---|---|---|
 | Centre de musique baroque de Versailles, [PHILIDOR](https://philidor.cmbv.fr/) | Französische Musik und Theater des 17./18. Jh. | DB, BIB, teilweise digitale Quellen | Forschungsgruppe CMBV |
 | Versailles, Musiciens à Rome 1570–1750 | Historische Musikerbiografien | Prosopografie, DB | Jean Lionnet und weitere Forscher |
-| Muséfrem | Französische Kirchenmusiker um 1790 | DB, Prosopografie, archivalische Quellen | Bernard Dompnier und Forschungsgruppe |
+| [Muséfrem](https://philidor.cmbv.fr/musefrem) | Französische Kirchenmusiker um 1790 | DB, Prosopografie, archivalische Quellen | Bernard Dompnier und Forschungsgruppe |
 | Versailles, Bibliografische Datenbank | Neuere Forschung zur französischen Barockmusik | BIB, strukturierte Literaturdaten | CMBV |
 | Tours, [RicercarDataLab](https://ricercardatalab.cesr.univ-tours.fr/en/) | Renaissance, historische Musikquellen und Personen | DB, teilweise Notenkodierung, CA | Philippe Vendrix, David Fiala |
 | Tours, Prosopografie der Renaissancemusiker | Musikerbiografien, Institutionen, Karrieren | DB, historische Beziehungen | David Fiala |
@@ -121,6 +119,7 @@ automatische Erkennung noch maschinenlesbare Quelleninhalte.
 | Würzburg, Corpus Monodicum | Mittelalterliche einstimmige Musik | Musikalische Transkription, digitale Edition | Konstantin Voigt und weitere Forscher |
 | Hochschule Niederrhein, iPattern | Automatische Erkennung historischer Lautentabulaturen | Mustererkennung | Technisches Forschungsteam, Tim Crawford als Kooperationspartner |
 | Gesellschaft für Musikforschung | Digitale Musikwissenschaft | Wissenschaftlicher Austausch | Fachgruppe seit 2017 |
+| [PCP-on-Web](https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen) | Professorale Karrieremuster der Frühen Neuzeit | RDF, SPARQL, Prosopografie | Thomas Riechert, Jennifer Blanke, HTWK Leipzig und HAB |
 
 ## Österreich
 
@@ -131,6 +130,7 @@ automatische Erkennung noch maschinenlesbare Quelleninhalte.
 | Wien, E-LAUTE | Deutsche Lautentabulaturen 1450–1550 | TEI, MEI, LOD, MN, OMR | Marc Lewon, internationale Forschungsgruppe |
 | Graz, Tartinians in Europe | Schüler Tartinis und europäische Musikernetzwerke | DB, DE, Prosopografie | Agnese Pavanello und internationale Forschungsgruppe |
 | Österreichische Akademie der Wissenschaften | Historische Musikeditionen | TEI, MEI, Edirom | Forschungsgruppe ACDH |
+| [Executable Workflows for Digital Music Research](https://www.mdw.ac.at/iwk/?PageId=211) | Wiederverwendbare Software für digitale Musikforschung (2026–2028 geplant) | Linked Data, JavaScript, GitHub (geplante Komponenten) | David Morrison-Weigl, mdw |
 
 ## Schweden
 
@@ -183,7 +183,7 @@ automatische Erkennung noch maschinenlesbare Quelleninhalte.
 | [Tartinians in Europe](https://tartinians.uni-graz.at/en/) | Ab 2025; historische Musiker des 18. Jh. | DB, DE, Prosopografie, historische Netzwerke | Agnese Pavanello, Rolf Wissmann, Cristina Cassia, Giulia Manfredini |
 | Schola, wissenschaftliche Publikationen | Forschung seit 1933 | Ausgewählte digitale Publikationen | Gesamte Forschungsabteilung |
 | Schola, Diplom- und Masterarbeiten | Neuere Forschung | Ausgewählte Arbeiten online | Ehemalige und heutige Studenten |
-| Bern, RISM Digital Center | Internationale historische Musikquellen | DB, MEI, MARCXML, JSON-LD, Verovio, Solr, musikalische Incipits | Laurent Pugin, Rodolfo Zitellini, Andrew Hankinson, Cédric Güggi |
+| Bern, RISM Digital Center: [RISM Online](https://rism.online/) | Internationale historische Musikquellen und Normdaten | DB, Muscat, JSON-LD, Plaine and Easie (PAE), Verovio, Solr, musikalische Incipits | Laurent Pugin, Andrew Hankinson |
 
 
 ## Weitere Recherchebereiche: wissenschaftliche Literatur

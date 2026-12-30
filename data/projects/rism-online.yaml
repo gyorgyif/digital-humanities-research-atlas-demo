@@ -1,0 +1,281 @@
+# Source-reviewed project record; SQL seed generated from the same data.
+schema_version: '0.2'
+id: rism-online
+project:
+  title: RISM Online
+  short_name: RISM Online
+  start_year: 2022
+  end_year: null
+  status: ongoing
+  website: https://rism.online/
+  description: Public search and data-access platform inaugurated in 2022. It exposes RISM source and
+    authority records through a machine-processable API and supports melodic incipit search. This record
+    covers the platform rather than the entire RISM organisation.
+  research_focus: Discovery, reuse and linking of music-source catalogue records and encoded musical incipits.
+  evidence:
+  - source: REPORT
+    passage: review
+  - source: RESOURCE
+    passage: review
+  - source: INCIPIT
+    passage: review
+  - source: LINKS
+    passage: review
+  - source: CATALOGS
+    passage: review
+  - source: LAUNCH
+    passage: review
+  - source: CENTRE
+    passage: review
+institutions:
+- name: RISM Digital Center
+  short_name: RISM Digital Center
+  institution_type: research infrastructure
+  city: Bern
+  country_code: CH
+  website: https://rism.digital/
+  role: platform development and maintenance
+  evidence:
+  - source: REPORT
+    passage: review
+    role: supports
+  - source: CENTRE
+    passage: review
+    role: supports
+  - source: LAUNCH
+    passage: review
+    role: supports
+  id: rism-digital-center
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - &id001
+    source: REPORT
+    passage: review
+- name: Digital Musicology
+  classification: atlas_classification
+  evidence:
+  - *id001
+material_types:
+- code: HISTORICAL_MUSIC_NOTATION
+  evidence:
+  - source: INCIPIT
+    passage: review
+    role: supports
+methods:
+- code: CAT
+  assessment: documented_use
+  assessed_on: '2026-12-30'
+  is_research_focus: true
+  notes: Structured catalogue and authority records are exposed by the platform; this does not assert
+    new cataloguing by every platform developer.
+  evidence:
+  - source: RESOURCE
+    passage: review
+    role: supports
+- code: INC
+  assessment: documented_use
+  assessed_on: '2026-12-30'
+  is_research_focus: true
+  notes: Machine-processable musical incipits, not complete scores.
+  evidence:
+  - source: INCIPIT
+    passage: review
+    role: supports
+- code: RDF
+  assessment: documented_use
+  assessed_on: '2026-12-30'
+  is_research_focus: true
+  notes: JSON-LD resource identifiers and linked authority data; scope is catalogue metadata, not semantically
+    encoded full musical works.
+  evidence:
+  - source: RESOURCE
+    passage: review
+    role: supports
+  - source: LINKS
+    passage: review
+    role: supports
+  - source: CATALOGS
+    passage: review
+    role: supports
+technologies:
+- name: JSON-LD
+  type: data_format
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Machine-processable representation of catalogue resources.
+  evidence:
+  - source: RESOURCE
+    passage: review
+    role: supports
+- name: Plaine and Easie (PAE)
+  type: data_format
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Encoding for melodic incipits.
+  evidence:
+  - source: INCIPIT
+    passage: review
+    role: supports
+- name: Verovio
+  type: software
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Processes PAE for incipit search.
+  evidence:
+  - source: INCIPIT
+    passage: review
+    role: supports
+- name: Solr
+  type: search_engine
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Search index used for incipit queries.
+  evidence:
+  - source: INCIPIT
+    passage: review
+    role: supports
+- name: Muscat
+  type: software
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: RISM Online accesses data directly from the cataloguing software.
+  evidence:
+  - source: LAUNCH
+    passage: review
+    role: supports
+activities:
+- activity: research_software_development
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Public gateway and machine-readable search/API access.
+  evidence:
+  - source: REPORT
+    passage: review
+    role: supports
+researchers:
+- full_name: Laurent Pugin
+  role: co-presenter of platform inauguration and incipit search
+  evidence:
+  - source: REPORT
+    passage: review
+    role: supports
+- full_name: Andrew Hankinson
+  role: co-presenter of platform inauguration and incipit search
+  evidence:
+  - source: REPORT
+    passage: review
+    role: supports
+scope_limits:
+- statement: Incipits are selected musical excerpts; not full scores or OMR output.
+  evidence:
+  - source: INCIPIT
+    passage: review
+    role: supports
+- statement: Semantic linking concerns source and authority metadata, not all source contents.
+  evidence:
+  - source: LINKS
+    passage: review
+    role: supports
+sources:
+  REPORT:
+    title: RISM Digital Center — Jahresbericht 2022
+    type: report
+    url: https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=19
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: 'p. 18, presentations: inauguration of RISM Online and incipit-search workshop'
+        summary: Andrew Hankinson and Laurent Pugin jointly presented the new RISM Online gateway at IAML
+          in July 2022 and an incipit-search workshop in September.
+  RESOURCE:
+    title: RISM Online Documentation — Resource API
+    type: project_website
+    url: https://rism.online/docs/api/resource-api/
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: The Resource API; Addresses and Identifiers
+        summary: Public source and authority records have machine-processable JSON-LD representations
+          and stable resource identifiers.
+  INCIPIT:
+    title: RISM Online Documentation — Incipit search
+    type: project_website
+    url: https://rism.online/docs/api/incipit-search/
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Plaine and Easie; search representations
+        summary: The search API uses PAE notation for musical opening phrases, Verovio processing and
+          a Solr index; not all catalogue incipits have music notation.
+  LINKS:
+    title: RISM Online — Ferdinand Hérold authority record
+    type: project_website
+    url: https://rism.online/people/75095
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: External authority; Record URI; API Viewer
+        summary: Example of a person record with an external authority link, stable URI and JSON-LD API
+          access.
+  CATALOGS:
+    title: Work catalogs in RISM Online
+    type: project_website
+    url: https://catalogs.rism.online/
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Introduction
+        summary: Thematic catalogues connect works to musical sources, persons and music institutions
+          within RISM.
+  LAUNCH:
+    title: RISM Digital Center — Jahresbericht 2022, introduction
+    type: report
+    url: https://rism.digital/resources/Jahresbericht-2022-d-web.pdf#page=3
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: p. 2, Einleitung
+        summary: The report confirms the July 2022 launch, direct connection to Muscat cataloguing software
+          and API access for other projects.
+  CENTRE:
+    title: RISM Digital Center — tools and services
+    type: institution_website
+    url: https://rism.digital/
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: RISM Online; Tools and services
+        summary: RISM Digital provides RISM Online and develops tools and services for the community.
+project_sources:
+- source: REPORT
+  locator: 'p. 18, presentations: inauguration of RISM Online and incipit-search workshop'
+  notes: Andrew Hankinson and Laurent Pugin jointly presented the new RISM Online gateway at IAML in July
+    2022 and an incipit-search workshop in September.
+- source: RESOURCE
+  locator: The Resource API; Addresses and Identifiers
+  notes: Public source and authority records have machine-processable JSON-LD representations and stable
+    resource identifiers.
+- source: INCIPIT
+  locator: Plaine and Easie; search representations
+  notes: The search API uses PAE notation for musical opening phrases, Verovio processing and a Solr index;
+    not all catalogue incipits have music notation.
+- source: LINKS
+  locator: External authority; Record URI; API Viewer
+  notes: Example of a person record with an external authority link, stable URI and JSON-LD API access.
+- source: CATALOGS
+  locator: Introduction
+  notes: Thematic catalogues connect works to musical sources, persons and music institutions within RISM.
+- source: LAUNCH
+  locator: p. 2, Einleitung
+  notes: The report confirms the July 2022 launch, direct connection to Muscat cataloguing software and
+    API access for other projects.
+- source: CENTRE
+  locator: RISM Online; Tools and services
+  notes: RISM Digital provides RISM Online and develops tools and services for the community.

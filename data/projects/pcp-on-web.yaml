@@ -1,0 +1,212 @@
+# Source-reviewed project record; SQL seed generated from the same data.
+schema_version: '0.2'
+id: pcp-on-web
+project:
+  title: PCP-on-Web — Professorale Karrieremuster der Frühen Neuzeit
+  short_name: PCP-on-Web
+  start_year: 2017
+  end_year: null
+  status: unknown
+  website: https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen
+  description: Historical professor catalogues are mapped to a shared research ontology to compare academic
+    careers. DFG funding is documented for 2017–2020; a later ontology release is documented in 2021.
+    An overall project end date has not been verified.
+  research_focus: Prosopography, career stages and relationships between early modern universities.
+  evidence:
+  - &id001
+    source: DEMO
+    passage: review
+  - source: CHAPTER
+    passage: review
+  - source: FUNDING
+    passage: review
+  - source: HTWK
+    passage: review
+institutions:
+- name: Hochschule für Technik, Wirtschaft und Kultur Leipzig
+  short_name: HTWK Leipzig
+  institution_type: university
+  city: Leipzig
+  country_code: DE
+  website: https://www.htwk-leipzig.de/
+  role: project partner
+  evidence:
+  - source: DEMO
+    passage: review
+    role: supports
+  id: htwk-leipzig
+- name: Herzog August Bibliothek Wolfenbüttel
+  short_name: HAB
+  institution_type: research library
+  city: Wolfenbüttel
+  country_code: DE
+  website: https://www.hab.de/
+  role: project partner
+  evidence:
+  - source: DEMO
+    passage: review
+    role: supports
+  id: hab-wolfenbuettel
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - *id001
+material_types:
+- code: HISTORICAL_PERSON_RECORD
+  evidence:
+  - source: CHAPTER
+    passage: review
+    role: supports
+methods:
+- code: STRUCT
+  assessment: documented_use
+  assessed_on: '2026-12-30'
+  is_research_focus: true
+  notes: Harmonisation of structured biographical data from existing professor catalogues; not new manuscript
+    transcription.
+  evidence:
+  - source: CHAPTER
+    passage: review
+    role: supports
+- code: RDF
+  assessment: documented_use
+  assessed_on: '2026-12-30'
+  is_research_focus: true
+  notes: Shared research ontology connects people, career stages, universities, time and place using RDF-based
+    data.
+  evidence:
+  - source: CHAPTER
+    passage: review
+    role: supports
+technologies:
+- name: RDF
+  type: data_standard
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Data model for semantic professor catalogues.
+  evidence:
+  - source: CHAPTER
+    passage: review
+    role: supports
+- name: SPARQL
+  type: data_standard
+  relationship: uses
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Query language used by the public demonstrator.
+  evidence:
+  - source: DEMO
+    passage: review
+    role: supports
+activities:
+- activity: digital_scholarly_processing
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Historical career data are brought into a common data model.
+  evidence:
+  - source: HTWK
+    passage: review
+    role: supports
+- activity: research_software_development
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Demonstrator and algorithms supporting distributed history databases.
+  evidence:
+  - source: HTWK
+    passage: review
+    role: supports
+researchers:
+- full_name: Thomas Riechert
+  role: ontology co-author
+  evidence:
+  - source: CHAPTER
+    passage: review
+    role: supports
+- full_name: Jennifer Blanke
+  role: ontology co-author
+  evidence:
+  - source: CHAPTER
+    passage: review
+    role: supports
+- full_name: Thomas Riechert
+  role: project contact
+  evidence:
+  - source: DEMO
+    passage: review
+    role: supports
+- full_name: Jennifer Blanke
+  role: project contact
+  evidence:
+  - source: DEMO
+    passage: review
+    role: supports
+scope_limits:
+- statement: Integration of existing catalogue information, not evidence of digitizing originals or automatic
+    text recognition.
+  evidence:
+  - source: CHAPTER
+    passage: review
+    role: supports
+- statement: The 2017–2020 period is funding, not proof of the final project end.
+  evidence:
+  - source: FUNDING
+    passage: review
+    role: supports
+sources:
+  DEMO:
+    title: PCP-on-Web — demonstration of project results
+    type: project_website
+    url: https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Anfragen; Kontakt
+        summary: The HTWK Leipzig and Herzog August Bibliothek demonstrator provides SPARQL queries against
+          the research ontology and names the project contacts.
+  CHAPTER:
+    title: Professorale Karrieremuster der Frühen Neuzeit im Semantic Web der digitalen Gegenwart
+    type: book_chapter
+    url: https://oa-hochschulverlag.htwk-leipzig.de/fileadmin/portal/m_oa_hochschulverlag/Katalog/Riechert/Professorale_Karrieremuster_Kapitel_1.pdf#page=6
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: p. 8, ontology discussion and footnote 20
+        summary: The shared ontology maps semantic professor catalogues; person roles, career stages,
+          institutions, times and places can be related. The cited ontology release is 2021-07-02.
+  FUNDING:
+    title: AKSW — Thomas Riechert research profile
+    type: institution_website
+    url: https://aksw.github.io/ThomasRiechert
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Research profile, PCP funding paragraph
+        summary: The profile gives the DFG funding period as 2017–2020.
+  HTWK:
+    title: HTWK Leipzig — Digitale Archive durchforsten
+    type: institution_website
+    url: https://www.htwk-leipzig.de/hochschule/aktuelles/newsdetail/artikel/digitale-archive-durchforsten
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Verknüpfte Datenbanken frei zugänglich
+        summary: The university describes linked professor catalogue models and published algorithms for
+          research on historical databases.
+project_sources:
+- source: DEMO
+  locator: Anfragen; Kontakt
+  notes: The HTWK Leipzig and Herzog August Bibliothek demonstrator provides SPARQL queries against the
+    research ontology and names the project contacts.
+- source: CHAPTER
+  locator: p. 8, ontology discussion and footnote 20
+  notes: The shared ontology maps semantic professor catalogues; person roles, career stages, institutions,
+    times and places can be related. The cited ontology release is 2021-07-02.
+- source: FUNDING
+  locator: Research profile, PCP funding paragraph
+  notes: The profile gives the DFG funding period as 2017–2020.
+- source: HTWK
+  locator: Verknüpfte Datenbanken frei zugänglich
+  notes: The university describes linked professor catalogue models and published algorithms for research
+    on historical databases.

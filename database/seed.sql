@@ -182,3 +182,6 @@ $seed$;
 
 -- Additional source-reviewed SLUB project records.
 \ir seed-slub.sql
+
+-- Four internationally reviewed projects.
+\ir seed-international.sql

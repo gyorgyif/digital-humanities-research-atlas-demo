@@ -1,6 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { Research } from './Research';
+import { Research } from './ResearchPage';
 import './styles.css';
 import './research.css';
 

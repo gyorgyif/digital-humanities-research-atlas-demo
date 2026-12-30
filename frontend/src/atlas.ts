@@ -38,6 +38,7 @@ export const SCOPE_LABEL: Record<string, string> = {
   source_content: 'Quelleninhalt',
   source_excerpts: 'Quellenausschnitte',
   catalogue_metadata: 'Katalogmetadaten',
+  historical_person_data: 'Historische Personen- und Karrieredaten',
   scope_requires_review: 'Geltungsbereich zu prüfen',
 };
 

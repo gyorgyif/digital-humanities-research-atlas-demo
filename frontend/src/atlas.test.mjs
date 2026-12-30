@@ -72,3 +72,43 @@ test('external links allow HTTP(S) only', () => {
   assert.equal(safeUrl(null), undefined);
   assert.equal(safeUrl('https://example.org/'), 'https://example.org/');
 });
+
+test('international dossiers retain evidence, scope, countries and planned status', () => {
+  const cases = [
+    ['pcp-on-web', 'DE', 'documented', 'documented'],
+    ['musefrem', 'FR', 'documented', 'unassessed'],
+    ['rism-online', 'CH', 'documented', 'documented'],
+    ['executable-workflows-digital-music-research', 'AT', 'unassessed', 'planned'],
+  ];
+  assert.ok(projects.length >= 12);
+  for (const [id, country, structured, semantic] of cases) {
+    const p = projects.find(p => p.id === id);
+    assert.ok(p, id);
+    assert.ok(countriesOf(p).includes(country), id);
+    assert.equal(formOf(p, 'structured').status, structured, id);
+    assert.equal(formOf(p, 'semantic').status, semantic, id);
+    assert.equal(formOf(p, 'recognized').status, 'unassessed', id);
+    assert.equal(formOf(p, 'digitized').status, 'unassessed', id);
+    assert.ok(p.sources.length >= 2, id);
+    assert.ok(p.institutions.every(i => i.evidence.some(e => e.role === 'supports')), id);
+    assert.ok(p.researchers.every(r => r.evidence.some(e => e.role === 'supports')), id);
+    assert.ok(p.assessments.every(a => a.evidence.some(e => e.role === 'supports' && e.url && e.locator)), id);
+  }
+  const pcp = projects.find(p => p.id === 'pcp-on-web');
+  assert.equal(pcp.endYear, null);
+  assert.ok(pcp.researchers.some(r => r.name === 'Thomas Riechert'));
+  assert.ok(formOf(pcp, 'semantic').claims.some(c => c.topic === 'RDF' && c.scope === 'historical_person_data'));
+  const rism = projects.find(p => p.id === 'rism-online');
+  assert.ok(rism.researchers.some(r => r.name === 'Laurent Pugin'));
+  assert.ok(formOf(rism, 'semantic').claims.some(c => c.topic === 'RDF' && c.scope === 'catalogue_metadata'));
+  assert.ok(formOf(rism, 'structured').claims.some(c => c.topic === 'INC' && c.scope === 'source_excerpts'));
+  const musefrem = projects.find(p => p.id === 'musefrem');
+  assert.equal(musefrem.startYear, 2002);
+  assert.equal(musefrem.endYear, null);
+  const vienna = projects.find(p => p.id === 'executable-workflows-digital-music-research');
+  assert.equal(vienna.startYear, 2026);
+  assert.equal(vienna.endYear, 2028);
+  assert.ok(vienna.researchers.some(r => r.name === 'David Morrison-Weigl' && r.role === 'project lead'));
+  assert.ok(vienna.assessments.every(a => ['planned_use', 'planned'].includes(a.assessment)));
+  assert.match(formOf(vienna, 'semantic').claims[0].scopeNote, /finished components.*not established/);
+});

@@ -1,0 +1,198 @@
+# Source-reviewed project record; SQL seed generated from the same data.
+schema_version: '0.2'
+id: musefrem
+project:
+  title: Muséfrem — Musiciens d’Église à l’époque moderne
+  short_name: Muséfrem
+  start_year: 2002
+  end_year: null
+  status: ongoing
+  website: https://philidor.cmbv.fr/musefrem
+  description: Prosopographical database of French church musicians around 1790, reconstructed from petitions
+    and complementary archival records. The enquiry began with a meeting in 2002; the first database entry
+    dates from 2003. ANR funding ran from 2009 to 2013. The CHEC initiated the project with CMBV support;
+    continuing editorial publication is documented.
+  research_focus: Musicians, careers and institutions of church music in France at the end of the Ancien
+    Régime.
+  evidence:
+  - source: CMBV
+    passage: review
+  - source: UPDATE
+    passage: review
+  - source: HISTORY
+    passage: review
+  - source: PARTNERS
+    passage: review
+institutions:
+- name: Centre de musique baroque de Versailles
+  short_name: CMBV
+  institution_type: research centre
+  city: Versailles
+  country_code: FR
+  website: https://cmbv.fr/
+  role: publication and technical partner
+  evidence:
+  - source: CMBV
+    passage: review
+    role: supports
+  - source: HISTORY
+    passage: review
+    role: supports
+  id: cmbv
+- name: Centre d’Histoire Espaces et Cultures
+  short_name: CHEC
+  institution_type: research centre
+  city: Clermont-Ferrand
+  country_code: FR
+  website: https://philidor.cmbv.fr/musefrem
+  role: initiating research centre
+  evidence:
+  - source: PARTNERS
+    passage: review
+    role: supports
+  id: chec-clermont-ferrand
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - &id001
+    source: CMBV
+    passage: review
+- name: Digital Musicology
+  classification: atlas_classification
+  evidence:
+  - *id001
+material_types:
+- code: HISTORICAL_PERSON_RECORD
+  evidence:
+  - source: CMBV
+    passage: review
+    role: supports
+methods:
+- code: STRUCT
+  assessment: documented_use
+  assessed_on: '2026-12-30'
+  is_research_focus: true
+  notes: Structured prosopographical biographies reconstructed from historical records; transcription
+    is described, but no automatic recognition method is established.
+  evidence:
+  - source: CMBV
+    passage: review
+    role: supports
+technologies: []
+activities:
+- activity: digital_scholarly_processing
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Archival transcription and reconstruction of biographical records published in a searchable database.
+  evidence:
+  - source: CMBV
+    passage: review
+    role: supports
+- activity: research_software_development
+  assessment: documented
+  assessed_on: '2026-12-30'
+  notes: Database tool development accompanied archival research at CMBV from 2004 to 2008; no specific
+    database engine is named.
+  evidence:
+  - source: HISTORY
+    passage: review
+    role: supports
+researchers:
+- full_name: Bernard Dompnier
+  role: scientific and editorial committee member
+  evidence:
+  - source: CMBV
+    passage: review
+    role: supports
+- full_name: Youri Carbonnier
+  role: scientific and editorial committee member
+  evidence:
+  - source: CMBV
+    passage: review
+    role: supports
+- full_name: Jérémy Crublet
+  role: database development, 2004–2008
+  evidence:
+  - source: HISTORY
+    passage: review
+    role: supports
+- full_name: Benoît Michel
+  role: database development, 2004–2008
+  evidence:
+  - source: HISTORY
+    passage: review
+    role: supports
+scope_limits:
+- statement: No evidence in the reviewed sources for OCR/HTR, image scanning, or RDF; the database technology
+    has not been established.
+  evidence:
+  - source: CMBV
+    passage: review
+    role: supports
+- statement: 1790 is the historical subject, not a project start date. The enquiry began in 2002; the
+    first record was entered in 2003.
+  evidence:
+  - source: HISTORY
+    passage: review
+    role: supports
+sources:
+  CMBV:
+    title: CMBV — Muséfrem, 17e mise en ligne
+    type: institution_website
+    url: https://cmbv.fr/fr/actualites/musefrem-17e-mise-en-ligne-dans-la-base-de-donnees-des-musiciens-d-eglise-en-1790
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Project description; Comité scientifique and Comité éditorial
+        summary: The CMBV describes reconstructed biographies, departmental studies and transcription
+          of petitions after institutional suppression in 1790, and identifies the consortium committees.
+  UPDATE:
+    title: CMBV — Muséfrem, two new departments
+    type: institution_website
+    url: https://cmbv.fr/fr/musefrem-deux-nouveaux-departements-ajoutes-la-base-de-donnees-des-musiciens-d-eglise-l-epoque-moderne
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Opening paragraph; database description
+        summary: The eighteenth release adds biographies from Alpes-Maritimes and Somme and updates previous
+          departmental records.
+  HISTORY:
+    title: PHILIDOR — Histoire de l’enquête Muséfrem
+    type: project_website
+    url: https://philidor.cmbv.fr/Publications/Bases-prosopographiques/MUSEFREM-Base-de-donnees-prosopographique-des-musiciens-d-Eglise-en-1790/Histoire-de-l-enquete-Musefrem
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Plus de dix ans d’enquête de terrain; 2002–2003; 2004–2008; 2009–2013; depuis 2013
+        summary: The initiative held its inaugural meeting on 11 January 2002, entered its first database
+          notice in March 2003, developed the database with CMBV technical staff from 2004 to 2008, received
+          ANR funding in 2009–2013 and continued analysis and publication.
+  PARTNERS:
+    title: PHILIDOR — Les partenaires scientifiques
+    type: project_website
+    url: https://philidor.cmbv.fr/Publications/Bases-prosopographiques/MUSEFREM-Base-de-donnees-prosopographique-des-musiciens-d-Eglise-en-1790/Les-partenaires-scientifiques
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Les partenaires scientifiques du programme de recherche Muséfrem
+        summary: CHEC initiated the project with CMBV support. Continuing partners include CHEC and CMBV,
+          among others.
+project_sources:
+- source: CMBV
+  locator: Project description; Comité scientifique and Comité éditorial
+  notes: The CMBV describes reconstructed biographies, departmental studies and transcription of petitions
+    after institutional suppression in 1790, and identifies the consortium committees.
+- source: UPDATE
+  locator: Opening paragraph; database description
+  notes: The eighteenth release adds biographies from Alpes-Maritimes and Somme and updates previous departmental
+    records.
+- source: HISTORY
+  locator: Plus de dix ans d’enquête de terrain; 2002–2003; 2004–2008; 2009–2013; depuis 2013
+  notes: The initiative held its inaugural meeting on 11 January 2002, entered its first database notice
+    in March 2003, developed the database with CMBV technical staff from 2004 to 2008, received ANR funding
+    in 2009–2013 and continued analysis and publication.
+- source: PARTNERS
+  locator: Les partenaires scientifiques du programme de recherche Muséfrem
+  notes: CHEC initiated the project with CMBV support. Continuing partners include CHEC and CMBV, among
+    others.

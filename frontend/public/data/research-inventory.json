@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-27",
+  "asOf": "2026-12-30",
   "groups": [
     {
       "id": "us-ca",
@@ -593,7 +593,9 @@
         "catalog",
         "network"
       ],
-      "keywords": "Datenbank, Prosopografie, archivalische Quellen"
+      "keywords": "Datenbank, Prosopografie, archivalische Quellen",
+      "url": "https://philidor.cmbv.fr/musefrem",
+      "atlasId": "musefrem"
     },
     {
       "id": "fr-versailles-bibliografische-datenbank",
@@ -816,6 +818,23 @@
       "keywords": "Wissenschaftlicher Austausch"
     },
     {
+      "id": "de-pcp-on-web",
+      "group": "de",
+      "title": "PCP-on-Web",
+      "topic": "Professorale Karrieremuster der Frühen Neuzeit",
+      "methods": [
+        "catalog",
+        "network"
+      ],
+      "technologies": [
+        "RDF",
+        "SPARQL"
+      ],
+      "keywords": "Prosopografie, historische Karriere- und Personendaten",
+      "url": "https://pcp-on-web.htwk-leipzig.de/project/showroom/?p=anfragen",
+      "atlasId": "pcp-on-web"
+    },
+    {
       "id": "at-mozarteum-salzburg-digitale-mozart-edition",
       "group": "at",
       "title": "Mozarteum Salzburg, Digitale Mozart-Edition",
@@ -885,6 +904,23 @@
         "MEI",
         "Edirom"
       ]
+    },
+    {
+      "id": "at-executable-workflows",
+      "group": "at",
+      "title": "Executable Workflows for Digital Music Research",
+      "topic": "Wiederverwendbare Software für digitale Musikforschung (2026–2028 geplant)",
+      "methods": [
+        "software",
+        "network"
+      ],
+      "technologies": [
+        "JavaScript",
+        "GitHub"
+      ],
+      "keywords": "Linked Data, geplante Komponenten",
+      "url": "https://www.mdw.ac.at/iwk/?PageId=211",
+      "atlasId": "executable-workflows-digital-music-research"
     },
     {
       "id": "se-uppsala-eastman-school-of-music-dueben-collection-database",
@@ -1143,20 +1179,23 @@
     {
       "id": "ch-bern-rism-digital-center",
       "group": "ch",
-      "title": "Bern, RISM Digital Center",
-      "topic": "Internationale historische Musikquellen",
+      "title": "Bern, RISM Digital Center: RISM Online",
+      "topic": "Internationale historische Musikquellen und Normdaten",
       "methods": [
         "catalog",
-        "notation"
+        "notation",
+        "network"
       ],
       "technologies": [
-        "MEI",
-        "MARCXML",
+        "Muscat",
         "JSON-LD",
+        "Plaine and Easie (PAE)",
         "Verovio",
         "Solr"
       ],
-      "keywords": "Datenbank, musikalische Incipits"
+      "keywords": "Datenbank, musikalische Incipits, verknüpfte Katalogmetadaten",
+      "url": "https://rism.online/",
+      "atlasId": "rism-online"
     },
     {
       "id": "tr-scriptott",

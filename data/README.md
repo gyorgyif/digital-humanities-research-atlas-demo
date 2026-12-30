@@ -1,6 +1,6 @@
 # Research records (YAML draft format)
 
-One file per research project. These eight pilot records mirror the relational demo data in `database/seed.sql`, `database/seed-reference-data.sql` and `database/seed-slub.sql`.
+One file per research project. These twelve pilot records mirror the relational demo data in `database/seed.sql`, `database/seed-reference-data.sql`, `database/seed-slub.sql` and `database/seed-international.sql`.
 The YAML files include additional source locators and scope notes for review.
 They are **not yet imported automatically**. SQL remains the executable seed
 for the current application.

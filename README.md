@@ -3,7 +3,7 @@
 **Digital Musicology · Historical Sources · Research Software Engineering**
 
 **[Öffentliche, interaktive Demo öffnen](https://gyorgyif.github.io/digital-humanities-research-atlas-demo/)**
-· **[Internationale Recherche: 116 Einträge nach Ländern](https://gyorgyif.github.io/digital-humanities-research-atlas-demo/recherche.html)**
+· **[Internationale Recherche: 118 Einträge nach Ländern](https://gyorgyif.github.io/digital-humanities-research-atlas-demo/recherche.html)**
 
 Musik ist der fachliche Schwerpunkt; vergleichbare Methoden und Technologien aus anderen geisteswissenschaftlichen Disziplinen gehören ausdrücklich zum Atlas.
 
@@ -19,7 +19,7 @@ und Hochschullehre. Die Software soll eine wachsende, quellenkritische
 Bestandsaufnahme systematisch durchsuchbar machen.
 
 **Status:** lauffähiger, lesender Java/PostgreSQL-Prototyp mit öffentlicher React/TypeScript-Demo und automatischer Veröffentlichung über GitHub Actions (28. Dezember 2026).
-Die Rechercheinventare führen 116 Recherchekandidaten (Einträge inklusive möglicher Überschneidungen). Die Recherche ist damit umfangreicher als der implementierte Datenbestand: Der SQL-Seed enthält acht quellenbezogene Pilotdatensätze, davon sieben im Dresdner SLUB-Forschungsumfeld. Weitere Forschungskandidaten werden erst nach Prüfung schrittweise importiert. Die Dresdner Fallstudie ergänzt das ursprüngliche Inventar; die Zahlen sind keine Gesamtzählung eindeutiger Projekte.
+Die Rechercheinventare führen 118 Recherchekandidaten (Einträge inklusive möglicher Überschneidungen). Die Recherche ist damit umfangreicher als der implementierte Datenbestand: Der SQL-Seed enthält zwölf quellenbezogene Pilotdatensätze, davon sieben im Dresdner SLUB-Forschungsumfeld. Weitere Forschungskandidaten werden erst nach Prüfung schrittweise importiert. Die Dresdner Fallstudie ergänzt das ursprüngliche Inventar; die Zahlen sind keine Gesamtzählung eindeutiger Projekte.
 
 ## Forschungsdokumentation
 
@@ -89,7 +89,7 @@ psql -d dh_research -X -v ON_ERROR_STOP=1 --single-transaction \
   -f database/seed.sql
 ```
 
-`seed.sql` lädt automatisch auch `seed-reference-data.sql` und `seed-slub.sql`. Bei einer Neuinstallation müssen diese Dateien nicht separat ausgeführt werden.
+`seed.sql` lädt automatisch auch `seed-reference-data.sql` sowie `seed-slub.sql` und `seed-international.sql`. Bei einer Neuinstallation müssen diese Dateien nicht separat ausgeführt werden.
 
 Datenbankrolle einrichten (bei einer bereits existierenden Rolle die Erstellung
 überspringen). In `psql -d dh_research` ausführen:
@@ -130,6 +130,34 @@ mvn -B spring-boot:run
 Die Java-Anwendung ist ein Kommandozeilenprogramm, kein dauerhaft laufender
 Webserver. Sie liest Daten aus PostgreSQL, gibt Ergebnisse und Quellen aus und
 beendet sich. PostgreSQL läuft separat.
+
+## Erweiterung um vier internationale Projekte (30.12.2026)
+
+Die acht bereits importierten und korrigierten öffentlichen Projekte bleiben
+unverändert. Für eine bestehende öffentliche Exportdatenbank einmalig als
+Datenbankeigentümer ausführen (bei Neuinstallation automatisch im Seed):
+
+```bash
+psql -d dh_research_install_test -X -v ON_ERROR_STOP=1 --single-transaction \
+  -f database/seed-international.sql \
+  -f database/tests/international-review.sql
+```
+
+Der Import fügt vier Projektakten hinzu und bricht bei doppelten Projekttiteln
+oder fehlenden Basiseinträgen ab. Keine Tabellen werden geändert. Anschließend
+den Java-Export neu erzeugen, die öffentliche JSON-Datei prüfen und
+`npm test && npm run build` im Frontend ausführen.
+
+| Projekt | Strukturierte Daten | Semantische Verknüpfung |
+|---|---|---|
+| PCP-on-Web | Historische Karriere- und Personendaten aus Katalogen | Belegt: RDF und Forschungsontologie |
+| Muséfrem | Rekonstruierte Musikerbiografien (Erhebung seit 2002) | Ungeprüft |
+| RISM Online | Katalogmetadaten und musikalische Incipits | Belegt: verknüpfte Katalog- und Normdaten |
+| Executable Workflows for Digital Music Research | Ungeprüft | Geplant: Annotation vernetzter Musikdaten |
+
+Keine dieser Akten belegt neue Bilddigitalisierung oder automatische
+Quellenerkennung. Die vier YAML-Dateien enthalten die einzelnen Fundstellen
+und Grenzen der Aussagen. Das Wiener Vorhaben ist keine abgeschlossene Software.
 
 ## Öffentlicher JSON-Export
 
@@ -231,7 +259,7 @@ Forschungsdaten bleiben unverändert.
 
 ### Seite „Internationale Recherche“
 
-`recherche.html` zeigt die 116 Recherchekandidaten aus
+`recherche.html` zeigt die 118 Recherchekandidaten aus
 [Dokument 01](research/01-forschungsatlas.md) und
 [Dokument 02](research/02-globale-perspektiven.md) nach Ländern, mit Suche und
 Filter. Die Einträge sind **noch nicht einzeln geprüft** und bleiben deshalb
@@ -274,8 +302,8 @@ keine wissenschaftliche oder datenschutzbezogene Inhaltsprüfung.
 
 ## Beispielabfragen und erwartete Ergebnisse des aktuellen Seeds
 
-Die folgenden Beispiele beziehen sich auf die acht kuratierten Pilotprojekte
-nach dem Review vom 28. Dezember 2026. Sie sind aus dem versionierten
+Die folgenden Beispiele beziehen sich auf die zwölf kuratierten Pilotprojekte
+nach der Erweiterung vom 30. Dezember 2026. Sie sind aus dem versionierten
 Datenbestand und der Filterlogik abgeleitet und können mit den Befehlen
 reproduziert werden.
 
@@ -291,6 +319,7 @@ mvn -B spring-boot:run -Dspring-boot.run.arguments="--country=DE --from=2000 --t
 | Dresdner Opernarchiv digital (2012–2014 laut SLUB; 2012–2015 laut Eichholz) | Historische Notation | CAT, DIG, INC | keine erfasst |
 | Dresdner Hofkirche und Königliche Privat-Musikaliensammlung (2013–2016) | Historische Notation | CAT, DIG, INC | keine erfasst |
 | Digitale Edition der Korrespondenz August Wilhelm Schlegels (2012–2021) | Historische Textmanuskripte | CAT, DIG, TEI | TEI |
+| PCP-on-Web (DFG-Förderbeginn 2017) | Historische biografische und Karrieredaten | RDF, STRUCT | RDF, STRUCT |
 
 Incipits sind kurze Ausschnitte, keine vollständigen maschinenlesbaren
 Partituren. Die abweichenden Opernarchiv-Zeitangaben sind im

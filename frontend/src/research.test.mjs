@@ -86,3 +86,9 @@ test('sorts countries alphabetically in German', () => {
   const names = sortedGroups(inventory).map(g => g.name);
   assert.ok(names.indexOf('Österreich') < names.indexOf('Portugal'));
 });
+
+test('all four new atlas dossiers are reachable from the research inventory', () => {
+  for (const id of ['pcp-on-web', 'musefrem', 'rism-online', 'executable-workflows-digital-music-research']) {
+    assert.equal(inventory.entries.filter(e => e.atlasId === id).length, 1, id);
+  }
+});

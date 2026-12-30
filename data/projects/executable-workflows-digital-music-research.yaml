@@ -1,0 +1,135 @@
+# Source-reviewed project record; SQL seed generated from the same data.
+schema_version: '0.2'
+id: executable-workflows-digital-music-research
+project:
+  title: Executable Workflows for Digital Music Research
+  short_name: Executable Workflows
+  start_year: 2026
+  end_year: 2028
+  status: ongoing
+  website: https://www.mdw.ac.at/iwk/?PageId=211
+  description: WWTF project DARE25-003 (2026-09-01 to expected 2028-08-31) at mdw Vienna. Plans reusable
+    components for Linked Data annotation, browser-accessible analysis tools and collaborative music encoding
+    workflows.
+  research_focus: Reusable software workflows for digital music research and collaborative music encoding.
+  evidence:
+  - &id001
+    source: MDW
+    passage: review
+  - source: LIST
+    passage: review
+institutions:
+- name: mdw — Institut für musikalische Akustik – Wiener Klangstil (IWK)
+  short_name: mdw IWK
+  institution_type: university research institute
+  city: Wien
+  country_code: AT
+  website: https://www.mdw.ac.at/iwk/
+  role: host institution
+  evidence:
+  - source: MDW
+    passage: review
+    role: supports
+  id: mdw-iwk
+disciplines:
+- name: Digital Humanities
+  classification: atlas_classification
+  evidence:
+  - *id001
+- name: Digital Musicology
+  classification: atlas_classification
+  evidence:
+  - *id001
+material_types: []
+methods:
+- code: LOD
+  assessment: planned_use
+  assessed_on: '2026-12-30'
+  is_research_focus: true
+  notes: Planned library for annotating linked music data; completion and specific RDF implementation
+    are not established.
+  evidence:
+  - source: MDW
+    passage: review
+    role: supports
+technologies:
+- name: JavaScript
+  type: programming_language
+  relationship: uses
+  assessment: planned
+  assessed_on: '2026-12-30'
+  notes: Planned annotation library.
+  evidence:
+  - source: MDW
+    passage: review
+    role: supports
+- name: GitHub
+  type: platform
+  relationship: uses
+  assessment: planned
+  assessed_on: '2026-12-30'
+  notes: Planned workflows for collaborative music encoding.
+  evidence:
+  - source: MDW
+    passage: review
+    role: supports
+activities:
+- activity: research_software_development
+  assessment: planned
+  assessed_on: '2026-12-30'
+  notes: Three modular software components are described as project objectives, not verified finished
+    products.
+  evidence:
+  - source: MDW
+    passage: review
+    role: supports
+researchers:
+- full_name: David Morrison-Weigl
+  role: project lead
+  evidence:
+  - source: MDW
+    passage: review
+    role: supports
+scope_limits:
+- statement: Existing TROMPA, Signature Sound Vienna and E-LAUTE outputs must not be attributed to this
+    new project.
+  evidence:
+  - source: MDW
+    passage: review
+    role: supports
+- statement: The anticipated end date is not a completion claim. The exact encoding format and historical
+    source corpus for this project are not yet established.
+  evidence:
+  - source: MDW
+    passage: review
+    role: supports
+sources:
+  MDW:
+    title: mdw IWK — Executable Workflows for Digital Music Research
+    type: institution_website
+    url: https://www.mdw.ac.at/iwk/?PageId=211
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Project facts and Kurzfassung
+        summary: 'The project lists David Morrison-Weigl as lead and dates 1 September 2026 to 31 August
+          2028; the abstract describes three planned components: a JavaScript annotation library for linked
+          music data, a web API template and GitHub workflows.'
+  LIST:
+    title: mdw IWK — Research Projects
+    type: institution_website
+    url: https://www.mdw.ac.at/iwk/projects/
+    accessed_on: '2026-12-30'
+    passages:
+      review:
+        locator: Executable Workflows for Digital Music Research
+        summary: The institute lists the current WWTF project and its project lead.
+project_sources:
+- source: MDW
+  locator: Project facts and Kurzfassung
+  notes: 'The project lists David Morrison-Weigl as lead and dates 1 September 2026 to 31 August 2028;
+    the abstract describes three planned components: a JavaScript annotation library for linked music
+    data, a web API template and GitHub workflows.'
+- source: LIST
+  locator: Executable Workflows for Digital Music Research
+  notes: The institute lists the current WWTF project and its project lead.
